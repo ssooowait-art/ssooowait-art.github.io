@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ssooowait-art.github.io/sitemap.xml
