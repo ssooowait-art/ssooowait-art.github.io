@@ -22,3 +22,4 @@ th{background:var(--soft)}
 .card{display:block;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0;text-decoration:none;color:var(--fg)}
 .card strong{color:var(--accent)}
 .card span{display:block;color:var(--muted);font-size:15px}
+figure{margin:20px 0}figure img{display:block;width:100%;height:auto;border-radius:8px;background:#fff}figcaption{color:var(--muted);font-size:14px;margin-top:6px;line-height:1.55}
