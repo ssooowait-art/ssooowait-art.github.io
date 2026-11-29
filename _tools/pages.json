@@ -107,7 +107,10 @@
         {
           "name": "근교 교통·패스",
           "pages": [
-            "jr-kyushu-rail-pass-worth-it"
+            "jr-kyushu-rail-pass-worth-it",
+            "hakata-to-beppu",
+            "hakata-to-kumamoto",
+            "hakata-to-nagasaki"
           ]
         }
       ]
@@ -122,6 +125,12 @@
           "name": "난바 호텔",
           "pages": [
             "osaka-namba-hotels"
+          ]
+        },
+        {
+          "name": "공항·교통",
+          "pages": [
+            "kansai-airport-to-namba"
           ]
         }
       ]
@@ -277,6 +286,34 @@
       "kind": "guide",
       "ogcard": true,
       "badge": "야타이 가이드"
+    },
+    "hakata-to-beppu": {
+      "card": "하카타역에서 벳푸 가는 법",
+      "blurb": "특급 소닉 6,910엔·넷 티켓 3,500엔·고속버스 3,250엔 비교, 당일치기와 레일패스 손익",
+      "kind": "transit",
+      "ogcard": true,
+      "badge": "하카타 → 벳푸"
+    },
+    "hakata-to-kumamoto": {
+      "card": "하카타역에서 구마모토 가는 법",
+      "blurb": "신칸센 32~48분 5,840엔·고속버스 히노쿠니호 2,500엔, 구마모토성까지 전차 200엔",
+      "kind": "transit",
+      "ogcard": true,
+      "badge": "하카타 → 구마모토"
+    },
+    "hakata-to-nagasaki": {
+      "card": "하카타역에서 나가사키 가는 법",
+      "blurb": "JR 지정석 6,490엔·최단 1시간 20분, 인터넷 조기할인 3,400엔, 고속버스 2,900엔 비교",
+      "kind": "transit",
+      "ogcard": true,
+      "badge": "하카타 → 나가사키"
+    },
+    "kansai-airport-to-namba": {
+      "card": "간사이공항에서 난바 가는 법",
+      "blurb": "라피트 1,670엔(디지털 1,410엔)·공항급행 970엔·리무진버스 1,400엔, 막차와 표 사는 곳",
+      "kind": "transit",
+      "ogcard": true,
+      "badge": "간사이공항 → 난바"
     }
   }
 }
