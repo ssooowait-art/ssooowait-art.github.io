@@ -142,7 +142,8 @@
         {
           "name": "우메다·USJ 호텔",
           "pages": [
-            "osaka-umeda-hotels"
+            "osaka-umeda-hotels",
+            "osaka-usj-hotels"
           ]
         }
       ]
@@ -340,6 +341,13 @@
       "kind": "hotels",
       "ogcard": true,
       "badge": "우메다 호텔"
+    },
+    "osaka-usj-hotels": {
+      "card": "USJ 근처 호텔 추천 7곳",
+      "blurb": "파크·역 도보, 2인·가족 객실 크기, 대욕장, 조식, 짐 보관 비교와 공항·난바·우메다 교통",
+      "kind": "hotels",
+      "ogcard": true,
+      "badge": "USJ 호텔"
     }
   }
 }
