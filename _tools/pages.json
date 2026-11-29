@@ -112,6 +112,12 @@
             "hakata-to-kumamoto",
             "hakata-to-nagasaki"
           ]
+        },
+        {
+          "name": "벳푸 호텔",
+          "pages": [
+            "beppu-onsen-hotels"
+          ]
         }
       ]
     },
@@ -314,6 +320,13 @@
       "kind": "transit",
       "ogcard": true,
       "badge": "간사이공항 → 난바"
+    },
+    "beppu-onsen-hotels": {
+      "card": "벳푸 온천 호텔·료칸 추천 7곳",
+      "blurb": "벳푸역 도보 3분부터 스기노이·간나와까지 객실 크기·온천 시간·식사 비교",
+      "kind": "hotels",
+      "ogcard": true,
+      "badge": "벳푸 온천 호텔"
     }
   }
 }
