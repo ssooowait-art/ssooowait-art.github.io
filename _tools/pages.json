@@ -20,7 +20,8 @@
           "name": "먼저 지역 고르기",
           "pages": [
             "fukuoka-where-to-stay",
-            "fukuoka-new-hotels-2026"
+            "fukuoka-new-hotels-2026",
+            "fukuoka-3-days-itinerary-where-to-stay"
           ]
         },
         {
@@ -92,6 +93,20 @@
           "pages": [
             "yufuin-ryokan",
             "hakata-to-yufuin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kyushu",
+      "name": "규슈 근교",
+      "hub": false,
+      "lead": "후쿠오카에서 기차나 고속버스로 다녀오는 벳푸·구마모토·나가사키와 JR 규슈 레일패스를 정리했습니다.",
+      "groups": [
+        {
+          "name": "근교 교통·패스",
+          "pages": [
+            "jr-kyushu-rail-pass-worth-it"
           ]
         }
       ]
@@ -240,6 +255,20 @@
       "card": "2025~2026 새로 문을 연 후쿠오카 호텔 8곳",
       "blurb": "원 후쿠오카·프린스 모모치하마·THE KNOT·BASE LAYER·BOUNCEE 등 공식 개업일과 객실·대욕장 정리",
       "kind": "guide"
+    },
+    "jr-kyushu-rail-pass-worth-it": {
+      "card": "JR 규슈 레일패스 본전 계산",
+      "blurb": "북큐슈 3일권 15,000엔, 하카타에서 장거리 왕복 두 번이면 이득·한 번이면 손해",
+      "kind": "transit",
+      "ogcard": true,
+      "badge": "레일패스 본전"
+    },
+    "fukuoka-3-days-itinerary-where-to-stay": {
+      "card": "후쿠오카 2박 3일 일정별 숙소 위치",
+      "blurb": "시내·야타이, 다자이후 반나절, 유후인 당일치기 3가지 동선과 일정별 호텔 2곳씩",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "2박 3일 동선"
     }
   }
 }
