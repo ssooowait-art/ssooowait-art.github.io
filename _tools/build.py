@@ -490,6 +490,8 @@ def static_pages():
             continue
         if slug.startswith(("_", ".")) or slug == "images":
             continue
+        if slug not in CFG.get("static", ["about"]):
+            continue  # unregistered folder, e.g. a draft: leave it alone
         out.append(slug)
     return out
 
