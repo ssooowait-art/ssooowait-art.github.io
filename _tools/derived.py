@@ -324,7 +324,115 @@ def page_breakfast():
           "\n".join(body), faq, [h["name"] for h in priced])
 
 
+# ---- 4. hotel finder (filterable table) ----------------------------------------
+FINDER_JS = """<script>
+(function(){
+  var box=document.getElementById('finder');if(!box)return;
+  var rows=[].slice.call(document.querySelectorAll('#finder-table tbody tr'));
+  var out=document.getElementById('finder-count');
+  function apply(){
+    var area=box.querySelector('[name=area]:checked').value;
+    var on={};[].forEach.call(box.querySelectorAll('input[type=checkbox]'),function(c){on[c.value]=c.checked;});
+    var n=0;
+    rows.forEach(function(r){
+      var d=r.dataset,ok=(area==='all'||d.area===area);
+      if(on.bath&&d.bath!=='1')ok=false;
+      if(on.onsen&&d.onsen!=='1')ok=false;
+      if(on.bed&&d.bed!=='1')ok=false;
+      if(on.bf&&d.bf!=='1')ok=false;
+      if(on.late&&d.late!=='1')ok=false;
+      if(on.early&&d.early!=='1')ok=false;
+      r.hidden=!ok;if(ok)n++;
+    });
+    out.textContent=n?('조건에 맞는 호텔 '+n+'곳'):'조건에 맞는 호텔이 없습니다. 조건을 하나 빼 보세요.';
+  }
+  box.addEventListener('change',apply);
+  document.getElementById('finder-reset').addEventListener('click',function(){
+    box.querySelector('[name=area][value=all]').checked=true;
+    [].forEach.call(box.querySelectorAll('input[type=checkbox]'),function(c){c.checked=false;});apply();
+  });
+  apply();
+})();
+</script>"""
+
+
+def page_finder():
+    order = {"hakataguchi": 0, "chikushiguchi": 1, "tenjin": 2, "nakasu": 3}
+    hs = sorted(HOTELS, key=lambda h: order[h["area"]])
+
+    def bedtxt(h):
+        if h.get("bed_max"):
+            return f'{h["bed"]}~{h["bed_max"]}cm'
+        return f'{h["bed"]}cm' if h.get("bed") else esc(h.get("bed_label") or "폭 미공개")
+
+    def bf(h):
+        if h["breakfast"] is None:
+            return "미공개"
+        return "무료" if h["breakfast"] == 0 else ("약 " if h.get("bf_approx") else "") + f'{h["breakfast"]:,}엔'
+    trs = []
+    for h in hs:
+        flags = {
+            "area": h["area"],
+            "bath": "1" if h.get("bath") else "0",
+            "onsen": "1" if h.get("bath_kind") == "onsen" else "0",
+            "bed": "1" if (h.get("bed_max") or h.get("bed") or 0) >= 160 else "0",
+            "bf": "1" if h["breakfast"] is not None and h["breakfast"] <= 2000 else "0",
+            "late": "1" if h.get("cout") == "12:00" else "0",
+            "early": "1" if h.get("cin") == "14:00" else "0",
+        }
+        attrs = " ".join(f'data-{k}="{v}"' for k, v in flags.items())
+        times = f'{h["cin"]} / {h["cout"]}' if h.get("cin") and h.get("cout") else (
+            f'체크아웃 {h["cout"]}' if h.get("cout") else "본문 참고")
+        cells = [f'{esc(h["short"])}<br>{aff(h)}', area_link(h), esc(h["walk"]),
+                 f'{esc(h["dbl"])}<br>{bedtxt(h)}', esc(h.get("bath") or h.get("pool") or "없음"), bf(h), times]
+        trs.append(f"<tr {attrs}>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>")
+    head = "".join(f"<th>{c}</th>" for c in ["호텔", "지역", "역에서", "가장 작은 더블 (크기·침대 폭)", "대욕장·수영장", "조식 (성인)", "체크인 / 아웃"])
+    areas = '<label><input type="radio" name="area" value="all" checked><span>전체 지역</span></label>' + "".join(
+        f'<label><input type="radio" name="area" value="{k}"><span>{esc(a["name"])}</span></label>' for k, a in AREAS.items())
+    checks = "".join(f'<label><input type="checkbox" value="{v}"><span>{esc(t)}</span></label>' for v, t in [
+        ("bath", "대욕장 있음"), ("onsen", "천연온천"), ("bed", "더블 160cm 이상 가능"),
+        ("bf", "조식 2,000엔 이하"), ("late", "체크아웃 12:00"), ("early", "체크인 14:00")])
+    body = [
+        "<h2>조건으로 고르기</h2>",
+        f'<form id="finder" class="finder" onsubmit="return false"><fieldset><legend>지역</legend>{areas}</fieldset>'
+        f'<fieldset><legend>조건 (여러 개 선택 가능)</legend>{checks}</fieldset>'
+        '<p class="finder-bar"><strong id="finder-count" aria-live="polite">호텔 29곳</strong>'
+        '<button type="button" id="finder-reset">조건 지우기</button></p></form>',
+        f'<div class="table-wrap" id="finder-table"><table>\n<thead><tr>{head}</tr></thead>\n<tbody>\n' + "\n".join(trs) + "\n</tbody>\n</table></div>",
+        '<p class="meta">객실 크기와 침대 폭은 가장 작은 더블 기준이고, 범위로 적은 곳은 객실 타입에 따라 다릅니다. "더블 160cm 이상 가능"은 상위 객실을 고르면 160cm 이상인 호텔도 포함합니다. 조식은 성인 1인 가격입니다.</p>',
+        "<h2>조건별 정리 글</h2>",
+        '<ul><li><a href="/fukuoka-hotels-with-public-bath/">후쿠오카 대욕장·온천 있는 호텔 10곳</a>: 운영 시간, 노천탕·사우나, 이용할 때 확인할 점.</li>'
+        '<li><a href="/fukuoka-hotel-bed-width/">후쿠오카 호텔 침대 폭 비교</a>: 더블과 트윈 침대 폭을 넓은 순으로.</li>'
+        '<li><a href="/fukuoka-hotel-breakfast-checkout/">조식 가격·체크아웃 시간 비교</a>: 조식 무료부터 4,000엔까지, 12시 체크아웃 호텔.</li>'
+        '<li><a href="/fukuoka-where-to-stay/">후쿠오카 숙소 위치 추천</a>: 하카타역·텐진·나카스 중 어디에 묵을지.</li></ul>',
+        "<h2>이 표를 읽는 법</h2>",
+        "<ul><li><strong>역에서:</strong> 호텔 공식 안내의 도보 시간입니다. 하카타역은 출구(하카타구치·치쿠시구치)에 따라 5분 이상 차이가 납니다.</li>"
+        "<li><strong>침대 폭:</strong> 2인이 한 침대를 쓴다면 160cm 이상을 권합니다.</li>"
+        "<li><strong>대욕장:</strong> 대욕장이 없고 수영장·스파만 있는 호텔은 시설 이름을 그대로 적었습니다. '대욕장 있음' 조건에는 포함하지 않습니다.</li>"
+        "<li><strong>미공개:</strong> 공식 홈페이지에서 확인하지 못한 항목입니다.</li></ul>",
+        FINDER_JS,
+    ]
+    faq = [
+        ("후쿠오카에서 대욕장이 있고 2인이 넓은 침대를 쓸 수 있는 호텔은?",
+         "가장 작은 더블도 160cm 이상이면서 대욕장이 있는 곳은 미야코 호텔 하카타(200cm, 옥상 천연온천), 더 블러섬 하카타 프리미어(160cm, 대욕장·사우나), 칸데오 호텔스 후쿠오카 텐진(160cm, 옥상 노천탕)입니다."),
+        ("대욕장이 있으면서 조식이 2,000엔 이하인 후쿠오카 호텔은?",
+         "루트인 하카타에키마에(조식 무료), 칸데오 후쿠오카 텐진(1,650엔), 아파 호텔 하카타에키 치쿠시구치(사전 예약 1,850엔), 크룸 하카타와 크룸 하카타 기온(약 2,000엔)입니다."),
+        ("체크아웃이 12시이면서 대욕장이 있는 호텔은?",
+         "미야코 호텔 하카타(옥상 천연온천)와 원 후쿠오카 호텔(대욕장·사우나)입니다."),
+    ]
+    write("fukuoka-hotel-finder",
+          "후쿠오카 호텔 찾기: 29곳을 대욕장·침대 폭·조식 가격으로 골라 보기 (2026)",
+          "후쿠오카 호텔 찾기: 29곳을 조건으로 골라 보기",
+          "후쿠오카 하카타역·텐진·나카스 호텔 29곳을 지역, 대욕장·천연온천, 더블 침대 160cm 이상, 조식 2,000엔 이하, 12시 체크아웃 조건으로 걸러 볼 수 있는 비교표입니다.",
+          "후쿠오카 호텔 찾기: 29곳 조건별 비교표 (2026)",
+          "지역·대욕장·침대 폭·조식 가격·체크아웃 시간으로 걸러 보는 호텔 비교표",
+          "hakata-exit-square.jpg",
+          "<strong>후쿠오카 시내 호텔 29곳을 한 표에 모았습니다. 지역과 조건을 누르면 맞는 호텔만 남습니다.</strong> 예를 들어 대욕장이 있으면서 160cm 이상 더블을 고를 수 있는 곳은 미야코 호텔 하카타, 블러섬 하카타 프리미어, 칸데오 후쿠오카 텐진, 아파 호텔 치쿠시구치(퀸) 네 곳입니다.",
+          "\n".join(body), faq, [h["name"] for h in hs])
+
+
 if __name__ == "__main__":
+    page_finder()
     page_baths()
     page_beds()
     page_breakfast()

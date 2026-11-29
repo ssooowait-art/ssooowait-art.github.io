@@ -22,7 +22,7 @@ CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
 SITE = CFG["site"]
 URL = SITE["url"]
 NAME = SITE["name"]
-CSS_VER = "3"
+CSS_VER = "4"
 TODAY = datetime.date.today().isoformat()
 GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 NAVER_VERIFY = '<meta name="naver-site-verification" content="6a9e6e4375dc405a54ae610f2441c76fa3ed1915" />'
@@ -87,7 +87,7 @@ def read_meta(slug):
 def header_html():
     links = "".join(f'<a href="{region_href(r)}">{esc(r["name"])}</a>' for r in CFG["regions"])
     return (
-        '<header class="site"><div class="wrap">'
+        '<a class="skip" href="#main">본문으로 건너뛰기</a><header class="site"><div class="wrap">'
         f'<a class="brand" href="/">{esc(NAME)}</a>'
         f'<nav aria-label="주요 메뉴">{links}<a href="/about/">소개</a></nav>'
         "</div></header>"
@@ -187,6 +187,14 @@ def crumbs_html(items):
     return '<nav class="crumbs" aria-label="현재 위치">' + '<span class="sep">›</span>'.join(parts) + "</nav>"
 
 
+def swap_chrome(text):
+    """Replace the shared header and footer, and mark <main> for the skip link."""
+    text = re.sub(r'(?:<a class="skip"[^>]*>.*?</a>)?<header class="site">.*?</header>',
+                  lambda m: header_html(), text, count=1, flags=re.S)
+    text = re.sub(r'<footer class="site">.*?</footer>', lambda m: footer_html(), text, count=1, flags=re.S)
+    return text.replace("<main>", '<main id="main">', 1)
+
+
 # ---- article upgrade --------------------------------------------------------
 def block(name, inner):
     return f"<!--{name}-->{inner}<!--/{name}-->"
@@ -208,8 +216,7 @@ def upgrade_article(slug, metas):
     region, group = region_of(slug)
 
     text = fix_head(text)
-    text = re.sub(r'<header class="site">.*?</header>', lambda m: header_html(), text, count=1, flags=re.S)
-    text = re.sub(r'<footer class="site">.*?</footer>', lambda m: footer_html(), text, count=1, flags=re.S)
+    text = swap_chrome(text)
 
     # breadcrumb
     items = [("홈", URL + "/")]
@@ -217,7 +224,7 @@ def upgrade_article(slug, metas):
         items.append((region["name"], URL + region_href(region)))
     items.append((meta["card"], URL + f"/{slug}/"))
     text = set_block(text, "crumbs", crumbs_html(items),
-                     lambda t, b: t.replace("<main>", "<main>\n" + b, 1))
+                     lambda t, b: t.replace('<main id="main">', '<main id="main">\n' + b, 1))
 
     # byline with machine-readable dates
     def byline(m):
@@ -268,6 +275,10 @@ def upgrade_article(slug, metas):
         guides = [s for s in others if CFG["pages"][s].get("kind") == "guide"]
         rest = [s for s in others if s not in guides]
         rel = (guides + same_group + rest)[:4]
+    if len(rel) < 3:  # small region: fill with the newest articles from elsewhere
+        newest = sorted((s for s in metas if s != slug and s not in rel),
+                        key=lambda s: metas[s]["published"], reverse=True)
+        rel = (rel + newest)[:3]
     if rel:
         cards = "".join(card_html(metas[s]) for s in rel)
         more = f'<p class="more"><a href="{region_href(region)}">{esc(region["name"])} 글 전체 보기 →</a></p>'
@@ -293,6 +304,19 @@ def upgrade_article(slug, metas):
         graph.append(crumbs_ld(items))
         graph.append(ORG)
         text = text[:m.start()] + ld_script(graph) + text[m.end():]
+
+    seen_img = 0
+
+    def img(m):
+        nonlocal seen_img
+        tag = re.sub(r'\s(loading|decoding|fetchpriority)="[^"]*"', "", m.group(0))
+        seen_img += 1
+        extra = ' fetchpriority="high" decoding="async"' if seen_img == 1 else ' loading="lazy" decoding="async"'
+        return tag[:-1] + extra + ">"
+    a0 = text.find("<article>")
+    a1 = text.find("<!--related-->")
+    if a0 > 0 and a1 > a0:
+        text = text[:a0] + re.sub(r"<img[^>]*>", img, text[a0:a1]) + text[a1:]
 
     if "og:image" not in text:
         text = text.replace("</head>", f'<meta property="og:image" content="{URL}/{SITE["ogimage"]}">\n</head>', 1)
@@ -328,7 +352,7 @@ def page(title, desc, canonical, body, graph, og_image=None, extra_head="", noin
 </head>
 <body>
 {header_html()}
-<main>
+<main id="main">
 {body}
 </main>
 {footer_html()}
@@ -356,7 +380,7 @@ def build_home(metas):
 </section>
 <section class="start">
 <h2>처음이라면 여기부터</h2>
-<div class="cards">{card_html(metas["fukuoka-where-to-stay"])}{card_html(metas["fukuoka-airport-to-hakata-tenjin"])}</div>
+<div class="cards">{card_html(metas["fukuoka-where-to-stay"])}{card_html(metas["fukuoka-hotel-finder"])}{card_html(metas["fukuoka-airport-to-hakata-tenjin"])}</div>
 </section>"""]
     for r in CFG["regions"]:
         more = f'<p class="more"><a href="/{r["id"]}/">{esc(r["name"])} 가이드 전체 보기 →</a></p>' if r.get("hub") else ""
@@ -444,9 +468,7 @@ def static_pages():
 
 def upgrade_static(slug):
     path = ROOT / slug / "index.html"
-    text = fix_head(path.read_text("utf-8"))
-    text = re.sub(r'<header class="site">.*?</header>', lambda m: header_html(), text, count=1, flags=re.S)
-    text = re.sub(r'<footer class="site">.*?</footer>', lambda m: footer_html(), text, count=1, flags=re.S)
+    text = swap_chrome(fix_head(path.read_text("utf-8")))
     path.write_text(text, "utf-8", newline="\n")
     return first(r'dateModified":"(\d{4}-\d\d-\d\d)', text, TODAY)
 

@@ -19,6 +19,9 @@ a:hover{color:var(--brand-ink)}
 img{max-width:100%;height:auto}
 .wrap{max-width:1040px;margin:0 auto;padding:0 16px}
 
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:8px 14px;border-radius:0 0 8px 0;z-index:20;font-weight:700}
+.skip:focus{left:0}
+
 /* header */
 header.site{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
@@ -113,6 +116,23 @@ thead th:first-child{left:0;z-index:1}
 .region h3{color:var(--muted);font-size:.98em;margin:1.4em 0 0}
 .lead{color:var(--muted);max-width:760px}
 .principles ul{max-width:760px}
+
+/* hotel finder */
+.finder{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin:14px 0}
+.finder fieldset{border:0;padding:0;margin:0 0 10px;display:flex;flex-wrap:wrap;gap:8px}
+.finder legend{font-size:13px;font-weight:800;color:var(--muted);margin-bottom:6px;padding:0}
+.finder label{cursor:pointer}
+.finder input{position:absolute;opacity:0;width:1px;height:1px}
+.finder label span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14.5px;font-weight:700;color:var(--fg);background:var(--bg);user-select:none}
+.finder input:checked+span{background:var(--brand);border-color:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.finder input:checked+span{color:#0d1a1d}}
+.finder input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
+.finder-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:6px 0 0}
+.finder-bar strong{color:var(--brand)}
+.finder button{font:inherit;font-size:14px;font-weight:700;color:var(--muted);background:none;border:1px solid var(--line);border-radius:8px;padding:5px 12px;cursor:pointer}
+.finder button:hover{color:var(--fg);border-color:var(--muted)}
+tr[hidden]{display:none}
+main:has(#finder) article{max-width:1000px}
 
 /* article extras */
 figure{margin:22px 0}

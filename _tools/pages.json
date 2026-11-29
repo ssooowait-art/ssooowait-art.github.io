@@ -41,6 +41,7 @@
         {
           "name": "기준별로 비교",
           "pages": [
+            "fukuoka-hotel-finder",
             "fukuoka-hotels-with-public-bath",
             "fukuoka-hotel-bed-width",
             "fukuoka-hotel-breakfast-checkout"
@@ -181,6 +182,11 @@
     "fukuoka-hotel-breakfast-checkout": {
       "card": "후쿠오카 호텔 조식 가격·체크아웃 시간 비교",
       "blurb": "조식 무료부터 4,000엔까지 저렴한 순, 12시 체크아웃·14시 체크인 호텔 정리",
+      "kind": "compare"
+    },
+    "fukuoka-hotel-finder": {
+      "card": "후쿠오카 호텔 찾기: 29곳 조건별 비교표",
+      "blurb": "지역·대욕장·침대 폭·조식 가격·체크아웃 시간을 누르면 맞는 호텔만 남는 표",
       "kind": "compare"
     }
   }
