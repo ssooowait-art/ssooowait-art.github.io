@@ -19,7 +19,8 @@
         {
           "name": "먼저 지역 고르기",
           "pages": [
-            "fukuoka-where-to-stay"
+            "fukuoka-where-to-stay",
+            "fukuoka-new-hotels-2026"
           ]
         },
         {
@@ -32,10 +33,17 @@
           ]
         },
         {
-          "name": "텐진·나카스 호텔",
+          "name": "텐진·나카스·기온 호텔",
           "pages": [
             "fukuoka-tenjin-hotels",
-            "fukuoka-nakasu-canal-city-hotels"
+            "fukuoka-nakasu-canal-city-hotels",
+            "hakata-gion-hotels"
+          ]
+        },
+        {
+          "name": "모모치 해변 호텔",
+          "pages": [
+            "fukuoka-momochi-hotels"
           ]
         },
         {
@@ -217,6 +225,21 @@
       "kind": "guide",
       "ogcard": true,
       "badge": "숙박세 얼마?"
+    },
+    "fukuoka-momochi-hotels": {
+      "card": "힐튼 후쿠오카 시호크 vs 프린스 호텔 모모치하마",
+      "blurb": "모모치 해변 두 호텔의 객실·전망·대욕장·수영장·조식·버스 교통과 PayPay 돔 이벤트 날 팁",
+      "kind": "hotels"
+    },
+    "hakata-gion-hotels": {
+      "card": "하카타 기온 호텔 추천 6곳",
+      "blurb": "기온역·구시다진자마에역 호텔의 대욕장·침대 폭·조식 비교, 2026년 새 호텔 BOUNCEE·TABIGOYA 포함",
+      "kind": "hotels"
+    },
+    "fukuoka-new-hotels-2026": {
+      "card": "2025~2026 새로 문을 연 후쿠오카 호텔 8곳",
+      "blurb": "원 후쿠오카·프린스 모모치하마·THE KNOT·BASE LAYER·BOUNCEE 등 공식 개업일과 객실·대욕장 정리",
+      "kind": "guide"
     }
   }
 }
