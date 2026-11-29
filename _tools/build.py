@@ -17,6 +17,9 @@ import pathlib
 import re
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import og  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
 SITE = CFG["site"]
@@ -72,11 +75,20 @@ def read_meta(slug):
                     mod = node.get("dateModified", pub)
         except json.JSONDecodeError:
             print(f"!! bad JSON-LD in {slug}", file=sys.stderr)
+    conf = CFG["pages"][slug]
+    image = first(r'<meta property="og:image" content="(.*?)"', text)
+    thumb = None
+    if conf.get("ogcard"):
+        card = og.og_card(slug, conf["card"], KIND_LABEL.get(conf.get("kind"), ""), NAME, SITE["tagline"])
+        if card:
+            image = URL + card
+        thumb = og.badge_thumb(slug, conf.get("badge") or conf["card"])
     return {
         "slug": slug,
+        "thumb": thumb,
         "title": html.unescape(first(r"<title>(.*?)</title>", text)),
         "desc": html.unescape(first(r'<meta name="description" content="(.*?)"', text)),
-        "image": first(r'<meta property="og:image" content="(.*?)"', text),
+        "image": image,
         "published": pub or TODAY,
         "modified": mod or pub or TODAY,
         **CFG["pages"][slug],
@@ -153,7 +165,7 @@ KIND_LABEL = {"hotels": "호텔 비교", "transit": "교통", "guide": "지역 �
 
 
 def card_html(meta):
-    t = thumb_for(meta["image"])
+    t = meta.get("thumb") or thumb_for(meta["image"])
     img = (f'<img src="{t[0]}" width="{t[1]}" height="{t[2]}" alt="" loading="lazy" decoding="async">'
            if t else '<span class="noimg" aria-hidden="true"></span>')
     label = KIND_LABEL.get(meta.get("kind"), "")
@@ -295,6 +307,8 @@ def upgrade_article(slug, metas):
         for node in graph:
             node.pop("@context", None)
             if node.get("@type") == "Article":
+                if CFG["pages"][slug].get("ogcard") and meta["image"]:
+                    node["image"] = [meta["image"]]
                 node["author"] = {"@type": "Organization", "name": NAME, "url": URL + "/about/"}
                 node["publisher"] = {"@id": URL + "/#org"}
                 node["description"] = meta["desc"]
@@ -318,6 +332,9 @@ def upgrade_article(slug, metas):
     if a0 > 0 and a1 > a0:
         text = text[:a0] + re.sub(r"<img[^>]*>", img, text[a0:a1]) + text[a1:]
 
+    if CFG["pages"][slug].get("ogcard") and meta["image"]:
+        text = re.sub(r'<meta property="og:image" content="[^"]*">',
+                      f'<meta property="og:image" content="{meta["image"]}">', text, count=1)
     if "og:image" not in text:
         text = text.replace("</head>", f'<meta property="og:image" content="{URL}/{SITE["ogimage"]}">\n</head>', 1)
     path.write_text(text, "utf-8", newline="\n")
@@ -325,7 +342,7 @@ def upgrade_article(slug, metas):
 
 # ---- generated pages --------------------------------------------------------
 def page(title, desc, canonical, body, graph, og_image=None, extra_head="", noindex=False):
-    og = og_image or f'{URL}/{SITE["ogimage"]}'
+    og_img = og_image or f'{URL}/{SITE["ogimage"]}'
     robots = '<meta name="robots" content="noindex">' if noindex else '<meta name="robots" content="max-image-preview:large">'
     return f"""<!doctype html>
 <html lang="ko">
@@ -341,7 +358,7 @@ def page(title, desc, canonical, body, graph, og_image=None, extra_head="", noin
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="{og}">
+<meta property="og:image" content="{og_img}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0b5d6b">
@@ -407,8 +424,10 @@ def build_home(metas):
             for i, s in enumerate(slugs)]},
     ]
     title = f"{NAME} · 일본 호텔을 객실 크기·침대 폭·역 거리로 비교"
+    card = og.og_card("home", "일본 숙소, 숫자로 비교합니다", "객실 ㎡ · 침대 폭 cm · 역까지 분", NAME, SITE["tagline"])
     (ROOT / "index.html").write_text(
-        page(title, SITE["desc"], URL + "/", "\n".join(body), graph, extra_head=NAVER_VERIFY + "\n"),
+        page(title, SITE["desc"], URL + "/", "\n".join(body), graph, extra_head=NAVER_VERIFY + "\n",
+             og_image=URL + card if card else None),
         "utf-8", newline="\n")
 
 
@@ -438,7 +457,8 @@ def build_hub(region, metas):
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
     out = ROOT / region["id"]
     out.mkdir(exist_ok=True)
-    img = next((metas[s]["image"] for s in slugs if metas[s]["image"]), None)
+    card = og.og_card(region["id"], region["title"].split(":")[0], "지역 가이드", NAME, SITE["tagline"])
+    img = URL + card if card else next((metas[s]["image"] for s in slugs if metas[s]["image"]), None)
     (out / "index.html").write_text(
         page(region["title"], region["desc"], f'{URL}/{region["id"]}/', body, graph, og_image=img),
         "utf-8", newline="\n")
