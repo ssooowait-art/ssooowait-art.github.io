@@ -39,6 +39,14 @@
           ]
         },
         {
+          "name": "기준별로 비교",
+          "pages": [
+            "fukuoka-hotels-with-public-bath",
+            "fukuoka-hotel-bed-width",
+            "fukuoka-hotel-breakfast-checkout"
+          ]
+        },
+        {
           "name": "공항·근교 교통",
           "pages": [
             "fukuoka-airport-to-hakata-tenjin",
@@ -159,6 +167,21 @@
       "card": "오사카 난바 호텔 추천 8곳",
       "blurb": "역 도보·대욕장·객실 크기 비교와 간사이공항 라피트로 오는 법",
       "kind": "hotels"
+    },
+    "fukuoka-hotels-with-public-bath": {
+      "card": "후쿠오카 대욕장·온천 있는 호텔 10곳",
+      "blurb": "천연온천 4곳과 노천탕·사우나 있는 호텔을 운영 시간·역 거리·조식 가격으로 비교",
+      "kind": "compare"
+    },
+    "fukuoka-hotel-bed-width": {
+      "card": "후쿠오카 호텔 침대 폭 비교 29곳",
+      "blurb": "더블 침대 200cm부터 140cm까지 넓은 순 정리, 2인이 한 침대 쓰기 좋은 호텔",
+      "kind": "compare"
+    },
+    "fukuoka-hotel-breakfast-checkout": {
+      "card": "후쿠오카 호텔 조식 가격·체크아웃 시간 비교",
+      "blurb": "조식 무료부터 4,000엔까지 저렴한 순, 12시 체크아웃·14시 체크인 호텔 정리",
+      "kind": "compare"
     }
   }
 }

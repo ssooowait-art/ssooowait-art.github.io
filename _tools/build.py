@@ -149,7 +149,7 @@ def thumb_for(image_url):
     return (f"/images/thumb/{out.name}", 480, 270)
 
 
-KIND_LABEL = {"hotels": "호텔 비교", "transit": "교통", "guide": "지역 가이드"}
+KIND_LABEL = {"hotels": "호텔 비교", "transit": "교통", "guide": "지역 가이드", "compare": "기준별 비교"}
 
 
 def card_html(meta):

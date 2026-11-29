@@ -21,5 +21,5 @@
 <text x="24" y="346">더블</text><rect x="200" y="332" width="250" height="20" rx="4" fill="#0f7b5f" opacity=".45"/><rect x="200" y="332" width="300" height="20" rx="4" fill="none" stroke="#0f7b5f" stroke-width="1.5"/><text x="508" y="347" font-size="13">150~160</text>
 <text x="24" y="376">트윈 (2개)</text><rect x="200" y="362" width="100" height="20" rx="4" fill="#0f7b5f" opacity=".45"/><rect x="200" y="362" width="200" height="20" rx="4" fill="none" stroke="#0f7b5f" stroke-width="1.5"/><text x="408" y="377" font-size="13">120~140 × 2</text>
 </g>
-<text x="24" y="462" font-size="12" fill="#5b6470">2호점은 객실 타입에 따라 폭이 달라 범위로 표시 · 하카타 숙소 노트 제작</text>
+<text x="24" y="462" font-size="12" fill="#5b6470">2호점은 객실 타입에 따라 폭이 달라 범위로 표시 · 일본 숙소 노트 제작</text>
 </svg>
