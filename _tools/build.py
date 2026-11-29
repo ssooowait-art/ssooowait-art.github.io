@@ -25,7 +25,7 @@ CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
 SITE = CFG["site"]
 URL = SITE["url"]
 NAME = SITE["name"]
-CSS_VER = "4"
+CSS_VER = "5"
 TODAY = datetime.date.today().isoformat()
 GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 NAVER_VERIFY = '<meta name="naver-site-verification" content="6a9e6e4375dc405a54ae610f2441c76fa3ed1915" />'
@@ -291,6 +291,14 @@ def upgrade_article(slug, metas):
         newest = sorted((s for s in metas if s != slug and s not in rel),
                         key=lambda s: metas[s]["published"], reverse=True)
         rel = (rel + newest)[:3]
+    # hotel articles: links to the pages that compare the same hotels by one criterion
+    compare = [s for g in (region["groups"] if region else []) for s in g["pages"]
+               if CFG["pages"][s].get("kind") == "compare" and s != slug]
+    if compare and CFG["pages"][slug].get("kind") == "hotels":
+        lis = "".join(f'<li><a href="/{s}/">{esc(metas[s]["card"])}</a>: {esc(metas[s]["blurb"])}</li>' for s in compare)
+        box = f'<aside class="compare-box" aria-label="기준별 비교"><p><strong>{esc(region["name"])} 호텔을 기준 하나로 다시 보기</strong></p><ul>{lis}</ul></aside>'
+        text = set_block(text, "compare", box, lambda t, b: t.replace("</article>", b + "</article>", 1)
+                         if "<!--related-->" not in t else t.replace("<!--related-->", b + "<!--related-->", 1))
     if rel:
         cards = "".join(card_html(metas[s]) for s in rel)
         more = f'<p class="more"><a href="{region_href(region)}">{esc(region["name"])} 글 전체 보기 →</a></p>'

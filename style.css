@@ -135,6 +135,10 @@ tr[hidden]{display:none}
 main:has(#finder) article{max-width:1000px}
 
 /* article extras */
+.compare-box{background:var(--soft);border-radius:var(--radius);padding:14px 18px;margin:28px 0 8px}
+.compare-box p{margin:0 0 4px}
+.compare-box ul{margin:.3em 0 0}
+.compare-box li{font-size:15.5px}
 figure{margin:22px 0}
 figure img{display:block;width:100%;border-radius:var(--radius);background:var(--surface)}
 figcaption{color:var(--muted);font-size:13.5px;margin-top:7px;line-height:1.55}
