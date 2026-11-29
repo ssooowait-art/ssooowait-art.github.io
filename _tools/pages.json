@@ -101,6 +101,20 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tips",
+      "name": "여행 준비",
+      "hub": false,
+      "lead": "예약 전에 알아 두면 좋은 세금과 요금 정보를 공식 안내 기준으로 정리합니다.",
+      "groups": [
+        {
+          "name": "세금·요금",
+          "pages": [
+            "japan-accommodation-tax"
+          ]
+        }
+      ]
     }
   ],
   "pages": {
@@ -196,6 +210,13 @@
       "kind": "compare",
       "ogcard": true,
       "badge": "호텔 찾기 29곳"
+    },
+    "japan-accommodation-tax": {
+      "card": "일본 숙박세 정리: 후쿠오카·오사카·유후인",
+      "blurb": "후쿠오카 200엔·500엔, 오사카 0~500엔. 현장에서 따로 내는 경우와 계산 예시, 유후인 입욕세",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "숙박세 얼마?"
     }
   }
 }
