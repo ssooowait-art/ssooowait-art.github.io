@@ -138,6 +138,12 @@
           "pages": [
             "kansai-airport-to-namba"
           ]
+        },
+        {
+          "name": "우메다·USJ 호텔",
+          "pages": [
+            "osaka-umeda-hotels"
+          ]
         }
       ]
     },
@@ -327,6 +333,13 @@
       "kind": "hotels",
       "ogcard": true,
       "badge": "벳푸 온천 호텔"
+    },
+    "osaka-umeda-hotels": {
+      "card": "오사카 우메다·오사카역 호텔 추천 8곳",
+      "blurb": "역 도보·객실 크기·침대 폭·대욕장·조식 비교, 간사이공항 하루카·쾌속·리무진 요금",
+      "kind": "hotels",
+      "ogcard": true,
+      "badge": "우메다 호텔"
     }
   }
 }
