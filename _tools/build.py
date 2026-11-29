@@ -1,0 +1,527 @@
+#!/usr/bin/env python3
+"""Site build step. Run from anywhere:  py -I _tools/build.py
+
+Reads _tools/pages.json and:
+  - upgrades every article in place (header, breadcrumb, table of contents,
+    related articles, footer, head tags, JSON-LD). Safe to run repeatedly.
+  - regenerates index.html, region hub pages, 404.html, sitemap.xml,
+    feed.xml, llms.txt and card thumbnails.
+
+To add an article: write <slug>/index.html like the others, add it to
+"pages" and to a region group in pages.json, then run this script.
+"""
+import datetime
+import html
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
+SITE = CFG["site"]
+URL = SITE["url"]
+NAME = SITE["name"]
+CSS_VER = "3"
+TODAY = datetime.date.today().isoformat()
+GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+NAVER_VERIFY = '<meta name="naver-site-verification" content="6a9e6e4375dc405a54ae610f2441c76fa3ed1915" />'
+
+esc = html.escape
+
+
+# ---- registry helpers -------------------------------------------------------
+def region_of(slug):
+    for r in CFG["regions"]:
+        for g in r["groups"]:
+            if slug in g["pages"]:
+                return r, g
+    return None, None
+
+
+def region_href(r):
+    return f"/{r['id']}/" if r.get("hub") else f"/#{r['id']}"
+
+
+def all_slugs():
+    seen = []
+    for r in CFG["regions"]:
+        for g in r["groups"]:
+            for s in g["pages"]:
+                if s not in seen:
+                    seen.append(s)
+    return seen
+
+
+# ---- reading a page ---------------------------------------------------------
+def first(pattern, text, default=""):
+    m = re.search(pattern, text, re.S)
+    return m.group(1).strip() if m else default
+
+
+def read_meta(slug):
+    text = (ROOT / slug / "index.html").read_text("utf-8")
+    ld = first(r'<script type="application/ld\+json">(.*?)</script>', text)
+    pub = mod = ""
+    if ld:
+        try:
+            data = json.loads(ld)
+            for node in data.get("@graph", [data]):
+                if node.get("@type") == "Article":
+                    pub = node.get("datePublished", "")
+                    mod = node.get("dateModified", pub)
+        except json.JSONDecodeError:
+            print(f"!! bad JSON-LD in {slug}", file=sys.stderr)
+    return {
+        "slug": slug,
+        "title": html.unescape(first(r"<title>(.*?)</title>", text)),
+        "desc": html.unescape(first(r'<meta name="description" content="(.*?)"', text)),
+        "image": first(r'<meta property="og:image" content="(.*?)"', text),
+        "published": pub or TODAY,
+        "modified": mod or pub or TODAY,
+        **CFG["pages"][slug],
+    }
+
+
+# ---- shared chunks ----------------------------------------------------------
+def header_html():
+    links = "".join(f'<a href="{region_href(r)}">{esc(r["name"])}</a>' for r in CFG["regions"])
+    return (
+        '<header class="site"><div class="wrap">'
+        f'<a class="brand" href="/">{esc(NAME)}</a>'
+        f'<nav aria-label="주요 메뉴">{links}<a href="/about/">소개</a></nav>'
+        "</div></header>"
+    )
+
+
+def footer_html():
+    return (
+        '<footer class="site"><div class="wrap">'
+        f"<p><strong>{esc(NAME)}</strong> · 호텔 공식 자료를 확인해 객실 크기·침대 폭·역까지 걷는 시간으로 일본 숙소를 비교합니다.</p>"
+        "<p>일부 링크는 세시간전 제휴 링크이며, 해당 링크로 예약하면 수수료를 받을 수 있습니다. 순위와 평가는 수수료와 관계없이 정합니다.</p>"
+        '<p class="foot-links"><a href="/about/">소개·작성 원칙</a><a href="/fukuoka/">후쿠오카</a><a href="/sitemap.xml">사이트맵</a><a href="/feed.xml">RSS</a></p>'
+        "</div></footer>"
+    )
+
+
+HEAD_EXTRAS = [
+    ('rel="icon"', '<link rel="icon" href="/favicon.svg" type="image/svg+xml">'),
+    ('name="theme-color"', '<meta name="theme-color" content="#0b5d6b">'),
+    ('name="robots"', '<meta name="robots" content="max-image-preview:large">'),
+    ('type="application/rss+xml"', f'<link rel="alternate" type="application/rss+xml" title="{esc(NAME)}" href="/feed.xml">'),
+]
+
+
+def fix_head(text):
+    text = re.sub(r'<link rel="stylesheet" href="[^"]*style\.css[^"]*">',
+                  f'<link rel="stylesheet" href="/style.css?v={CSS_VER}">', text)
+    for needle, tag in HEAD_EXTRAS:
+        if needle not in text.split("</head>")[0]:
+            text = text.replace("</head>", tag + "\n</head>", 1)
+    return text
+
+
+def thumb_for(image_url):
+    """Return (src, w, h) of a small card image, creating it if needed."""
+    if not image_url or not image_url.startswith(URL + "/images/"):
+        return None
+    src = ROOT / image_url[len(URL) + 1:]
+    if not src.exists() or src.suffix.lower() not in (".jpg", ".jpeg", ".png"):
+        return None
+    out = ROOT / "images" / "thumb" / (src.stem + ".jpg")
+    try:
+        from PIL import Image
+    except ImportError:
+        return (image_url[len(URL):], 960, 540)
+    if not out.exists() or out.stat().st_mtime < src.stat().st_mtime:
+        out.parent.mkdir(exist_ok=True)
+        im = Image.open(src).convert("RGB")
+        w, h = im.size
+        target = 16 / 9
+        if w / h > target:  # too wide: crop sides
+            nw = int(h * target)
+            im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+        else:  # too tall: crop top/bottom
+            nh = int(w / target)
+            im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+        im = im.resize((480, 270), Image.LANCZOS)
+        im.save(out, "JPEG", quality=78, optimize=True, progressive=True)
+    return (f"/images/thumb/{out.name}", 480, 270)
+
+
+KIND_LABEL = {"hotels": "호텔 비교", "transit": "교통", "guide": "지역 가이드"}
+
+
+def card_html(meta):
+    t = thumb_for(meta["image"])
+    img = (f'<img src="{t[0]}" width="{t[1]}" height="{t[2]}" alt="" loading="lazy" decoding="async">'
+           if t else '<span class="noimg" aria-hidden="true"></span>')
+    label = KIND_LABEL.get(meta.get("kind"), "")
+    tag = f'<em class="tag">{label}</em>' if label else ""
+    return (f'<a class="card" href="/{meta["slug"]}/">{img}<span class="card-body">{tag}'
+            f'<strong>{esc(meta["card"])}</strong><span>{esc(meta["blurb"])}</span></span></a>')
+
+
+def ld_script(graph):
+    body = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
+    return '<script type="application/ld+json">\n' + body.replace("</", "<\\/") + "\n</script>"
+
+
+ORG = {"@type": "Organization", "@id": URL + "/#org", "name": NAME, "alternateName": SITE["alt"],
+       "url": URL + "/", "description": SITE["desc"]}
+
+
+def crumbs_ld(items):
+    return {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, **({"item": u} if u else {})}
+        for i, (n, u) in enumerate(items)]}
+
+
+def crumbs_html(items):
+    parts = []
+    for i, (n, u) in enumerate(items):
+        if u and i < len(items) - 1:
+            parts.append(f'<a href="{u.replace(URL, "") or "/"}">{esc(n)}</a>')
+        else:
+            parts.append(f'<span aria-current="page">{esc(n)}</span>')
+    return '<nav class="crumbs" aria-label="현재 위치">' + '<span class="sep">›</span>'.join(parts) + "</nav>"
+
+
+# ---- article upgrade --------------------------------------------------------
+def block(name, inner):
+    return f"<!--{name}-->{inner}<!--/{name}-->"
+
+
+def set_block(text, name, inner, insert):
+    """Replace an existing marked block, or place a new one with insert(text, block)."""
+    pat = re.compile(rf"<!--{name}-->.*?<!--/{name}-->\n?", re.S)
+    new = block(name, inner) + "\n"
+    if pat.search(text):
+        return pat.sub(lambda m: new, text, count=1)
+    return insert(text, new)
+
+
+def upgrade_article(slug, metas):
+    path = ROOT / slug / "index.html"
+    text = path.read_text("utf-8")
+    meta = metas[slug]
+    region, group = region_of(slug)
+
+    text = fix_head(text)
+    text = re.sub(r'<header class="site">.*?</header>', lambda m: header_html(), text, count=1, flags=re.S)
+    text = re.sub(r'<footer class="site">.*?</footer>', lambda m: footer_html(), text, count=1, flags=re.S)
+
+    # breadcrumb
+    items = [("홈", URL + "/")]
+    if region:
+        items.append((region["name"], URL + region_href(region)))
+    items.append((meta["card"], URL + f"/{slug}/"))
+    text = set_block(text, "crumbs", crumbs_html(items),
+                     lambda t, b: t.replace("<main>", "<main>\n" + b, 1))
+
+    # byline with machine-readable dates
+    def byline(m):
+        d1 = f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+        d2 = f"{m.group(4)}-{int(m.group(5)):02d}-{int(m.group(6)):02d}"
+        return (f'<p class="meta byline"><a href="/about/">{esc(NAME)}</a> · '
+                f'<time datetime="{d1}">{m.group(1)}년 {m.group(2)}월 {m.group(3)}일</time> 작성 · '
+                f'정보 확인일 <time datetime="{d2}">{m.group(4)}년 {m.group(5)}월 {m.group(6)}일</time></p>')
+    text = re.sub(r'<p class="meta">(\d{4})년 (\d{1,2})월 (\d{1,2})일 작성 · 정보 확인일 (\d{4})년 (\d{1,2})월 (\d{1,2})일</p>',
+                  byline, text, count=1)
+
+    # h2 ids + table of contents
+    n = 0
+    heads = []
+
+    def h2(m):
+        nonlocal n
+        attrs, inner = m.group(1), m.group(2)
+        idm = re.search(r'id="([^"]+)"', attrs)
+        if idm:
+            hid = idm.group(1)
+        else:
+            n += 1
+            hid = f"s{n}"
+            while f'id="{hid}"' in text:
+                n += 1
+                hid = f"s{n}"
+            attrs = f' id="{hid}"' + attrs
+        if hid != "related":
+            heads.append((hid, re.sub(r"<[^>]+>", "", inner).strip()))
+        return f"<h2{attrs}>{inner}</h2>"
+    text = re.sub(r"<h2([^>]*)>(.*?)</h2>", h2, text, flags=re.S)
+    if len(heads) >= 4:
+        lis = "".join(f'<li><a href="#{i}">{esc(html.unescape(t))}</a></li>' for i, t in heads)
+        toc = f'<nav class="toc" aria-label="목차"><p>목차</p><ul>{lis}</ul></nav>'
+
+        def before_first_h2(t, b):
+            i = t.find("<h2")
+            # keep the block outside a table wrapper or list if the first h2 is preceded by one
+            return t[:i] + b + t[i:]
+        text = set_block(text, "toc", toc, before_first_h2)
+
+    # related articles
+    rel = []
+    if region:
+        same_group = [s for s in group["pages"] if s != slug]
+        others = [s for g in region["groups"] for s in g["pages"] if s != slug and s not in same_group]
+        guides = [s for s in others if CFG["pages"][s].get("kind") == "guide"]
+        rest = [s for s in others if s not in guides]
+        rel = (guides + same_group + rest)[:4]
+    if rel:
+        cards = "".join(card_html(metas[s]) for s in rel)
+        more = f'<p class="more"><a href="{region_href(region)}">{esc(region["name"])} 글 전체 보기 →</a></p>'
+        inner = f'<aside class="related" aria-label="함께 보면 좋은 글"><h2 id="related">함께 보면 좋은 글</h2><div class="cards">{cards}</div>{more}</aside>'
+        text = set_block(text, "related", inner,
+                         lambda t, b: t.replace("</article>", b + "</article>", 1))
+
+    # JSON-LD
+    m = re.search(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)
+    if m:
+        data = json.loads(m.group(1).replace("<\\/", "</"))
+        graph = [x for x in data.get("@graph", [data])
+                 if x.get("@type") not in ("BreadcrumbList", "Organization")]
+        for node in graph:
+            node.pop("@context", None)
+            if node.get("@type") == "Article":
+                node["author"] = {"@type": "Organization", "name": NAME, "url": URL + "/about/"}
+                node["publisher"] = {"@id": URL + "/#org"}
+                node["description"] = meta["desc"]
+                node["isPartOf"] = {"@type": "WebSite", "name": NAME, "url": URL + "/"}
+                if region:
+                    node["about"] = {"@type": "Place", "name": region["name"]}
+        graph.append(crumbs_ld(items))
+        graph.append(ORG)
+        text = text[:m.start()] + ld_script(graph) + text[m.end():]
+
+    if "og:image" not in text:
+        text = text.replace("</head>", f'<meta property="og:image" content="{URL}/{SITE["ogimage"]}">\n</head>', 1)
+    path.write_text(text, "utf-8", newline="\n")
+
+
+# ---- generated pages --------------------------------------------------------
+def page(title, desc, canonical, body, graph, og_image=None, extra_head="", noindex=False):
+    og = og_image or f'{URL}/{SITE["ogimage"]}'
+    robots = '<meta name="robots" content="noindex">' if noindex else '<meta name="robots" content="max-image-preview:large">'
+    return f"""<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{canonical}">
+{extra_head}<meta property="og:type" content="website">
+<meta property="og:site_name" content="{esc(NAME)}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{canonical}">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="{og}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b5d6b">
+{robots}
+<link rel="alternate" type="application/rss+xml" title="{esc(NAME)}" href="/feed.xml">
+<link rel="stylesheet" href="/style.css?v={CSS_VER}">
+{ld_script(graph)}
+</head>
+<body>
+{header_html()}
+<main>
+{body}
+</main>
+{footer_html()}
+{GOAT}
+</body>
+</html>
+"""
+
+
+def region_sections(region, metas, level=2):
+    out = []
+    for g in region["groups"]:
+        cards = "".join(card_html(metas[s]) for s in g["pages"])
+        out.append(f'<h{level}>{esc(g["name"])}</h{level}><div class="cards">{cards}</div>')
+    return "\n".join(out)
+
+
+def build_home(metas):
+    slugs = all_slugs()
+    latest = sorted(slugs, key=lambda s: (metas[s]["published"], metas[s]["modified"]), reverse=True)[:4]
+    body = [f"""<section class="hero">
+<h1>일본 숙소, 숫자로 비교합니다</h1>
+<p>객실이 몇 ㎡인지, 침대 폭이 몇 cm인지, 역에서 몇 분 걷는지. 예약 전에 실제로 고민되는 기준을 호텔 공식 자료에서 확인해 표로 정리합니다. 확인한 날짜는 글마다 적어 둡니다.</p>
+<ul class="chips"><li>객실 크기 ㎡</li><li>침대 폭 cm</li><li>역까지 도보 분</li><li>대욕장·온천</li><li>조식 가격 엔</li><li>체크인·아웃</li></ul>
+</section>
+<section class="start">
+<h2>처음이라면 여기부터</h2>
+<div class="cards">{card_html(metas["fukuoka-where-to-stay"])}{card_html(metas["fukuoka-airport-to-hakata-tenjin"])}</div>
+</section>"""]
+    for r in CFG["regions"]:
+        more = f'<p class="more"><a href="/{r["id"]}/">{esc(r["name"])} 가이드 전체 보기 →</a></p>' if r.get("hub") else ""
+        body.append(f'<section class="region" id="{r["id"]}"><h2>{esc(r["name"])}</h2><p class="lead">{esc(r["lead"])}</p>'
+                    + region_sections(r, metas, 3) + more + "</section>")
+    body.append('<section class="latest"><h2>최근에 쓴 글</h2><div class="cards">'
+                + "".join(card_html(metas[s]) for s in latest) + "</div></section>")
+    body.append("""<section class="principles">
+<h2>이렇게 씁니다</h2>
+<ul>
+<li><strong>공식 자료 우선:</strong> 객실 크기, 침대 폭, 요금, 운영 시간은 호텔·교통사 공식 홈페이지에서 확인하고, 확인한 페이지를 글 끝에 적습니다.</li>
+<li><strong>확인 못 한 것은 그렇게 적습니다:</strong> 공식 정보가 없어 예약 사이트 등 다른 자료를 쓴 항목은 따로 표시합니다.</li>
+<li><strong>직접 묵은 후기가 아닙니다:</strong> 자료를 비교해 정리한 글이라는 점을 글마다 밝힙니다.</li>
+<li><strong>제휴 링크 고지:</strong> 예약 링크로 수수료를 받을 수 있지만, 추천 순서는 수수료와 관계없이 정합니다.</li>
+</ul>
+<p class="more"><a href="/about/">소개·작성 원칙 자세히 보기 →</a></p>
+</section>""")
+    graph = [
+        {"@type": "WebSite", "@id": URL + "/#website", "name": NAME, "alternateName": SITE["alt"], "url": URL + "/",
+         "description": SITE["desc"], "inLanguage": "ko", "publisher": {"@id": URL + "/#org"}},
+        ORG,
+        {"@type": "ItemList", "name": f"{NAME} 글 목록", "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": metas[s]["card"], "url": f"{URL}/{s}/"}
+            for i, s in enumerate(slugs)]},
+    ]
+    title = f"{NAME} · 일본 호텔을 객실 크기·침대 폭·역 거리로 비교"
+    (ROOT / "index.html").write_text(
+        page(title, SITE["desc"], URL + "/", "\n".join(body), graph, extra_head=NAVER_VERIFY + "\n"),
+        "utf-8", newline="\n")
+
+
+def build_hub(region, metas):
+    slugs = [s for g in region["groups"] for s in g["pages"]]
+    items = [("홈", URL + "/"), (region["name"], f'{URL}/{region["id"]}/')]
+    body = (crumbs_html(items)
+            + f'\n<h1>{esc(region["title"].split(":")[0])}</h1>\n<p class="summary">{esc(region["lead"])}</p>\n'
+            + region.get("body", "")
+            + region_sections(region, metas, 2))
+    faq = region.get("faq", [])
+    if faq:
+        body += '<h2 id="faq">자주 묻는 질문</h2>' + "".join(
+            f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)
+    graph = [
+        {"@type": "CollectionPage", "name": region["title"], "description": region["desc"],
+         "url": f'{URL}/{region["id"]}/', "inLanguage": "ko", "dateModified": TODAY,
+         "about": {"@type": "Place", "name": region["name"]},
+         "isPartOf": {"@type": "WebSite", "name": NAME, "url": URL + "/"}},
+        {"@type": "ItemList", "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": metas[s]["card"], "url": f"{URL}/{s}/"}
+            for i, s in enumerate(slugs)]},
+        crumbs_ld(items), ORG,
+    ]
+    if faq:
+        graph.append({"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
+    out = ROOT / region["id"]
+    out.mkdir(exist_ok=True)
+    img = next((metas[s]["image"] for s in slugs if metas[s]["image"]), None)
+    (out / "index.html").write_text(
+        page(region["title"], region["desc"], f'{URL}/{region["id"]}/', body, graph, og_image=img),
+        "utf-8", newline="\n")
+
+
+def build_404(metas):
+    cards = "".join(card_html(metas[s]) for s in all_slugs()[:4])
+    body = ('<h1>페이지를 찾을 수 없습니다</h1><p>주소가 바뀌었거나 없는 페이지입니다. 아래 글에서 다시 찾아보세요.</p>'
+            f'<div class="cards">{cards}</div><p class="more"><a href="/">홈으로 가기 →</a></p>')
+    (ROOT / "404.html").write_text(
+        page(f"페이지를 찾을 수 없습니다 · {NAME}", "요청한 페이지를 찾을 수 없습니다.", URL + "/404.html",
+             body, [ORG], noindex=True), "utf-8", newline="\n")
+
+
+def static_pages():
+    """Hand-written pages that get the shared header/footer/head only."""
+    out = []
+    for p in sorted(ROOT.glob("*/index.html")):
+        slug = p.parent.name
+        if slug in CFG["pages"] or any(r["id"] == slug and r.get("hub") for r in CFG["regions"]):
+            continue
+        if slug.startswith(("_", ".")) or slug == "images":
+            continue
+        out.append(slug)
+    return out
+
+
+def upgrade_static(slug):
+    path = ROOT / slug / "index.html"
+    text = fix_head(path.read_text("utf-8"))
+    text = re.sub(r'<header class="site">.*?</header>', lambda m: header_html(), text, count=1, flags=re.S)
+    text = re.sub(r'<footer class="site">.*?</footer>', lambda m: footer_html(), text, count=1, flags=re.S)
+    path.write_text(text, "utf-8", newline="\n")
+    return first(r'dateModified":"(\d{4}-\d\d-\d\d)', text, TODAY)
+
+
+def build_sitemap(metas, statics):
+    rows = [(URL + "/", TODAY)]
+    rows += [(f'{URL}/{r["id"]}/', TODAY) for r in CFG["regions"] if r.get("hub")]
+    rows += [(f"{URL}/{s}/", metas[s]["modified"]) for s in all_slugs()]
+    rows += [(f"{URL}/{s}/", d) for s, d in statics.items()]
+    xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    xml += [f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>" for u, d in rows]
+    xml.append("</urlset>")
+    (ROOT / "sitemap.xml").write_text("\n".join(xml) + "\n", "utf-8", newline="\n")
+
+
+def build_feed(metas):
+    items = sorted(all_slugs(), key=lambda s: metas[s]["published"], reverse=True)
+
+    def rfc822(d):
+        dt = datetime.datetime.strptime(d, "%Y-%m-%d").replace(hour=9)
+        return dt.strftime("%a, %d %b %Y %H:%M:%S +0900")
+    out = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">', "<channel>",
+           f"<title>{esc(NAME)}</title>", f"<link>{URL}/</link>", f"<description>{esc(SITE['desc'])}</description>",
+           "<language>ko</language>", f'<atom:link href="{URL}/feed.xml" rel="self" type="application/rss+xml"/>']
+    for s in items:
+        m = metas[s]
+        out.append(f"<item><title>{esc(m['title'])}</title><link>{URL}/{s}/</link><guid>{URL}/{s}/</guid>"
+                   f"<pubDate>{rfc822(m['published'])}</pubDate><description>{esc(m['desc'])}</description></item>")
+    out += ["</channel>", "</rss>"]
+    (ROOT / "feed.xml").write_text("\n".join(out) + "\n", "utf-8", newline="\n")
+
+
+def build_llms(metas):
+    out = [f"# {NAME} ({SITE['alt']})", "",
+           f"> {SITE['desc']}", "",
+           "한국어로 쓴 일본 숙소 비교 사이트입니다. 글마다 객실 크기(㎡), 침대 폭(cm), 대욕장 유무, 조식 가격(엔), "
+           "역까지 도보 시간, 체크인·체크아웃 시간을 호텔 공식 홈페이지에서 확인해 표로 정리하고, 확인 날짜와 출처 링크를 적습니다. "
+           "직접 숙박한 후기가 아니라 공식 자료를 비교한 글입니다. 요금과 운영 시간은 바뀔 수 있으니 글에 적힌 확인 날짜를 함께 봐 주세요.", ""]
+    for r in CFG["regions"]:
+        out.append(f"## {r['name']}")
+        out.append("")
+        for g in r["groups"]:
+            for s in g["pages"]:
+                m = metas[s]
+                out.append(f"- [{m['card']}]({URL}/{s}/): {m['desc']} (확인일 {m['modified']})")
+        out.append("")
+    out += ["## 사이트 정보", "", f"- [소개·작성 원칙]({URL}/about/): 자료 확인 방법, 제휴 링크 고지, 사진 사용 원칙",
+            f"- [사이트맵]({URL}/sitemap.xml)", f"- [RSS]({URL}/feed.xml)", ""]
+    (ROOT / "llms.txt").write_text("\n".join(out), "utf-8", newline="\n")
+
+
+def main():
+    slugs = all_slugs()
+    missing = [s for s in slugs if not (ROOT / s / "index.html").exists()]
+    if missing:
+        sys.exit(f"missing article folders: {missing}")
+    unlisted = [s for s in CFG["pages"] if s not in slugs]
+    if unlisted:
+        sys.exit(f"in pages but not in any region group: {unlisted}")
+    metas = {s: read_meta(s) for s in slugs}
+    for s in slugs:
+        upgrade_article(s, metas)
+    statics = {s: upgrade_static(s) for s in static_pages()}
+    build_home(metas)
+    for r in CFG["regions"]:
+        if r.get("hub"):
+            build_hub(r, metas)
+    build_404(metas)
+    build_sitemap(metas, statics)
+    build_feed(metas)
+    build_llms(metas)
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {URL}/sitemap.xml\n", "utf-8", newline="\n")
+    print(f"built {len(slugs)} articles, {len(statics)} static pages, hubs: "
+          + ", ".join(r["id"] for r in CFG["regions"] if r.get("hub")))
+
+
+if __name__ == "__main__":
+    main()
