@@ -28,7 +28,8 @@ NAME = SITE["name"]
 CSS_VER = "5"
 TODAY = datetime.date.today().isoformat()
 GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
-NAVER_VERIFY = '<meta name="naver-site-verification" content="6a9e6e4375dc405a54ae610f2441c76fa3ed1915" />'
+NAVER_VERIFY = ('<meta name="naver-site-verification" content="6a9e6e4375dc405a54ae610f2441c76fa3ed1915" />\n'
+                '<meta name="naver-site-verification" content="ebc0f40e857e864e0609b4fc6a5f4f77813a240f" />')
 
 esc = html.escape
 
