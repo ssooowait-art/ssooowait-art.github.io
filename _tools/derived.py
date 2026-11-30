@@ -30,6 +30,12 @@ def aff(h, label=None):
             f'{esc(label or "요금 확인")}</a>')
 
 
+def nm(h):
+    """Hotel name linked to its own page (hotel_pages.py) or its hand-written article."""
+    page = h.get("slug") or h.get("page")
+    return f'<a href="/{page}/">{esc(h["short"])}</a>' if page else esc(h["short"])
+
+
 def cta(h, extra=""):
     return (f'<a class="cta" href="https://3ha.in/r/{h["link"]}" rel="sponsored nofollow noopener" target="_blank">'
             f'트립닷컴에서 {esc(h["short"])} 요금 확인하기{esc(extra)}</a>')
@@ -124,7 +130,7 @@ def page_baths():
     pools = [h for h in HOTELS if h.get("pool")]
     order = {"hakataguchi": 0, "chikushiguchi": 1, "tenjin": 2, "nakasu": 3}
     baths.sort(key=lambda h: order[h["area"]])
-    rows = [[f'{esc(h["short"])}<br>{aff(h)}', area_link(h),
+    rows = [[f'{nm(h)}<br>{aff(h)}', area_link(h),
              "천연온천" if h["bath_kind"] == "onsen" else "대욕장",
              esc(h["bath"]), esc(h.get("bath_hours") or "공식 안내에서 확인 못 함"), esc(h["walk"])] for h in baths]
     body = ["<h2>한눈에 비교</h2>",
@@ -199,9 +205,9 @@ def page_beds():
         if h.get("bed_max"):
             return f'{h["bed"]}~{h["bed_max"]}cm'
         return f'{h["bed"]}cm'
-    rows = [[f'{esc(h["short"])}<br>{aff(h)}', f"<strong>{width(h)}</strong>", esc(h["dbl"]),
+    rows = [[f'{nm(h)}<br>{aff(h)}', f"<strong>{width(h)}</strong>", esc(h["dbl"]),
              esc(h.get("bed_note") or ("객실 타입에 따라 다름" if h.get("bed_max") else "가장 작은 더블 기준")), area_link(h)] for h in known]
-    urows = [[f'{esc(h["short"])}<br>{aff(h)}', esc(h.get("bed_label") or "미공개"), esc(h["dbl"]), area_link(h)] for h in unknown]
+    urows = [[f'{nm(h)}<br>{aff(h)}', esc(h.get("bed_label") or "미공개"), esc(h["dbl"]), area_link(h)] for h in unknown]
     wide = [h for h in known if h["bed"] >= 160]
     opt = [h for h in known if h["bed"] < 160 and (h.get("bed_max") or 0) >= 160]
     narrow = [h for h in known if (h.get("bed_max") or h["bed"]) < 160]
@@ -263,8 +269,8 @@ def page_breakfast():
         if h["breakfast"] == 0:
             return "<strong>무료</strong>"
         return ("약 " if h.get("bf_approx") else "") + f'<strong>{h["breakfast"]:,}엔</strong>'
-    rows = [[f'{esc(h["short"])}<br>{aff(h)}', price(h), esc(h.get("bf_note") or ""), area_link(h)] for h in priced]
-    rows += [[f'{esc(h["short"])}<br>{aff(h)}', "미공개", esc(h.get("bf_note") or ""), area_link(h)] for h in nopx]
+    rows = [[f'{nm(h)}<br>{aff(h)}', price(h), esc(h.get("bf_note") or ""), area_link(h)] for h in priced]
+    rows += [[f'{nm(h)}<br>{aff(h)}', "미공개", esc(h.get("bf_note") or ""), area_link(h)] for h in nopx]
     cheap = [h for h in priced if 0 < h["breakfast"] <= 2000]
     late = [h for h in HOTELS if h.get("cout") == "12:00"]
     early_in = [h for h in HOTELS if h.get("cin") == "14:00"]
@@ -383,7 +389,7 @@ def page_finder():
         attrs = " ".join(f'data-{k}="{v}"' for k, v in flags.items())
         times = f'{h["cin"]} / {h["cout"]}' if h.get("cin") and h.get("cout") else (
             f'체크아웃 {h["cout"]}' if h.get("cout") else "본문 참고")
-        cells = [f'{esc(h["short"])}<br>{aff(h)}', area_link(h), esc(h["walk"]),
+        cells = [f'{nm(h)}<br>{aff(h)}', area_link(h), esc(h["walk"]),
                  f'{esc(h["dbl"])}<br>{bedtxt(h)}', esc(h.get("bath") or h.get("pool") or "없음"), bf(h), times]
         trs.append(f"<tr {attrs}>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>")
     head = "".join(f"<th>{c}</th>" for c in ["호텔", "지역", "역에서", "가장 작은 더블 (크기·침대 폭)", "대욕장·수영장", "조식 (성인)", "체크인 / 아웃"])

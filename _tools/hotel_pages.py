@@ -434,6 +434,27 @@ def build_page(h):
     return anchor, bool(links), len(notes)
 
 
+def link_area_articles(done):
+    """Put a link to each hotel's own page right under its heading in the area article."""
+    for area, conf in AREAS.items():
+        path = ROOT / conf["slug"] / "index.html"
+        text = re.sub(r'\n?<p class="meta hotel-page-link">.*?</p>', "", path.read_text("utf-8"))
+        _area_cache[area] = text
+        for h in done:
+            if h["area"] != area:
+                continue
+            anchor, _ = area_section(h)
+            if not anchor:
+                print("no section for", h["slug"])
+                continue
+            m = re.search(rf'<h2 id="{anchor}">.*?</h2>', text, flags=re.S)
+            line = (f'\n<p class="meta hotel-page-link"><a href="/{h["slug"]}/">{esc(h["short"])}만 따로 보기</a>: '
+                    f'후쿠오카 호텔 29곳 가운데 순위와 대안 호텔</p>')
+            text = text[:m.end()] + line + text[m.end():]
+            _area_cache[area] = text
+        path.write_text(text, "utf-8", newline="\n")
+
+
 def register(done):
     pages = CFG["pages"]
     for h in done:
@@ -456,4 +477,5 @@ if __name__ == "__main__":
         anchor, links, notes = build_page(h)
         print(h["slug"], "| section", anchor or "NOT FOUND", "| official links", "yes" if links else "NO", "| notes", notes)
     register(done)
+    link_area_articles(done)
     print(len(done), "hotel pages written")
