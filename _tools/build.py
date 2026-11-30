@@ -122,7 +122,7 @@ def header_html():
 def footer_html():
     return (
         '<footer class="site"><div class="wrap">'
-        f"<p><strong>{esc(NAME)}</strong> · 호텔 공식 자료를 확인해 객실 크기·침대 폭·역까지 걷는 시간으로 일본 숙소를 비교합니다.</p>"
+        f"<p><strong>{esc(NAME)}</strong> · 후쿠오카를 중심으로 일본 호텔을 추천합니다. 객실 크기·침대 폭·역까지 걷는 시간은 호텔 공식 자료로 확인합니다.</p>"
         "<p>일부 링크는 세시간전 제휴 링크이며, 해당 링크로 예약하면 수수료를 받을 수 있습니다. 순위와 평가는 수수료와 관계없이 정합니다.</p>"
         '<p class="foot-links"><a href="/about/">소개·작성 원칙</a><a href="/fukuoka/">후쿠오카</a><a href="/sitemap.xml">사이트맵</a><a href="/feed.xml">RSS</a></p>'
         '<p class="visits" hidden>오늘 방문자 <strong id="v-today"></strong>명 · 전체 방문자 <strong id="v-total"></strong>명</p>'
@@ -467,9 +467,8 @@ def build_home(metas):
     slugs = all_slugs()
     latest = sorted((s for s in slugs if CFG["pages"][s].get("kind") != "hotel"), key=lambda s: (metas[s]["published"], metas[s]["modified"]), reverse=True)[:4]
     body = [f"""<section class="hero">
-<h1>일본 숙소, 숫자로 비교합니다</h1>
-<p>객실이 몇 ㎡인지, 침대 폭이 몇 cm인지, 역에서 몇 분 걷는지. 예약 전에 실제로 고민되는 기준을 호텔 공식 자료에서 확인해 표로 정리합니다. 확인한 날짜는 글마다 적어 둡니다.</p>
-<ul class="chips"><li>객실 크기 ㎡</li><li>침대 폭 cm</li><li>역까지 도보 분</li><li>대욕장·온천</li><li>조식 가격 엔</li><li>체크인·아웃</li></ul>
+<h1>후쿠오카 야르한 호텔 추천!</h1>
+<p>하카타역·텐진·나카스를 중심으로, 유후인과 오사카까지 지역별로 호텔을 골라 추천합니다. 객실 크기, 침대 폭, 역까지 걷는 시간은 글마다 표로 정리해 두었습니다.</p>
 </section>
 <section class="start">
 <h2>처음이라면 여기부터</h2>
@@ -499,8 +498,8 @@ def build_home(metas):
             {"@type": "ListItem", "position": i + 1, "name": metas[s]["card"], "url": f"{URL}/{s}/"}
             for i, s in enumerate(slugs)]},
     ]
-    title = f"{NAME} · 일본 호텔을 객실 크기·침대 폭·역 거리로 비교"
-    card = og.og_card("home", "일본 숙소, 숫자로 비교합니다", "객실 ㎡ · 침대 폭 cm · 역까지 분", NAME, SITE["tagline"])
+    title = f"{NAME} · 후쿠오카 야르한 호텔 추천"
+    card = og.og_card("home", "후쿠오카 야르한 호텔 추천!", "하카타역 · 텐진 · 나카스", NAME, SITE["tagline"])
     (ROOT / "index.html").write_text(
         page(title, SITE["desc"], URL + "/", "\n".join(body), graph, extra_head=NAVER_VERIFY + "\n",
              og_image=URL + card if card else None),
