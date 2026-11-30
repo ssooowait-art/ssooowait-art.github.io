@@ -25,7 +25,7 @@ CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
 SITE = CFG["site"]
 URL = SITE["url"]
 NAME = SITE["name"]
-CSS_VER = "7"
+CSS_VER = "8"
 TODAY = datetime.date.today().isoformat()
 GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 NAVER_VERIFY = ('<meta name="naver-site-verification" content="6a9e6e4375dc405a54ae610f2441c76fa3ed1915" />\n'
@@ -331,6 +331,9 @@ def upgrade_article(slug, metas):
         graph.append(ORG)
         text = text[:m.start()] + ld_script(graph) + text[m.end():]
 
+    if CFG["pages"][slug].get("kind") == "hotels":
+        text = add_rate_links(text)
+
     seen_img = 0
 
     def img(m):
@@ -350,6 +353,48 @@ def upgrade_article(slug, metas):
     if "og:image" not in text:
         text = text.replace("</head>", f'<meta property="og:image" content="{URL}/{SITE["ogimage"]}">\n</head>', 1)
     path.write_text(text, "utf-8", newline="\n")
+
+
+# ---- booking buttons in the first comparison table --------------------------
+RATE_RE = re.compile(r"<!--rate-->.*?<!--/rate-->", re.S)
+
+
+def _tokens(s):
+    s = html.unescape(re.sub(r"<[^>]+>", "", s))
+    return set(re.findall(r"[0-9A-Za-z가-힣]+", s.lower()))
+
+
+def add_rate_links(text):
+    """Hotel articles: put a small "요금 확인" link under each hotel name in the first
+    table, reusing that hotel's own CTA link from the article. Rows without a single
+    clear match are left alone. Idempotent (marked with <!--rate-->)."""
+    text = RATE_RE.sub("", text)
+    ctas = []
+    for m in re.finditer(r'<a class="cta" (href="[^"]+"[^>]*)>(.*?)</a>', text, re.S):
+        label = html.unescape(m.group(2)).strip()
+        mm = re.match(r"^.*?에서\s+(.*?)\s+요금 확인하기$", label)
+        ctas.append((m.group(1), _tokens(mm.group(1) if mm else label)))
+    t0 = text.find("<table>")
+    if t0 < 0 or len(ctas) < 3:
+        return text
+    t1 = text.find("</table>", t0)
+    b0 = text.find("<tbody>", t0)
+    if b0 < 0 or b0 > t1:
+        return text
+    used = set()
+
+    def cell(m):
+        row = _tokens(m.group(2))
+        hits = [i for i, (_, tk) in enumerate(ctas) if tk and tk <= row and i not in used]
+        if len(hits) != 1:
+            return m.group(0)
+        used.add(hits[0])
+        link = f'<!--rate--><a class="rate" {ctas[hits[0]][0]}>요금 확인</a><!--/rate-->'
+        return m.group(1) + m.group(2) + link + m.group(3)
+    body = re.sub(r"(<tr>\s*<t[dh](?: [^>]*)?>)(.*?)(</t[dh]>)", cell, text[b0:t1], flags=re.S)
+    if len(used) < 3:  # not a hotel-by-hotel table
+        return RATE_RE.sub("", text)
+    return text[:b0] + body + text[t1:]
 
 
 # ---- generated pages --------------------------------------------------------

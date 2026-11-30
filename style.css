@@ -144,8 +144,9 @@ thead th:first-child{left:0;z-index:1}
 .finder button{font:inherit;font-size:14px;font-weight:700;color:var(--muted);background:none;border:1px solid var(--line);border-radius:8px;padding:5px 12px;cursor:pointer}
 .finder button:hover{color:var(--fg);border-color:var(--muted)}
 tr[hidden]{display:none}
-td a[rel~="sponsored"]{display:inline-block;margin-top:4px;padding:4px 10px;border-radius:8px;background:var(--accent);color:var(--accent-ink);font-size:13.5px;font-weight:800;text-decoration:none;line-height:1.5;white-space:nowrap}
-td a[rel~="sponsored"]:hover{color:var(--accent-ink);filter:brightness(1.07)}
+.rate{display:block!important;width:fit-content;margin-top:6px!important}
+td a[rel~="sponsored"],.rate{display:inline-block;margin-top:4px;padding:4px 10px;border-radius:8px;background:var(--accent);color:var(--accent-ink);font-size:13.5px;font-weight:800;text-decoration:none;line-height:1.5;white-space:nowrap}
+td a[rel~="sponsored"]:hover,.rate:hover{color:var(--accent-ink);filter:brightness(1.07)}
 main:has(#finder) article{max-width:1000px}
 
 /* article extras */
