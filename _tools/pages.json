@@ -49,6 +49,13 @@
           ]
         },
         {
+          "name": "료칸·캡슐호텔",
+          "pages": [
+            "fukuoka-ryokan",
+            "fukuoka-capsule-hotels"
+          ]
+        },
+        {
           "name": "기준별로 비교",
           "pages": [
             "fukuoka-hotel-finder",
@@ -160,6 +167,12 @@
       "hub": false,
       "lead": "간사이공항에서 난카이 전철로 바로 닿는 난바부터 정리하고 있습니다.",
       "groups": [
+        {
+          "name": "먼저 지역 고르기",
+          "pages": [
+            "osaka-where-to-stay"
+          ]
+        },
         {
           "name": "난바 호텔",
           "pages": [
@@ -570,6 +583,24 @@
       "kind": "hotel",
       "ogcard": true,
       "badge": "도미인 프리미엄 캐널시티마에"
+    },
+    "fukuoka-ryokan": {
+      "card": "후쿠오카 료칸 추천 7곳",
+      "blurb": "하카타에서 JR 15분 후쓰카이치·버스로 가는 하라즈루 온천 료칸, 객실 온천·요금 비교",
+      "kind": "hotels",
+      "badge": "후쿠오카 료칸"
+    },
+    "fukuoka-capsule-hotels": {
+      "card": "후쿠오카 캡슐호텔 추천 6곳",
+      "blurb": "하카타·나카스·텐진 1인 가성비 숙소, 대욕장·여성 구역·캡슐 크기·로커 비교",
+      "kind": "hotels",
+      "badge": "캡슐호텔"
+    },
+    "osaka-where-to-stay": {
+      "card": "오사카 숙소 위치 추천: 난바·우메다·USJ",
+      "blurb": "처음이면 어디? 라피트·하루카·교토 당일치기·USJ 동선으로 고르는 숙소 지역",
+      "kind": "guide",
+      "badge": "오사카 숙소 위치"
     }
   }
 }
