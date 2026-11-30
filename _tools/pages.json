@@ -199,17 +199,17 @@
   "pages": {
     "fukuoka-where-to-stay": {
       "card": "후쿠오카 숙소 위치 추천: 하카타역 vs 텐진 vs 나카스",
-      "blurb": "공항·신칸센·다자이후·유후인·야타이 동선 기준 지역 비교와 일정별 추천",
+      "blurb": "처음이면 어디? 공항·신칸센·쇼핑·야타이·유후인 동선으로 고르는 숙소 지역",
       "kind": "guide"
     },
     "hakata-station-hakataguchi-hotels": {
-      "card": "하카타역 하카타구치 근처 호텔 추천 7곳",
-      "blurb": "무료 조식·천연온천 호텔부터 고급 호텔까지 객실 크기·침대 폭·조식 가격 비교",
+      "card": "하카타역 호텔 추천 7곳 (하카타구치 쪽)",
+      "blurb": "무료 조식·천연온천 가성비 호텔부터 고급 호텔까지, 텐진 쪽으로 다니기 편한 서쪽 출구 숙소",
       "kind": "hotels"
     },
     "hakata-station-chikushiguchi-hotels": {
-      "card": "하카타역 치쿠시구치 근처 호텔 추천 7곳",
-      "blurb": "도보 5분 이내 호텔의 객실 크기·침대 폭·대욕장·조식 가격 비교",
+      "card": "하카타역 호텔 추천 7곳 (치쿠시구치 쪽)",
+      "blurb": "신칸센 출구에서 걸어서 5분 안쪽, 가성비·대욕장·넓은 객실 호텔",
       "kind": "hotels"
     },
     "hotel-forza-hakata-chikushiguchi-1-vs-2": {
@@ -224,12 +224,12 @@
     },
     "fukuoka-tenjin-hotels": {
       "card": "후쿠오카 텐진 호텔 추천 8곳",
-      "blurb": "역 직결·대욕장·사우나·가성비 호텔의 객실 크기·침대 폭·조식 가격 비교",
+      "blurb": "쇼핑·야타이 가까운 텐진 숙소, 역 직결·대욕장·사우나·가성비 호텔 비교",
       "kind": "hotels"
     },
     "fukuoka-nakasu-canal-city-hotels": {
       "card": "후쿠오카 나카스·캐널시티 호텔 추천 7곳",
-      "blurb": "야타이 가까운 호텔의 대욕장·조식·객실 크기 비교 (도미인부터 그랜드 하얏트까지)",
+      "blurb": "하카타역과 텐진 사이 걸어 다니기 좋은 숙소, 대욕장·무료 야식 라멘·조식 비교",
       "kind": "hotels"
     },
     "fukuoka-airport-to-hakata-tenjin": {
