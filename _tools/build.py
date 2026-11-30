@@ -25,7 +25,7 @@ CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
 SITE = CFG["site"]
 URL = SITE["url"]
 NAME = SITE["name"]
-CSS_VER = "5"
+CSS_VER = "6"
 TODAY = datetime.date.today().isoformat()
 GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 NAVER_VERIFY = ('<meta name="naver-site-verification" content="6a9e6e4375dc405a54ae610f2441c76fa3ed1915" />\n'
