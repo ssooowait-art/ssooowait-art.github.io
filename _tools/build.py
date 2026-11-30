@@ -25,7 +25,7 @@ CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
 SITE = CFG["site"]
 URL = SITE["url"]
 NAME = SITE["name"]
-CSS_VER = "6"
+CSS_VER = "7"
 TODAY = datetime.date.today().isoformat()
 GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 NAVER_VERIFY = ('<meta name="naver-site-verification" content="6a9e6e4375dc405a54ae610f2441c76fa3ed1915" />\n'
@@ -272,7 +272,10 @@ def upgrade_article(slug, metas):
     text = re.sub(r"<h2([^>]*)>(.*?)</h2>", h2, text, flags=re.S)
     if len(heads) >= 4:
         lis = "".join(f'<li><a href="#{i}">{esc(html.unescape(t))}</a></li>' for i, t in heads)
-        toc = f'<nav class="toc" aria-label="목차"><p>목차</p><ul>{lis}</ul></nav>'
+        # open on wide screens; the inline script closes it on phones before first paint (open without JS)
+        toc = (f'<nav class="toc" aria-label="목차"><details open><summary>목차 <span class="toc-n">{len(heads)}개 항목</span></summary>'
+               f'<ul>{lis}</ul></details>'
+               '<script>if(matchMedia("(max-width:560px)").matches)document.currentScript.previousElementSibling.open=false</script></nav>')
 
         def before_first_h2(t, b):
             i = t.find("<h2")
