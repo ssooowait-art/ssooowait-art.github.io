@@ -162,7 +162,7 @@ def thumb_for(image_url):
     return (f"/images/thumb/{out.name}", 480, 270)
 
 
-KIND_LABEL = {"hotels": "호텔 비교", "transit": "교통", "guide": "지역 가이드", "compare": "기준별 비교"}
+KIND_LABEL = {"hotels": "호텔 비교", "transit": "교통", "guide": "지역 가이드", "compare": "기준별 비교", "hotel": "호텔별 정리"}
 
 
 def card_html(meta):
@@ -394,6 +394,12 @@ def page(title, desc, canonical, body, graph, og_image=None, extra_head="", noin
 def region_sections(region, metas, level=2):
     out = []
     for g in region["groups"]:
+        if g.get("list"):  # long groups (one page per hotel): plain links, hub page only
+            if level == 2:
+                lis = "".join(f'<li><a href="/{s}/">{esc(metas[s]["card"])}</a></li>' for s in g["pages"])
+                out.append(f'<h{level}>{esc(g["name"])}</h{level}><p>호텔 한 곳씩 객실 크기, 침대 폭, 대욕장, 조식, '
+                           f'체크인·체크아웃을 정리한 글입니다.</p><ul style="columns:17em;column-gap:28px">{lis}</ul>')
+            continue
         cards = "".join(card_html(metas[s]) for s in g["pages"])
         out.append(f'<h{level}>{esc(g["name"])}</h{level}><div class="cards">{cards}</div>')
     return "\n".join(out)
@@ -401,7 +407,7 @@ def region_sections(region, metas, level=2):
 
 def build_home(metas):
     slugs = all_slugs()
-    latest = sorted(slugs, key=lambda s: (metas[s]["published"], metas[s]["modified"]), reverse=True)[:4]
+    latest = sorted((s for s in slugs if CFG["pages"][s].get("kind") != "hotel"), key=lambda s: (metas[s]["published"], metas[s]["modified"]), reverse=True)[:4]
     body = [f"""<section class="hero">
 <h1>일본 숙소, 숫자로 비교합니다</h1>
 <p>객실이 몇 ㎡인지, 침대 폭이 몇 cm인지, 역에서 몇 분 걷는지. 예약 전에 실제로 고민되는 기준을 호텔 공식 자료에서 확인해 표로 정리합니다. 확인한 날짜는 글마다 적어 둡니다.</p>
