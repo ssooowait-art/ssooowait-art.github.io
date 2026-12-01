@@ -11,20 +11,31 @@ import json, math, pathlib, re, html
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GEO = json.loads((ROOT / "_tools" / "geo.json").read_text("utf-8"))
-ST, HT = GEO["stations"], GEO["hotels"]
-BASE = json.loads((ROOT / "_tools" / "map_fukuoka.json").read_text("utf-8"))
+HT = GEO["hotels"]
 esc = html.escape
 W, H = 360, 270
-MX = 111320 * math.cos(math.radians(BASE["lat0"]))
 MY = 110540
-
-LINES = [("kuko", ["airport", "higashihie", "hakata", "gion", "nakasu", "tenjin", "akasaka", "ohori", "tojinmachi", "nishijin", "fujisaki"]),
-         ("nanakuma", ["hakata", "kushida", "tenjinminami", "watanabe", "yakuin"])]
-NEAR = ["hakata", "gion", "nakasu", "tenjin", "tenjinminami", "kushida", "nishitetsu", "watanabe", "akasaka", "higashihie",
-        "nishijin", "tojinmachi"]
-MAIN = ["hakata", "gion", "nakasu", "tenjin", "tenjinminami", "kushida", "higashihie", "nishitetsu", "akasaka", "watanabe"]
 ROAD_M = [14, 20, 11, 6, 4]          # drawn width in metres per road class
 ROAD_MIN = [1.6, 2.0, 1.2, 0.7, 0.5]  # and the least width in px
+_base = {}
+
+
+def use(region):
+    """switch the module to one region: its stations, lines and base map"""
+    global ST, BASE, LINES, NEAR, MAIN, CORE, REFS, MX, REGION
+    r = GEO["regions"][region]
+    if region not in _base:
+        _base[region] = json.loads((ROOT / "_tools" / f"map_{r.get('base', region)}.json").read_text("utf-8"))
+    REGION, BASE, ST = region, _base[region], r["stations"]
+    LINES = r.get("lines", [])
+    NEAR = r.get("near", list(ST))
+    MAIN = r.get("main", list(ST))
+    CORE = r.get("core", MAIN)
+    REFS = r.get("refs", [])
+    MX = 111320 * math.cos(math.radians(BASE["lat0"]))
+
+
+use("fukuoka")
 
 
 def xy(p):
@@ -47,11 +58,14 @@ def nearest(p):
     return k, dist(p, ST[k])
 
 
-def figure(pins, frame=("hakata", "tenjin"), show=None, minspan=500, note="", lead=""):
+def figure(pins, frame=None, show=None, minspan=500, note="", lead="", region="fukuoka", dots=False):
     """pins: [(hotel key, label)]. frame: station keys that must be inside the picture.
     show: station keys to draw (default: the central stations). minspan: least width of the picture in metres."""
-    single = len(pins) == 1
-    pts = [xy(HT[k]) for k, _ in pins] + [xy(ST[s]) for s in frame]
+    use(region)
+    if frame is None:
+        frame = REFS
+    single = len(pins) == 1 and not dots
+    pts = [xy(HT[p[0]]) for p in pins] + [xy(ST[s]) for s in frame]
     x0, x1 = min(p[0] for p in pts), max(p[0] for p in pts)
     y0, y1 = min(p[1] for p in pts), max(p[1] for p in pts)
     pad = max(x1 - x0, y1 - y0, minspan) * 0.16 + 50
@@ -86,8 +100,8 @@ def figure(pins, frame=("hakata", "tenjin"), show=None, minspan=500, note="", le
 
     detail = sc >= 0.2
     if show is None:
-        show = MAIN if detail else ["hakata", "gion", "nakasu", "tenjin", "tenjinminami", "kushida"]
-    o = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{esc(", ".join(l for _, l in pins) or "후쿠오카 시내")} 위치 지도">']
+        show = MAIN if detail else CORE
+    o = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{esc(", ".join(p[1] for p in pins) or "후쿠오카 시내")} 위치 지도">']
     for cls, key in (("m-water", "sea"), ("m-water", "water"), ("m-park", "parks")):
         ds = "".join(d(f, True) for f in BASE[key] if vis(f))
         if ds:
@@ -104,7 +118,8 @@ def figure(pins, frame=("hakata", "tenjin"), show=None, minspan=500, note="", le
     if ds:
         o.append(f'<path class="m-bld" d="{ds}"/>')
     for name, keys in LINES:
-        o.append(f'<polyline class="m-{name}" points="' + " ".join(f"{P(ST[k])[0]:.1f},{P(ST[k])[1]:.1f}" for k in keys) + '"/>')
+        if all(k in ST for k in keys):
+            o.append(f'<polyline class="m-{name}" points="' + " ".join(f"{P(ST[k])[0]:.1f},{P(ST[k])[1]:.1f}" for k in keys) + '"/>')
     if single:
         hx, hy = P(HT[pins[0][0]])
         for r in ((200, 400) if sc > 0.3 else (500, 1000) if sc > 0.09 else (1000, 3000)):
@@ -128,7 +143,7 @@ def figure(pins, frame=("hakata", "tenjin"), show=None, minspan=500, note="", le
 
     CAND = ((0, -7, "middle"), (0, 14, "middle"), (7, 3.5, "start"), (-7, 3.5, "end"),
             (6, -6, "start"), (-6, -6, "end"), (6, 13, "start"), (-6, 13, "end"))
-    busy = [(a - 7, b - 7, a + 7, b + 7) for a, b in (P(HT[k]) for k, _ in pins)]
+    busy = [(a - (3 if dots else 7), b - (3 if dots else 7), a + (3 if dots else 7), b + (3 if dots else 7)) for a, b in (P(HT[p[0]]) for p in pins)]
     if single:
         px, py = P(HT[pins[0][0]])
         hanc = "start" if px < W * 0.3 else ("end" if px > W * 0.7 else "middle")
@@ -161,16 +176,20 @@ def figure(pins, frame=("hakata", "tenjin"), show=None, minspan=500, note="", le
                 lab.append(f'<text class="m-bl" x="{q[0] + dx:.1f}" y="{q[1] + dy:.1f}" text-anchor="{anc}">{esc(m["ko"])}</text>')
                 break
     o += lab
-    ap = P(ST["airport"])
-    if not inside(ap) and inside(P(ST["hakata"])):
+    ap = P(ST["airport"]) if "airport" in ST and REGION == "fukuoka" else (0, 0)
+    if REGION == "fukuoka" and not inside(ap) and inside(P(ST["hakata"])):
         hk, hh = P(ST["hakata"]), P(ST["higashihie"])
         ey = hk[1] + (hh[1] - hk[1]) * (W - 6 - hk[0]) / (hh[0] - hk[0])
         if 10 < ey < H:
             o.append(f'<text class="m-mut" x="{W - 5}" y="{ey - 5:.1f}" text-anchor="end">공항 →</text>')
     placed = []
-    for i, (k, label) in enumerate(pins, 1):
+    for i, (k, label, *num) in enumerate(pins, 1):
+        i = num[0] if num else i
         tx, ty = P(HT[k])
         px, py = tx, ty
+        if dots:
+            o.append(f'<circle class="m-pin" cx="{px:.1f}" cy="{py:.1f}" r="3.2"/>')
+            continue
         if single:
             o.append(f'<circle class="m-pin" cx="{px:.1f}" cy="{py:.1f}" r="6"/>')
             o.append(f'<text class="m-pinl" x="{hlx:.1f}" y="{hly:.1f}" text-anchor="{hanc}">{esc(label)}</text>')
@@ -198,18 +217,18 @@ def figure(pins, frame=("hakata", "tenjin"), show=None, minspan=500, note="", le
     if single:
         p = HT[pins[0][0]]
         nk, nd = nearest(p)
-        parts = [f'{ST[s]["ko"]} {fmt(dist(p, ST[s]))}' for s in ("hakata", "tenjin")]
-        if nk not in ("hakata", "tenjin"):
+        parts = [f'{ST[s]["ko"]} {fmt(dist(p, ST[s]))}' for s in REFS]
+        if nk not in REFS:
             parts.insert(0, f'{ST[nk]["ko"]} {fmt(nd)}')
         cap = lead or (f'{esc(pins[0][1])}에서 직선거리로 ' + ", ".join(parts) + "입니다. 점선 원은 호텔에서 같은 거리를 이은 선입니다.")
         lst = ""
-    elif pins:
+    elif pins and not dots:
         cap = lead or "번호는 아래 목록의 호텔입니다."
         rows = []
-        for k, label in pins:
+        for i, (k, label, *num) in enumerate(pins, 1):
             nk, nd = nearest(HT[k])
-            extra = "" if nk == "hakata" else f', 하카타역 {fmt(dist(HT[k], ST["hakata"]))}'
-            rows.append(f'<li>{esc(label)}: {ST[nk]["ko"]} {fmt(nd)}{extra}</li>')
+            extra = "" if not REFS or nk == REFS[0] else f', {ST[REFS[0]]["ko"]} {fmt(dist(HT[k], ST[REFS[0]]))}'
+            rows.append(f'<li value="{num[0] if num else i}">{esc(label)}: {ST[nk]["ko"]} {fmt(nd)}{extra}</li>')
         lst = '\n<ol class="map-list">\n' + "\n".join(rows) + "\n</ol>"
     else:
         cap, lst = lead, ""
@@ -217,8 +236,14 @@ def figure(pins, frame=("hakata", "tenjin"), show=None, minspan=500, note="", le
     return f'<figure class="map">\n' + "\n".join(o) + lst + f"\n<figcaption>{cap}</figcaption>\n</figure>"
 
 
+def station_gap(a, b, region="fukuoka"):
+    use(region)
+    return fmt(dist(ST[a], ST[b]))
+
+
 def hotel_figures(key, label):
     """Two maps for one hotel: the streets around it, then the city centre with the main stations."""
+    use("fukuoka")
     nk, _ = nearest(HT[key])
     close = figure([(key, label)], frame=(nk,), minspan=760,
                    lead=f'{esc(label)} 주변 지도입니다. 골목과 가까운 역, 주요 건물을 표시했습니다. 점선 원은 호텔에서 200m, 400m입니다.')
@@ -235,6 +260,12 @@ def area_pins(area):
     return out
 
 
+def all_pins(bath=False):
+    d = json.loads((ROOT / "_tools" / "hotels_fukuoka.json").read_text("utf-8"))
+    return [(h.get("slug") or ("forza1" if h["short"].endswith("1") else "forza2"), h["short"]) for h in d["hotels"] if h.get("bath") or not bath]
+
+
+CENTER = "하카타역에서 텐진역까지는 직선거리로 " + station_gap("hakata", "tenjin") + ", 나카스카와바타역은 그 사이에 있습니다."
 FORZA = [("forza1", "포르자 치쿠시구치 1"), ("forza2", "포르자 치쿠시구치 2")]
 PRINCE = [("prince", "프린스 호텔 모모치하마")]
 BOTH = [("hilton", "힐튼 후쿠오카 시호크"), ("prince", "프린스 호텔 모모치하마")]
@@ -251,6 +282,19 @@ PAGES = {
     "fukuoka-prince-hotel-momochihama": ([(lambda: PRINCE, dict(MOMO_NEAR, lead="프린스 호텔 모모치하마 주변 지도입니다. 가장 가까운 지하철역인 니시진역도 직선거리로 약 1.4km라서 보통 버스를 탑니다.")),
                                           (lambda: PRINCE, MOMOCHI)], "위치와 가는 법 <small>후쿠오카 타워 바로 옆</small></h2>\n"),
     "fukuoka-momochi-hotels": ([(lambda: BOTH, MOMO_NEAR), (lambda: BOTH, MOMOCHI)], None),
+    "hakata-gion-hotels": ([(lambda: [("mitsui-gion", "미쓰이 가든 기온"), ("torifito", "토리피토 하카타 기온"), ("bouncee", "BOUNCEE by RIHGA"), ("tabigoya", "TABIGOYA 하카타 기온"), ("daiwa-gion", "다이와 로이넷 하카타 기온"), ("daiwa-reisen", "다이와 로이넷 하카타 레이센 PREMIER")],
+                             dict(frame=("gion", "kushida", "hakata", "nakasu")))], None),
+    "fukuoka-capsule-hotels": ([(lambda: [("9h-nakasu", "나인아워즈 나카스카와바타역"), ("9h-hakata", "나인아워즈 하카타역"), ("hearts", "HEARTS 캡슐호텔&스파 하카타"), ("firstcabin", "퍼스트 캐빈 하카타"), ("millennials", "더 밀레니얼즈 후쿠오카"), ("grandcabin", "그랜드 캐빈 텐진미나미")],
+                                 dict(frame=("hakata", "nakasu", "yakuin")))], None),
+    "fukuoka-new-hotels-2026": ([(lambda: [("one-fukuoka-hotel", "원 후쿠오카 호텔", 1), ("band", "밴드 호텔 하카타", 2), ("baselayer", "BASE LAYER HOTEL", 4), ("knot", "THE KNOT 텐진", 5), ("canal-city-fukuoka-washington-hotel", "캐널시티 워싱턴 호텔", 6), ("bouncee", "BOUNCEE by RIHGA", 7), ("tabigoya", "TABIGOYA 하카타 기온", 8)],
+                                  dict(frame=("hakata", "tenjin"), note="3번 프린스 호텔 모모치하마는 텐진역에서 서쪽으로 약 4.5km 떨어져 있어 이 지도 밖입니다."))], None),
+    "fukuoka-where-to-stay": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="후쿠오카 시내 중심부 지도입니다. " + CENTER))], None),
+    "fukuoka-3-days-itinerary-where-to-stay": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="숙소 후보 지역인 하카타역, 나카스, 텐진의 위치입니다. " + CENTER))], None),
+    "fukuoka-yatai-guide": ([(lambda: [], dict(frame=("nakasu", "tenjin", "tenjinminami", "kushida"), lead="야타이가 모여 있는 나카스와 텐진 일대 지도입니다."))], None),
+    "fukuoka-hotel-finder": ([(lambda: all_pins(), dict(dots=True, lead="주황 점이 이 글의 호텔 29곳입니다. " + CENTER))], None),
+    "fukuoka-hotel-bed-width": ([(lambda: all_pins(), dict(dots=True, lead="주황 점이 이 글의 호텔 29곳입니다. " + CENTER))], None),
+    "fukuoka-hotel-breakfast-checkout": ([(lambda: all_pins(), dict(dots=True, lead="주황 점이 이 글의 호텔 29곳입니다. " + CENTER))], None),
+    "fukuoka-hotels-with-public-bath": ([(lambda: all_pins(bath=True), dict())], None),
 }
 
 

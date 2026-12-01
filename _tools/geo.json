@@ -1,187 +1,237 @@
 {
  "_note": "Coordinates for the location sketches (maps.py). Stations and most hotels from OpenStreetMap (2026-12-01); the rest from the hotel's official address through the GSI address search.",
- "stations": {
-  "hakata": {
-   "lat": 33.59,
-   "lon": 130.4204,
-   "ko": "하카타역",
-   "lab": [
-    0,
-    14,
-    "middle"
-   ]
-  },
-  "gion": {
-   "lat": 33.59432,
-   "lon": 130.41435,
-   "ko": "기온역",
-   "lab": [
-    0,
-    -7,
-    "middle"
-   ]
-  },
-  "nakasu": {
-   "lat": 33.59473,
-   "lon": 130.40641,
-   "ko": "나카스카와바타역",
-   "lab": [
-    0,
-    -7,
-    "middle"
-   ]
-  },
-  "tenjin": {
-   "lat": 33.59126,
-   "lon": 130.39863,
-   "ko": "텐진역",
-   "lab": [
-    -6,
-    -6,
-    "end"
-   ]
-  },
-  "tenjinminami": {
-   "lat": 33.5886,
-   "lon": 130.40246,
-   "ko": "텐진미나미역",
-   "lab": [
-    0,
-    14,
-    "middle"
-   ]
-  },
-  "kushida": {
-   "lat": 33.59132,
-   "lon": 130.41154,
-   "ko": "쿠시다진자마에역",
-   "lab": [
-    0,
-    14,
-    "middle"
-   ]
-  },
-  "nishitetsu": {
-   "lat": 33.58925,
-   "lon": 130.39942,
-   "ko": "니시테츠 후쿠오카(텐진)역",
-   "lab": [
-    6,
-    12,
-    "start"
-   ]
-  },
-  "watanabe": {
-   "lat": 33.58389,
-   "lon": 130.40515,
-   "ko": "와타나베도리역",
-   "lab": [
-    6,
-    4,
-    "start"
-   ]
-  },
-  "yakuin": {
-   "lat": 33.5817,
-   "lon": 130.40182,
-   "ko": "야쿠인역",
-   "lab": [
-    6,
-    4,
-    "start"
-   ]
-  },
-  "akasaka": {
-   "lat": 33.58908,
-   "lon": 130.39036,
-   "ko": "아카사카역",
-   "lab": [
-    0,
-    14,
-    "middle"
-   ]
-  },
-  "ohori": {
-   "lat": 33.59011,
-   "lon": 130.37876,
-   "ko": "오호리코엔역",
-   "lab": [
-    0,
-    14,
-    "middle"
-   ]
-  },
-  "tojinmachi": {
-   "lat": 33.59022,
-   "lon": 130.37024,
-   "ko": "도진마치역",
-   "lab": [
-    0,
-    14,
-    "middle"
-   ]
-  },
-  "nishijin": {
-   "lat": 33.58373,
-   "lon": 130.35946,
-   "ko": "니시진역",
-   "lab": [
-    0,
-    14,
-    "middle"
-   ]
-  },
-  "fujisaki": {
-   "lat": 33.58136,
-   "lon": 130.34834,
-   "ko": "후지사키역",
-   "lab": [
-    0,
-    14,
-    "middle"
-   ]
-  },
-  "higashihie": {
-   "lat": 33.58983,
-   "lon": 130.43129,
-   "ko": "히가시히에역",
-   "lab": [
-    0,
-    14,
-    "middle"
-   ]
-  },
-  "airport": {
-   "lat": 33.59732,
-   "lon": 130.44818,
-   "ko": "후쿠오카공항역",
-   "lab": [
-    -6,
-    -6,
-    "end"
-   ]
-  },
-  "canal": {
-   "lat": 33.58967,
-   "lon": 130.41114,
-   "ko": "캐널시티",
-   "lab": [
-    -6,
-    10,
-    "end"
+ "regions": {
+  "fukuoka": {
+   "stations": {
+    "hakata": {
+     "lat": 33.59,
+     "lon": 130.4204,
+     "ko": "하카타역",
+     "lab": [
+      0,
+      14,
+      "middle"
+     ]
+    },
+    "gion": {
+     "lat": 33.59432,
+     "lon": 130.41435,
+     "ko": "기온역",
+     "lab": [
+      0,
+      -7,
+      "middle"
+     ]
+    },
+    "nakasu": {
+     "lat": 33.59473,
+     "lon": 130.40641,
+     "ko": "나카스카와바타역",
+     "lab": [
+      0,
+      -7,
+      "middle"
+     ]
+    },
+    "tenjin": {
+     "lat": 33.59126,
+     "lon": 130.39863,
+     "ko": "텐진역",
+     "lab": [
+      -6,
+      -6,
+      "end"
+     ]
+    },
+    "tenjinminami": {
+     "lat": 33.5886,
+     "lon": 130.40246,
+     "ko": "텐진미나미역",
+     "lab": [
+      0,
+      14,
+      "middle"
+     ]
+    },
+    "kushida": {
+     "lat": 33.59132,
+     "lon": 130.41154,
+     "ko": "쿠시다진자마에역",
+     "lab": [
+      0,
+      14,
+      "middle"
+     ]
+    },
+    "nishitetsu": {
+     "lat": 33.58925,
+     "lon": 130.39942,
+     "ko": "니시테츠 후쿠오카(텐진)역",
+     "lab": [
+      6,
+      12,
+      "start"
+     ]
+    },
+    "watanabe": {
+     "lat": 33.58389,
+     "lon": 130.40515,
+     "ko": "와타나베도리역",
+     "lab": [
+      6,
+      4,
+      "start"
+     ]
+    },
+    "yakuin": {
+     "lat": 33.5817,
+     "lon": 130.40182,
+     "ko": "야쿠인역",
+     "lab": [
+      6,
+      4,
+      "start"
+     ]
+    },
+    "akasaka": {
+     "lat": 33.58908,
+     "lon": 130.39036,
+     "ko": "아카사카역",
+     "lab": [
+      0,
+      14,
+      "middle"
+     ]
+    },
+    "ohori": {
+     "lat": 33.59011,
+     "lon": 130.37876,
+     "ko": "오호리코엔역",
+     "lab": [
+      0,
+      14,
+      "middle"
+     ]
+    },
+    "tojinmachi": {
+     "lat": 33.59022,
+     "lon": 130.37024,
+     "ko": "도진마치역",
+     "lab": [
+      0,
+      14,
+      "middle"
+     ]
+    },
+    "nishijin": {
+     "lat": 33.58373,
+     "lon": 130.35946,
+     "ko": "니시진역",
+     "lab": [
+      0,
+      14,
+      "middle"
+     ]
+    },
+    "fujisaki": {
+     "lat": 33.58136,
+     "lon": 130.34834,
+     "ko": "후지사키역",
+     "lab": [
+      0,
+      14,
+      "middle"
+     ]
+    },
+    "higashihie": {
+     "lat": 33.58983,
+     "lon": 130.43129,
+     "ko": "히가시히에역",
+     "lab": [
+      0,
+      14,
+      "middle"
+     ]
+    },
+    "airport": {
+     "lat": 33.59732,
+     "lon": 130.44818,
+     "ko": "후쿠오카공항역",
+     "lab": [
+      -6,
+      -6,
+      "end"
+     ]
+    }
+   },
+   "lines": [
+    [
+     "kuko",
+     [
+      "airport",
+      "higashihie",
+      "hakata",
+      "gion",
+      "nakasu",
+      "tenjin",
+      "akasaka",
+      "ohori",
+      "tojinmachi",
+      "nishijin",
+      "fujisaki"
+     ]
+    ],
+    [
+     "nanakuma",
+     [
+      "hakata",
+      "kushida",
+      "tenjinminami",
+      "watanabe",
+      "yakuin"
+     ]
+    ]
    ],
-   "landmark": 1
-  },
-  "tower": {
-   "lat": 33.59327,
-   "lon": 130.35149,
-   "ko": "후쿠오카 타워",
-   "lab": [
-    6,
-    -6,
-    "start"
+   "near": [
+    "hakata",
+    "gion",
+    "nakasu",
+    "tenjin",
+    "tenjinminami",
+    "kushida",
+    "nishitetsu",
+    "watanabe",
+    "akasaka",
+    "higashihie",
+    "nishijin",
+    "tojinmachi",
+    "yakuin"
    ],
-   "landmark": 1
+   "main": [
+    "hakata",
+    "gion",
+    "nakasu",
+    "tenjin",
+    "tenjinminami",
+    "kushida",
+    "higashihie",
+    "nishitetsu",
+    "akasaka",
+    "watanabe",
+    "yakuin"
+   ],
+   "core": [
+    "hakata",
+    "gion",
+    "nakasu",
+    "tenjin",
+    "tenjinminami",
+    "kushida"
+   ],
+   "refs": [
+    "hakata",
+    "tenjin"
+   ]
   }
  },
  "hotels": {
@@ -339,6 +389,81 @@
    "lat": 33.59483,
    "lon": 130.35917,
    "src": "OpenStreetMap"
+  },
+  "mitsui-gion": {
+   "lat": 33.59048,
+   "lon": 130.41364,
+   "src": "OpenStreetMap"
+  },
+  "torifito": {
+   "lat": 33.59487,
+   "lon": 130.41089,
+   "src": "OpenStreetMap"
+  },
+  "bouncee": {
+   "lat": 33.59083,
+   "lon": 130.41334,
+   "src": "address 博多区祇園町5-1 via GSI address search"
+  },
+  "tabigoya": {
+   "lat": 33.59085,
+   "lon": 130.41304,
+   "src": "address 博多区祇園町6-18 via GSI address search"
+  },
+  "daiwa-gion": {
+   "lat": 33.5934,
+   "lon": 130.41371,
+   "src": "OpenStreetMap"
+  },
+  "daiwa-reisen": {
+   "lat": 33.59314,
+   "lon": 130.412338,
+   "src": "address 博多区冷泉町2-7 via GSI address search"
+  },
+  "9h-nakasu": {
+   "lat": 33.595295,
+   "lon": 130.405487,
+   "src": "address 博多区下川端町3 (Hakata Riverain) via GSI address search"
+  },
+  "9h-hakata": {
+   "lat": 33.58892,
+   "lon": 130.41662,
+   "src": "OpenStreetMap"
+  },
+  "hearts": {
+   "lat": 33.58732,
+   "lon": 130.41987,
+   "src": "OpenStreetMap"
+  },
+  "firstcabin": {
+   "lat": 33.593967,
+   "lon": 130.405731,
+   "src": "address 博多区中洲3-7-24 via GSI address search"
+  },
+  "millennials": {
+   "lat": 33.59386,
+   "lon": 130.40474,
+   "src": "OpenStreetMap"
+  },
+  "grandcabin": {
+   "lat": 33.581223,
+   "lon": 130.400558,
+   "src": "address 中央区薬院3-3-33 via GSI address search"
+  },
+  "band": {
+   "lat": 33.5882,
+   "lon": 130.40854,
+   "src": "address 中央区春吉2-4-14 via GSI address search"
+  },
+  "baselayer": {
+   "lat": 33.58087,
+   "lon": 130.4077,
+   "src": "address 中央区清川1-14-15 via GSI address search"
+  },
+  "knot": {
+   "lat": 33.58751,
+   "lon": 130.39391,
+   "src": "address 中央区大名1-9-63 via GSI address search"
   }
  }
 }
