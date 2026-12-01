@@ -281,6 +281,8 @@ CENTER = "하카타역에서 텐진역까지는 직선거리로 " + station_gap(
 FORZA = [("forza1", "포르자 치쿠시구치 1"), ("forza2", "포르자 치쿠시구치 2")]
 PRINCE = [("prince", "프린스 호텔 모모치하마")]
 BOTH = [("hilton", "힐튼 후쿠오카 시호크"), ("prince", "프린스 호텔 모모치하마")]
+HILTON = [("hilton", "힐튼 후쿠오카 씨호크")]
+MITSUI_GION = [("mitsui-gion", "미쓰이 가든 호텔 기온")]
 MOMOCHI = dict(frame=("hakata", "tenjin", "nishijin", "tojinmachi"), show=["hakata", "tenjin", "nishijin", "tojinmachi"])
 MOMO_NEAR = dict(frame=("nishijin", "tojinmachi"), show=["nishijin", "tojinmachi", "fujisaki"], minspan=1500)
 # slug -> ([(pins, figure options)], text the block goes right after; None = just before the table of contents)
@@ -293,6 +295,12 @@ PAGES = {
     "hotel-forza-hakata-chikushiguchi-2": ([(lambda: FORZA, dict(frame=("hakata",)))], None),
     "fukuoka-prince-hotel-momochihama": ([(lambda: PRINCE, dict(MOMO_NEAR, lead="프린스 호텔 모모치하마 주변 지도입니다. 가장 가까운 지하철역인 니시진역도 직선거리로 약 1.4km라서 보통 버스를 탑니다.")),
                                           (lambda: PRINCE, MOMOCHI)], "위치와 가는 법 <small>후쿠오카 타워 바로 옆</small></h2>\n"),
+    "hilton-fukuoka-sea-hawk": ([(lambda: HILTON, dict(MOMO_NEAR, lead="힐튼 후쿠오카 씨호크 주변 지도입니다. 가장 가까운 지하철역인 도진마치역도 직선거리로 약 1.1km라서 보통 버스를 탑니다.")),
+                                 (lambda: HILTON, MOMOCHI)], "위치와 가는 법 <small>돔 바로 옆, 버스 정류장에서 1분</small></h2>
+"),
+    "mitsui-garden-hotel-fukuoka-gion": ([(lambda: MITSUI_GION, dict(frame=("gion",), minspan=760, lead="미쓰이 가든 호텔 기온 주변 지도입니다. 골목과 가까운 역, 주요 건물을 표시했습니다. 점선 원은 호텔에서 200m, 400m입니다.")),
+                                          (lambda: MITSUI_GION, dict(frame=("gion", "kushida", "hakata", "nakasu")))], "위치와 가는 법 <small>하카타역에서 걸어서 약 7분</small></h2>
+"),
     "fukuoka-momochi-hotels": ([(lambda: BOTH, MOMO_NEAR), (lambda: BOTH, MOMOCHI)], None),
     "hakata-gion-hotels": ([(lambda: [("mitsui-gion", "미쓰이 가든 기온"), ("torifito", "토리피토 하카타 기온"), ("bouncee", "BOUNCEE by RIHGA"), ("tabigoya", "TABIGOYA 하카타 기온"), ("daiwa-gion", "다이와 로이넷 하카타 기온"), ("daiwa-reisen", "다이와 로이넷 하카타 레이센 PREMIER")],
                              dict(frame=("gion", "kushida", "hakata", "nakasu")))], None),
@@ -307,7 +315,10 @@ PAGES = {
     "yufuin-ryokan": ([(lambda: [("y-sansuikan", "유후인 산스이칸", 1), ("y-shuhokan", "유후인 호텔 슈호칸", 2), ("y-makibanoie", "마키바노이에", 3), ("y-tamanoyu", "유후인 다마노유", 4), ("y-kamenoi", "가메노이 벳소", 6)], dict(region="yufuin", frame=("yufuin",), lead="유후인역에서 긴린코 호수까지의 마을 지도입니다. 번호는 글의 숙소 번호입니다.")),
                         (lambda: [("y-sansuikan", "유후인 산스이칸", 1), ("y-shuhokan", "유후인 호텔 슈호칸", 2), ("y-makibanoie", "마키바노이에", 3), ("y-tamanoyu", "유후인 다마노유", 4), ("y-hanayoshi", "하나요시", 5), ("y-kamenoi", "가메노이 벳소", 6), ("y-murata", "산소 무라타", 7), ("y-countryroad", "컨트리로드 유스호스텔", 8)], dict(region="yufuin", frame=("yufuin",), lead="숙소 8곳 전체 지도입니다. 5번, 7번, 8번은 마을에서 떨어져 있습니다.", note="8번은 번지 중심 좌표라 실제 위치와 조금 다를 수 있습니다."))], None),
     "fukuoka-ryokan": ([(lambda: [("r-daimaru", "다이마루 벳소", 1), ("r-daikanso", "다이칸소", 2), ("r-ivy", "아이비 호텔 지쿠시노", 3)],
-                         dict(region="futsukaichi", frame=("jr", "nishitetsu"), lead="후츠카이치 온천 지도입니다. 번호는 글의 숙소 번호입니다."))], "후츠카이치 온천 가는 법</h2>\n"),
+                         dict(region="futsukaichi", frame=("jr", "nishitetsu"), lead="후츠카이치 온천 지도입니다. 번호는 글의 숙소 번호입니다.")),
+                        (lambda: [("r-taisenkaku", "다이센카쿠", 4), ("r-onoya", "호텔 파렌스 오노야", 5)],
+                         dict(region="harazuru", frame=("oishi",), lead="하라즈루 온천 지도입니다. 번호는 글의 숙소 번호입니다.",
+                              note="6번 롯포칸과 7번 하라즈루노마이는 정확한 좌표를 확인하지 못해 지도에 넣지 않았습니다."))], "후츠카이치 온천 가는 법</h2>\n"),
     "osaka-where-to-stay": ([(lambda: [], dict(region="osaka", frame=("umeda", "namba", "usj", "tennoji"), show=["umeda", "namba", "usj", "tennoji", "shinsaibashi", "nishikujo", "kyobashi"],
                               lead="오사카 시내 지도입니다. JR 오사카역(우메다)에서 난바역까지 직선거리로 " + station_gap("umeda", "namba", "osaka") + ", 유니버설시티역까지 " + station_gap("umeda", "usj", "osaka") + "입니다."))], None),
     "hakata-to-dazaifu": ([(lambda: [], dict(region="kyushu", frame=("hakata", "dazaifu"), show=["hakata", "dazaifu"], link=[("hakata", "dazaifu")], minspan=20000,
@@ -327,6 +338,11 @@ PAGES = {
                  lead="간사이공항역에서 난카이 난바역까지 직선거리로 " + station_gap("kix", "namba", "kansai") + "입니다."))], None),
     "osaka-usj-hotels": ([(lambda: [("o-park-front", "더 파크 프런트 호텔"), ("o-kintetsu", "긴테츠 유니버설 시티"), ("o-keihan-tower", "게이한 유니버설 타워"), ("o-singulari", "더 싱귤라리 호텔"), ("o-port-vita", "유니버설 포트 비타"), ("o-port", "유니버설 포트"), ("o-liber", "리베르 호텔 오사카")],
                            dict(region="usj", frame=("city", "sakurajima")))], None),
+    "beppu-onsen-hotels": ([(lambda: [("b-amanek", "아마네쿠 벳푸 유라리", 1), ("b-kamenoi", "가메노이 호텔 벳푸", 2), ("b-shiragiku", "호텔 시라기쿠", 3), ("b-bokai", "유사이노야도 보카이", 4), ("b-suginoi", "스기노이 호텔", 5)],
+                             dict(region="beppu", frame=("beppu",), lead="벳푸역 주변과 스기노이 호텔 지도입니다. 번호는 글의 숙소 번호입니다.",
+                                  note="6번 산소 간나와엔과 7번 ANA 인터컨티넨탈은 북쪽 간나와 지역에 있고, 정확한 좌표를 확인하지 못해 지도에 넣지 않았습니다."))], None),
+    "fukuoka-airport-to-hakata-tenjin": ([(lambda: [], dict(frame=("airport", "hakata", "tenjin"), show=["airport", "higashihie", "hakata", "gion", "nakasu", "tenjin"], lead="후쿠오카공항역에서 직선거리로 하카타역 " + station_gap("airport", "hakata") + ", 텐진역 " + station_gap("airport", "tenjin") + "입니다. 지하철역은 국내선 터미널에 있습니다."))], None),
+    "hakata-chikushiguchi-to-fukuoka-airport": ([(lambda: [], dict(frame=("airport", "hakata", "tenjin"), show=["airport", "higashihie", "hakata", "gion", "nakasu", "tenjin"], lead="후쿠오카공항역에서 직선거리로 하카타역 " + station_gap("airport", "hakata") + ", 텐진역 " + station_gap("airport", "tenjin") + "입니다. 지하철역은 국내선 터미널에 있습니다."))], None),
     "fukuoka-where-to-stay": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="후쿠오카 시내 중심부 지도입니다. " + CENTER))], None),
     "fukuoka-3-days-itinerary-where-to-stay": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="숙소 후보 지역인 하카타역, 나카스, 텐진의 위치입니다. " + CENTER))], None),
     "fukuoka-yatai-guide": ([(lambda: [], dict(frame=("nakasu", "tenjin", "tenjinminami", "kushida"), lead="야타이가 모여 있는 나카스와 텐진 일대 지도입니다."))], None),

@@ -530,6 +530,40 @@
    "refs": [
     "city"
    ]
+  },
+  "beppu": {
+   "stations": {
+    "beppu": {
+     "lat": 33.2796,
+     "lon": 131.5003,
+     "ko": "JR 벳푸역"
+    },
+    "daigaku": {
+     "lat": 33.313,
+     "lon": 131.4994,
+     "ko": "벳푸다이가쿠역"
+    },
+    "higashi": {
+     "lat": 33.2677,
+     "lon": 131.5106,
+     "ko": "히가시벳푸역"
+    }
+   },
+   "refs": [
+    "beppu"
+   ]
+  },
+  "harazuru": {
+   "stations": {
+    "oishi": {
+     "lat": 33.3474,
+     "lon": 130.8159,
+     "ko": "JR 지쿠고오이시역"
+    }
+   },
+   "refs": [
+    "oishi"
+   ]
   }
  },
  "hotels": {
@@ -936,6 +970,36 @@
   "r-onoya": {
    "lat": 33.35146,
    "lon": 130.78118,
+   "src": "OpenStreetMap"
+  },
+  "b-amanek": {
+   "lat": 33.28037,
+   "lon": 131.50237,
+   "src": "OpenStreetMap"
+  },
+  "b-kamenoi": {
+   "lat": 33.27652,
+   "lon": 131.49985,
+   "src": "OpenStreetMap"
+  },
+  "b-shiragiku": {
+   "lat": 33.28005,
+   "lon": 131.4941,
+   "src": "OpenStreetMap"
+  },
+  "b-bokai": {
+   "lat": 33.28249,
+   "lon": 131.50628,
+   "src": "OpenStreetMap"
+  },
+  "b-suginoi": {
+   "lat": 33.2841,
+   "lon": 131.47287,
+   "src": "OpenStreetMap"
+  },
+  "r-taisenkaku": {
+   "lat": 33.35397,
+   "lon": 130.7789,
    "src": "OpenStreetMap"
   }
  }
