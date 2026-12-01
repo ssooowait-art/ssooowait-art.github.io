@@ -172,3 +172,13 @@ footer.site strong{color:var(--fg)}
 .foot-links a{color:var(--muted);font-weight:600;display:inline-block;padding:6px 0}
 
 @media print{header.site,footer.site,.cta,.related,.toc{display:none}body{background:#fff}}
+.shots .strip{display:flex;gap:6px;margin-bottom:6px}
+.shots .shot{position:relative;flex:var(--r,1) 1 0;min-width:0}
+.shots .shot img{height:100%;object-fit:cover}
+.shots .strip.one{justify-content:center}
+.shots .strip.one .shot{flex:0 1 560px}
+.shots .ptag{position:absolute;top:6px;right:6px;max-width:calc(100% - 12px);font-size:10pt;line-height:1.3;font-weight:600;color:#fff;background:rgba(0,0,0,.62);padding:2px 8px;border-radius:10px}
+h2 .no{color:var(--brand)}
+h2 small{display:block;font-size:.7em;font-weight:500;color:var(--muted);margin-top:2px}
+ul.points{list-style:none;padding:14px 18px;margin:18px 0;background:var(--surface);border-radius:var(--radius)}
+ul.points li::before{content:"✓ ";color:var(--brand);font-weight:700}
