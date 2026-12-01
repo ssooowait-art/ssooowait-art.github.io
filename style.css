@@ -203,6 +203,7 @@ ul.points li::before{content:"✓ ";color:var(--brand);font-weight:700}
 .map .m-pinl{font-size:11.5px;font-weight:700;fill:var(--accent)}
 .map .m-num{font-size:9px;font-weight:700;fill:var(--accent-ink);stroke:none}
 .map .m-lead{stroke:var(--accent);stroke-width:1}
+.map .m-landp{fill:var(--m-land)}.map .m-link{stroke:var(--accent);stroke-width:1.6;stroke-dasharray:5 4}
 .map .m-plate{fill:var(--m-land);opacity:.85}
 .map .m-bar{fill:none;stroke:var(--muted);stroke-width:1.2}
 .map+.map{margin-top:-8px}

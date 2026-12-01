@@ -50,7 +50,7 @@ def dist(a, b):
 def fmt(m):
     if m < 950:
         return f"약 {max(50, round(m / 50) * 50)}m"
-    return f"약 {m / 1000:.1f}km"
+    return f"약 {m / 1000:.1f}km" if m < 10000 else f"약 {round(m / 1000)}km"
 
 
 def nearest(p):
@@ -58,7 +58,7 @@ def nearest(p):
     return k, dist(p, ST[k])
 
 
-def figure(pins, frame=None, show=None, minspan=500, note="", lead="", region="fukuoka", dots=False):
+def figure(pins, frame=None, show=None, minspan=500, note="", lead="", region="fukuoka", dots=False, link=()):
     """pins: [(hotel key, label)]. frame: station keys that must be inside the picture.
     show: station keys to draw (default: the central stations). minspan: least width of the picture in metres."""
     use(region)
@@ -105,6 +105,12 @@ def figure(pins, frame=None, show=None, minspan=500, note="", lead="", region="f
     if show is None:
         show = MAIN if detail else CORE
     o = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{esc(", ".join(p[1] for p in pins) or "후쿠오카 시내")} 위치 지도">']
+    if BASE.get("land"):
+        o.append(f'<rect class="m-water" width="{W}" height="{H}"/>')
+        o.append('<path class="m-landp" d="' + "".join(d(f, True) for f in BASE["land"] if vis(f)) + '"/>')
+    for a, b in link:
+        pa, pb = P(ST[a]), P(ST[b])
+        o.append(f'<line class="m-link" x1="{pa[0]:.1f}" y1="{pa[1]:.1f}" x2="{pb[0]:.1f}" y2="{pb[1]:.1f}"/>')
     for cls, key in (("m-water", "sea"), ("m-water", "water"), ("m-park", "parks")):
         ds = "".join(d(f, True) for f in BASE[key] if vis(f) and big(f, 4))
         if ds:
@@ -209,9 +215,9 @@ def figure(pins, frame=None, show=None, minspan=500, note="", lead="", region="f
             o.append(f'<line class="m-lead" x1="{tx:.1f}" y1="{ty:.1f}" x2="{px:.1f}" y2="{py:.1f}"/>')
         o.append(f'<circle class="m-pin" cx="{px:.1f}" cy="{py:.1f}" r="6.5"/>')
         o.append(f'<text class="m-num" x="{px:.1f}" y="{py + 3.3:.1f}" text-anchor="middle">{i}</text>')
-    bar = next(b for b in (100, 200, 500, 1000, 2000) if b * sc >= 45)
-    walk = {100: "걸어서 1~2분", 200: "걸어서 약 3분", 500: "걸어서 약 6~7분", 1000: "걸어서 약 13분", 2000: "걸어서 약 25분"}[bar]
-    unit = f'{bar if bar < 1000 else bar // 1000}{"m" if bar < 1000 else "km"} · {walk}'
+    bar = next(b for b in (100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000) if b * sc >= 45)
+    walk = {100: "걸어서 1~2분", 200: "걸어서 약 3분", 500: "걸어서 약 6~7분", 1000: "걸어서 약 13분", 2000: "걸어서 약 25분"}.get(bar, "")
+    unit = f'{bar if bar < 1000 else bar // 1000}{"m" if bar < 1000 else "km"}{" · " + walk if walk else ""}'
     o.append(f'<rect class="m-plate" x="5" y="{H - 28}" width="{max(bar * sc, tw(unit, 9)) + 10:.0f}" height="24" rx="4"/>')
     o.append(f'<path class="m-bar" d="M10 {H - 12}v4h{bar * sc:.1f}v-4"/>')
     o.append(f'<text class="m-mut" x="10" y="{H - 16}">{unit}</text>')
@@ -235,6 +241,9 @@ def figure(pins, frame=None, show=None, minspan=500, note="", lead="", region="f
         lst = '\n<ol class="map-list">\n' + "\n".join(rows) + "\n</ol>"
     else:
         cap, lst = lead, ""
+    if link:
+        return ('<figure class="map">' + chr(10) + chr(10).join(o) + chr(10) + f'<figcaption>{cap} 점선은 두 역을 곧게 이은 선이고 실제 철도 노선과는 다릅니다. '
+                '해안선 자료: Natural Earth.</figcaption>' + chr(10) + '</figure>')
     cap += (" " + note if note else "") + (' 거리는 역 가운데까지의 직선거리라서 실제로 걷는 길은 더 깁니다. 지도 자료 © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a> 기여자.')
     return f'<figure class="map">\n' + "\n".join(o) + lst + f"\n<figcaption>{cap}</figcaption>\n</figure>"
 
@@ -301,6 +310,23 @@ PAGES = {
                          dict(region="futsukaichi", frame=("jr", "nishitetsu"), lead="후츠카이치 온천 지도입니다. 번호는 글의 숙소 번호입니다."))], "후츠카이치 온천 가는 법</h2>\n"),
     "osaka-where-to-stay": ([(lambda: [], dict(region="osaka", frame=("umeda", "namba", "usj", "tennoji"), show=["umeda", "namba", "usj", "tennoji", "shinsaibashi", "nishikujo", "kyobashi"],
                               lead="오사카 시내 지도입니다. JR 오사카역(우메다)에서 난바역까지 직선거리로 " + station_gap("umeda", "namba", "osaka") + ", 유니버설시티역까지 " + station_gap("umeda", "usj", "osaka") + "입니다."))], None),
+    "hakata-to-dazaifu": ([(lambda: [], dict(region="kyushu", frame=("hakata", "dazaifu"), show=["hakata", "dazaifu"], link=[("hakata", "dazaifu")], minspan=20000,
+                 lead="하카타역에서 다자이후역까지 직선거리로 " + station_gap("hakata", "dazaifu", "kyushu") + "입니다."))], None),
+    "hakata-to-yufuin": ([(lambda: [], dict(region="kyushu", frame=("hakata", "yufuin"), show=["hakata", "yufuin"], link=[("hakata", "yufuin")], minspan=20000,
+                 lead="하카타역에서 유후인역까지 직선거리로 " + station_gap("hakata", "yufuin", "kyushu") + "입니다."))], None),
+    "hakata-to-beppu": ([(lambda: [], dict(region="kyushu", frame=("hakata", "beppu"), show=["hakata", "beppu"], link=[("hakata", "beppu")], minspan=20000,
+                 lead="하카타역에서 벳푸역까지 직선거리로 " + station_gap("hakata", "beppu", "kyushu") + "입니다."))], None),
+    "hakata-to-kumamoto": ([(lambda: [], dict(region="kyushu", frame=("hakata", "kumamoto"), show=["hakata", "kumamoto"], link=[("hakata", "kumamoto")], minspan=20000,
+                 lead="하카타역에서 구마모토역까지 직선거리로 " + station_gap("hakata", "kumamoto", "kyushu") + "입니다."))], None),
+    "hakata-to-nagasaki": ([(lambda: [], dict(region="kyushu", frame=("hakata", "nagasaki"), show=["hakata", "nagasaki"], link=[("hakata", "nagasaki")], minspan=20000,
+                 lead="하카타역에서 나가사키역까지 직선거리로 " + station_gap("hakata", "nagasaki", "kyushu") + "입니다."))], None),
+    "jr-kyushu-rail-pass-worth-it": ([(lambda: [], dict(region="kyushu", frame=("hakata", "beppu", "kumamoto", "nagasaki"), show=["hakata", "yufuin", "beppu", "kumamoto", "nagasaki", "kokura"],
+                 link=[("hakata", "yufuin"), ("hakata", "beppu"), ("hakata", "kumamoto"), ("hakata", "nagasaki")],
+                 lead="하카타역에서 직선거리로 유후인역 " + station_gap("hakata", "yufuin", "kyushu") + ", 벳푸역 " + station_gap("hakata", "beppu", "kyushu") + ", 구마모토역 " + station_gap("hakata", "kumamoto", "kyushu") + ", 나가사키역 " + station_gap("hakata", "nagasaki", "kyushu") + "입니다."))], None),
+    "kansai-airport-to-namba": ([(lambda: [], dict(region="kansai", frame=("kix", "namba", "umeda"), show=["kix", "namba", "umeda"], link=[("kix", "namba")], minspan=20000,
+                 lead="간사이공항역에서 난카이 난바역까지 직선거리로 " + station_gap("kix", "namba", "kansai") + "입니다."))], None),
+    "osaka-usj-hotels": ([(lambda: [("o-park-front", "더 파크 프런트 호텔"), ("o-kintetsu", "긴테츠 유니버설 시티"), ("o-keihan-tower", "게이한 유니버설 타워"), ("o-singulari", "더 싱귤라리 호텔"), ("o-port-vita", "유니버설 포트 비타"), ("o-port", "유니버설 포트"), ("o-liber", "리베르 호텔 오사카")],
+                           dict(region="usj", frame=("city", "sakurajima")))], None),
     "fukuoka-where-to-stay": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="후쿠오카 시내 중심부 지도입니다. " + CENTER))], None),
     "fukuoka-3-days-itinerary-where-to-stay": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="숙소 후보 지역인 하카타역, 나카스, 텐진의 위치입니다. " + CENTER))], None),
     "fukuoka-yatai-guide": ([(lambda: [], dict(frame=("nakasu", "tenjin", "tenjinminami", "kushida"), lead="야타이가 모여 있는 나카스와 텐진 일대 지도입니다."))], None),
