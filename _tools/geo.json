@@ -232,6 +232,131 @@
     "hakata",
     "tenjin"
    ]
+  },
+  "namba": {
+   "stations": {
+    "nankai": {
+     "lat": 34.6637,
+     "lon": 135.5018,
+     "ko": "난카이 난바역"
+    },
+    "metro": {
+     "lat": 34.6662,
+     "lon": 135.5003,
+     "ko": "난바역(미도스지선)"
+    },
+    "jr": {
+     "lat": 34.6665,
+     "lon": 135.4953,
+     "ko": "JR 난바역"
+    },
+    "nipponbashi": {
+     "lat": 34.6667,
+     "lon": 135.5061,
+     "ko": "닛폰바시역"
+    },
+    "shinsaibashi": {
+     "lat": 34.6745,
+     "lon": 135.5004,
+     "ko": "신사이바시역"
+    },
+    "daikokucho": {
+     "lat": 34.6562,
+     "lon": 135.4979,
+     "ko": "다이코쿠초역"
+    },
+    "ebisucho": {
+     "lat": 34.6556,
+     "lon": 135.5057,
+     "ko": "에비스초역"
+    },
+    "sakuragawa": {
+     "lat": 34.6683,
+     "lon": 135.4903,
+     "ko": "사쿠라가와역"
+    },
+    "yotsubashi": {
+     "lat": 34.674,
+     "lon": 135.4968,
+     "ko": "요쓰바시역"
+    }
+   },
+   "refs": [
+    "nankai",
+    "metro"
+   ],
+   "core": [
+    "nankai",
+    "metro",
+    "jr",
+    "nipponbashi",
+    "shinsaibashi"
+   ]
+  },
+  "umeda": {
+   "stations": {
+    "jr": {
+     "lat": 34.7022,
+     "lon": 135.4956,
+     "ko": "JR 오사카역"
+    },
+    "metro": {
+     "lat": 34.7034,
+     "lon": 135.4976,
+     "ko": "우메다역(미도스지선)"
+    },
+    "hankyu": {
+     "lat": 34.7054,
+     "lon": 135.4984,
+     "ko": "한큐 오사카우메다역"
+    },
+    "hanshin": {
+     "lat": 34.7014,
+     "lon": 135.4971,
+     "ko": "한신 오사카우메다역"
+    },
+    "higashi": {
+     "lat": 34.7006,
+     "lon": 135.4998,
+     "ko": "히가시우메다역"
+    },
+    "nishi": {
+     "lat": 34.6995,
+     "lon": 135.4957,
+     "ko": "니시우메다역"
+    },
+    "kitashinchi": {
+     "lat": 34.6984,
+     "lon": 135.4973,
+     "ko": "기타신치역"
+    },
+    "nakatsu": {
+     "lat": 34.711,
+     "lon": 135.4968,
+     "ko": "나카쓰역"
+    },
+    "fukushima": {
+     "lat": 34.6973,
+     "lon": 135.4868,
+     "ko": "후쿠시마역"
+    },
+    "nakazakicho": {
+     "lat": 34.7072,
+     "lon": 135.5056,
+     "ko": "나카자키초역"
+    }
+   },
+   "refs": [
+    "jr",
+    "metro"
+   ],
+   "core": [
+    "jr",
+    "metro",
+    "hankyu",
+    "higashi",
+    "nishi"
+   ]
   }
  },
  "hotels": {
@@ -464,6 +589,121 @@
    "lat": 33.58751,
    "lon": 130.39391,
    "src": "address 中央区大名1-9-63 via GSI address search"
+  },
+  "o-apa-namba": {
+   "lat": 34.66611,
+   "lon": 135.49596,
+   "src": "OpenStreetMap"
+  },
+  "o-keihan-namba": {
+   "lat": 34.65977,
+   "lon": 135.50245,
+   "src": "OpenStreetMap"
+  },
+  "o-monterey-grasmere": {
+   "lat": 34.666981,
+   "lon": 135.49678,
+   "src": "address 浪速区湊町1-2-3 via GSI address search"
+  },
+  "o-namba-oriental": {
+   "lat": 34.66574,
+   "lon": 135.50385,
+   "src": "OpenStreetMap"
+  },
+  "o-cross": {
+   "lat": 34.66971,
+   "lon": 135.50066,
+   "src": "OpenStreetMap"
+  },
+  "o-fraser": {
+   "lat": 34.66326,
+   "lon": 135.50048,
+   "src": "OpenStreetMap"
+  },
+  "o-royal-classic": {
+   "lat": 34.66591,
+   "lon": 135.49988,
+   "src": "OpenStreetMap"
+  },
+  "o-swissotel": {
+   "lat": 34.66417,
+   "lon": 135.50133,
+   "src": "OpenStreetMap"
+  },
+  "o-apa-umeda": {
+   "lat": 34.69994,
+   "lon": 135.50148,
+   "src": "OpenStreetMap"
+  },
+  "o-intergate": {
+   "lat": 34.69834,
+   "lon": 135.49324,
+   "src": "OpenStreetMap"
+  },
+  "o-vischio": {
+   "lat": 34.70622,
+   "lon": 135.49546,
+   "src": "OpenStreetMap"
+  },
+  "o-respire": {
+   "lat": 34.70459,
+   "lon": 135.49601,
+   "src": "OpenStreetMap"
+  },
+  "o-gran-respire": {
+   "lat": 34.70166,
+   "lon": 135.49178,
+   "src": "OpenStreetMap"
+  },
+  "o-canopy": {
+   "lat": 34.70585,
+   "lon": 135.49316,
+   "src": "OpenStreetMap"
+  },
+  "o-granvia": {
+   "lat": 34.70161,
+   "lon": 135.49592,
+   "src": "OpenStreetMap"
+  },
+  "o-station-hotel": {
+   "lat": 34.70037,
+   "lon": 135.49374,
+   "src": "OpenStreetMap"
+  },
+  "o-park-front": {
+   "lat": 34.66781,
+   "lon": 135.43714,
+   "src": "OpenStreetMap"
+  },
+  "o-kintetsu": {
+   "lat": 34.66847,
+   "lon": 135.43718,
+   "src": "OpenStreetMap"
+  },
+  "o-keihan-tower": {
+   "lat": 34.66781,
+   "lon": 135.43794,
+   "src": "OpenStreetMap"
+  },
+  "o-singulari": {
+   "lat": 34.667847,
+   "lon": 135.439163,
+   "src": "address 此花区島屋6-2-25 via GSI address search"
+  },
+  "o-port-vita": {
+   "lat": 34.66702,
+   "lon": 135.43887,
+   "src": "OpenStreetMap"
+  },
+  "o-port": {
+   "lat": 34.66614,
+   "lon": 135.43792,
+   "src": "OpenStreetMap"
+  },
+  "o-liber": {
+   "lat": 34.6613,
+   "lon": 135.43297,
+   "src": "OpenStreetMap"
   }
  }
 }

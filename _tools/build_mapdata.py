@@ -2,6 +2,9 @@
 import json, math, sys, pathlib
 
 out_path, lat0 = sys.argv[1], float(sys.argv[2])
+KEEP_TUNNEL = "--tunnels" in sys.argv
+if KEEP_TUNNEL:
+    sys.argv.remove("--tunnels")
 sep = sys.argv.index("--")
 raws, label_file = sys.argv[3:sep], sys.argv[sep + 1]
 LABELS = json.loads(pathlib.Path(label_file).read_text("utf-8"))   # {"w123": ["라벨", priority] ...}
@@ -70,7 +73,12 @@ for raw in raws:
         if key in LABELS:
             if e["type"] == "node":
                 marks[key] = {"ko": LABELS[key][0], "pri": LABELS[key][1], "at": pt(e)}
-            elif geom:
+            else:
+                if e["type"] == "relation":
+                    rings = stitch([[pt(g) for g in m["geometry"]] for m in e.get("members", []) if m.get("role") != "inner" and m.get("geometry")])
+                    geom = max(rings, key=len) if rings else []
+                if not geom:
+                    continue
                 g = simp(geom, 1.5)
                 marks[key] = {"ko": LABELS[key][0], "pri": LABELS[key][1], "poly": g,
                               "at": (round(sum(p[0] for p in g) / len(g)), round(sum(p[1] for p in g) / len(g)))}
@@ -86,8 +94,8 @@ for raw in raws:
             if t["highway"] == "pedestrian" and t.get("area") == "yes":
                 continue
             roads[CLS[t["highway"]]].append(simp(geom, 2))
-        elif t.get("railway") == "rail":
-            if not t.get("tunnel") and t.get("service") not in ("yard", "siding", "spur"):
+        elif t.get("railway") in ("rail", "subway", "light_rail", "monorail"):
+            if (KEEP_TUNNEL or not t.get("tunnel")) and t.get("service") not in ("yard", "siding", "spur"):
                 rail.append(simp(geom, 3))
         elif t.get("natural") == "coastline":
             coast.append(geom)
