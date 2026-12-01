@@ -1,0 +1,344 @@
+{
+ "_note": "Coordinates for the location sketches (maps.py). Stations and most hotels from OpenStreetMap (2026-12-01); the rest from the hotel's official address through the GSI address search.",
+ "stations": {
+  "hakata": {
+   "lat": 33.59,
+   "lon": 130.4204,
+   "ko": "하카타역",
+   "lab": [
+    0,
+    14,
+    "middle"
+   ]
+  },
+  "gion": {
+   "lat": 33.59432,
+   "lon": 130.41435,
+   "ko": "기온역",
+   "lab": [
+    0,
+    -7,
+    "middle"
+   ]
+  },
+  "nakasu": {
+   "lat": 33.59473,
+   "lon": 130.40641,
+   "ko": "나카스카와바타역",
+   "lab": [
+    0,
+    -7,
+    "middle"
+   ]
+  },
+  "tenjin": {
+   "lat": 33.59126,
+   "lon": 130.39863,
+   "ko": "텐진역",
+   "lab": [
+    -6,
+    -6,
+    "end"
+   ]
+  },
+  "tenjinminami": {
+   "lat": 33.5886,
+   "lon": 130.40246,
+   "ko": "텐진미나미역",
+   "lab": [
+    0,
+    14,
+    "middle"
+   ]
+  },
+  "kushida": {
+   "lat": 33.59132,
+   "lon": 130.41154,
+   "ko": "쿠시다진자마에역",
+   "lab": [
+    0,
+    14,
+    "middle"
+   ]
+  },
+  "nishitetsu": {
+   "lat": 33.58925,
+   "lon": 130.39942,
+   "ko": "니시테츠 후쿠오카(텐진)역",
+   "lab": [
+    6,
+    12,
+    "start"
+   ]
+  },
+  "watanabe": {
+   "lat": 33.58389,
+   "lon": 130.40515,
+   "ko": "와타나베도리역",
+   "lab": [
+    6,
+    4,
+    "start"
+   ]
+  },
+  "yakuin": {
+   "lat": 33.5817,
+   "lon": 130.40182,
+   "ko": "야쿠인역",
+   "lab": [
+    6,
+    4,
+    "start"
+   ]
+  },
+  "akasaka": {
+   "lat": 33.58908,
+   "lon": 130.39036,
+   "ko": "아카사카역",
+   "lab": [
+    0,
+    14,
+    "middle"
+   ]
+  },
+  "ohori": {
+   "lat": 33.59011,
+   "lon": 130.37876,
+   "ko": "오호리코엔역",
+   "lab": [
+    0,
+    14,
+    "middle"
+   ]
+  },
+  "tojinmachi": {
+   "lat": 33.59022,
+   "lon": 130.37024,
+   "ko": "도진마치역",
+   "lab": [
+    0,
+    14,
+    "middle"
+   ]
+  },
+  "nishijin": {
+   "lat": 33.58373,
+   "lon": 130.35946,
+   "ko": "니시진역",
+   "lab": [
+    0,
+    14,
+    "middle"
+   ]
+  },
+  "fujisaki": {
+   "lat": 33.58136,
+   "lon": 130.34834,
+   "ko": "후지사키역",
+   "lab": [
+    0,
+    14,
+    "middle"
+   ]
+  },
+  "higashihie": {
+   "lat": 33.58983,
+   "lon": 130.43129,
+   "ko": "히가시히에역",
+   "lab": [
+    0,
+    14,
+    "middle"
+   ]
+  },
+  "airport": {
+   "lat": 33.59732,
+   "lon": 130.44818,
+   "ko": "후쿠오카공항역",
+   "lab": [
+    -6,
+    -6,
+    "end"
+   ]
+  },
+  "canal": {
+   "lat": 33.58967,
+   "lon": 130.41114,
+   "ko": "캐널시티",
+   "lab": [
+    -6,
+    10,
+    "end"
+   ],
+   "landmark": 1
+  },
+  "tower": {
+   "lat": 33.59327,
+   "lon": 130.35149,
+   "ko": "후쿠오카 타워",
+   "lab": [
+    6,
+    -6,
+    "start"
+   ],
+   "landmark": 1
+  }
+ },
+ "hotels": {
+  "route-inn-hakata-ekimae-hakataguchi": {
+   "lat": 33.59157,
+   "lon": 130.41888,
+   "src": "OpenStreetMap"
+  },
+  "jr-kyushu-hotel-blossom-hakata-chuo": {
+   "lat": 33.59001,
+   "lon": 130.41805,
+   "src": "OpenStreetMap"
+  },
+  "hotel-nikko-fukuoka": {
+   "lat": 33.59151,
+   "lon": 130.41719,
+   "src": "OpenStreetMap"
+  },
+  "via-inn-hakataguchi-ekimae": {
+   "lat": 33.590797,
+   "lon": 130.416656,
+   "src": "address 博多駅前2-17-11 via GSI address search"
+  },
+  "nishitetsu-hotel-croom-hakata": {
+   "lat": 33.59248,
+   "lon": 130.41988,
+   "src": "OpenStreetMap"
+  },
+  "ana-crowne-plaza-fukuoka": {
+   "lat": 33.58733,
+   "lon": 130.41759,
+   "src": "OpenStreetMap"
+  },
+  "the-blossom-hakata-premier": {
+   "lat": 33.59023,
+   "lon": 130.41401,
+   "src": "OpenStreetMap"
+  },
+  "miyako-hotel-hakata": {
+   "lat": 33.58966,
+   "lon": 130.4228,
+   "src": "OpenStreetMap"
+  },
+  "forza1": {
+   "lat": 33.59087,
+   "lon": 130.422318,
+   "src": "official address via GSI address search 博多駅中央街4-16"
+  },
+  "forza2": {
+   "lat": 33.590275,
+   "lon": 130.423248,
+   "src": "official address via GSI address search 博多駅東1-13-3"
+  },
+  "jr-kyushu-hotel-blossom-fukuoka": {
+   "lat": 33.5898,
+   "lon": 130.42347,
+   "src": "OpenStreetMap"
+  },
+  "richmond-hotel-hakata-ekimae": {
+   "lat": 33.58811,
+   "lon": 130.42207,
+   "src": "OpenStreetMap"
+  },
+  "apa-hotel-hakataeki-chikushiguchi": {
+   "lat": 33.5912,
+   "lon": 130.4238,
+   "src": "OpenStreetMap"
+  },
+  "hotel-clio-court-hakata": {
+   "lat": 33.58968,
+   "lon": 130.42194,
+   "src": "OpenStreetMap"
+  },
+  "one-fukuoka-hotel": {
+   "lat": 33.59079,
+   "lon": 130.39984,
+   "src": "OpenStreetMap (ONE FUKUOKA BLDG.)"
+  },
+  "the-gate-hotel-fukuoka": {
+   "lat": 33.590679,
+   "lon": 130.397797,
+   "src": "official address via GSI address search 天神2-8-49"
+  },
+  "solaria-nishitetsu-hotel-fukuoka": {
+   "lat": 33.58892,
+   "lon": 130.39885,
+   "src": "OpenStreetMap"
+  },
+  "nishitetsu-grand-hotel": {
+   "lat": 33.58984,
+   "lon": 130.39545,
+   "src": "OpenStreetMap"
+  },
+  "hotel-monterey-la-soeur-fukuoka": {
+   "lat": 33.591145,
+   "lon": 130.395401,
+   "src": "official address via GSI address search 大名2-8-27"
+  },
+  "hotel-mystays-fukuoka-tenjin": {
+   "lat": 33.59236,
+   "lon": 130.39587,
+   "src": "OpenStreetMap"
+  },
+  "candeo-hotels-fukuoka-tenjin": {
+   "lat": 33.58634,
+   "lon": 130.40339,
+   "src": "OpenStreetMap"
+  },
+  "the-ritz-carlton-fukuoka": {
+   "lat": 33.58968,
+   "lon": 130.39588,
+   "src": "OpenStreetMap"
+  },
+  "dormy-inn-premium-hakata-canal-city": {
+   "lat": 33.59061,
+   "lon": 130.4123,
+   "src": "OpenStreetMap"
+  },
+  "mitsui-garden-hotel-fukuoka-nakasu": {
+   "lat": 33.59408,
+   "lon": 130.40426,
+   "src": "OpenStreetMap"
+  },
+  "nishitetsu-hotel-croom-hakata-gion": {
+   "lat": 33.5914,
+   "lon": 130.41203,
+   "src": "OpenStreetMap"
+  },
+  "hakata-excel-hotel-tokyu": {
+   "lat": 33.5928,
+   "lon": 130.40526,
+   "src": "OpenStreetMap"
+  },
+  "hotel-okura-fukuoka": {
+   "lat": 33.595295,
+   "lon": 130.405487,
+   "src": "official address via GSI address search 下川端町3"
+  },
+  "grand-hyatt-fukuoka": {
+   "lat": 33.58985,
+   "lon": 130.41039,
+   "src": "OpenStreetMap"
+  },
+  "canal-city-fukuoka-washington-hotel": {
+   "lat": 33.5903,
+   "lon": 130.41097,
+   "src": "OpenStreetMap"
+  },
+  "prince": {
+   "lat": 33.59346,
+   "lon": 130.35044,
+   "src": "OpenStreetMap"
+  },
+  "hilton": {
+   "lat": 33.59483,
+   "lon": 130.35917,
+   "src": "OpenStreetMap"
+  }
+ }
+}

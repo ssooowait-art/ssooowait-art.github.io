@@ -284,19 +284,49 @@ def peer_table(h):
     return f'<div class="table-wrap"><table>\n<thead><tr>{head}</tr></thead>\n<tbody>\n' + "\n".join(rows) + "\n</tbody>\n</table></div>"
 
 
+import importlib.util
+_spec = importlib.util.spec_from_file_location("maps", pathlib.Path(__file__).with_name("maps.py"))
+maps = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(maps)
+
+
 def photo_section(h):
+    """Numbered sections with labelled photo strips, for hotels that have permitted photos."""
     p = PHOTOS.get(h["slug"])
     if not p:
         return []
-    out = ["<h2>사진으로 보기</h2>",
-           f'<p>{esc(p["credit"])} 님이 직접 묵으며 찍은 사진입니다. 허락을 받아 싣습니다.</p>']
-    for g in p["groups"]:
-        imgs = "\n".join(
-            f'<img src="../images/{p["prefix"]}{n}.jpg" width="{w}" height="{ht}" alt="{esc(p["alt"])} {esc(alt)}" loading="lazy" decoding="async">'
-            for n, alt, w, ht in g["imgs"])
-        out.append(f'<figure>\n<div class="photo-grid">\n{imgs}\n</div>\n<figcaption>{esc(g["cap"])} '
-                   f'사진: {esc(p["credit"])} 님 블로그(<a href="{esc(p["source"])}" rel="noopener">원문 보기</a>), 허락 받아 사용</figcaption>\n</figure>')
+    from PIL import Image
+    credit = (f'<figcaption>사진: {esc(p["credit"])} 님 블로그(<a href="{esc(p["source"])}" rel="noopener">원문 보기</a>), 허락 받아 사용</figcaption>')
+    out = []
+    for i, s in enumerate(p["sections"], 1):
+        out.append(f'<h2><span class="no">{i:02d}.</span> {esc(s["h"])} <small>{esc(s["sub"])}</small></h2>')
+        for blk in s["blocks"]:
+            if "p" in blk:
+                out.append(f'<p>{esc(blk["p"])}</p>')
+                continue
+            fig = ['<figure class="shots">']
+            for row in blk["shots"]:
+                cells = []
+                for n, tag, alt in row:
+                    w, ht = Image.open(ROOT / "images" / f'{p["prefix"]}{n}.jpg').size
+                    cells.append(f'<div class="shot" style="--r:{w / ht:.3f}"><img src="../images/{p["prefix"]}{n}.jpg" width="{w}" height="{ht}" '
+                                 f'alt="{esc(p["alt"])} {esc(alt)}" loading="lazy" decoding="async"><span class="ptag">{esc(tag)}</span></div>')
+                fig.append(f'<div class="{"strip one" if len(row) == 1 else "strip"}">\n' + "\n".join(cells) + "\n</div>")
+            out.append("\n".join(fig) + "\n" + credit + "\n</figure>")
     return out
+
+
+def photo_intro(h):
+    """Hero collage, key points and the photo note that open a page with permitted photos."""
+    p = PHOTOS.get(h["slug"])
+    if not p:
+        return "", "", ""
+    c = p["collage"]
+    hero = (f'<figure>\n<img src="../images/{c["file"]}" width="1206" height="906" alt="{esc(p["alt"])} {esc(c["alt"])}" fetchpriority="high" decoding="async">\n'
+            f'<figcaption>{esc(c["cap"])} 사진: {esc(p["credit"])} 님 블로그(<a href="{esc(p["source"])}" rel="noopener">원문 보기</a>), 허락 받아 사용</figcaption>\n</figure>\n\n')
+    points = '<ul class="points">\n' + "\n".join(f"<li>{esc(x)}</li>" for x in p["points"]) + "\n</ul>\n\n"
+    note = f' 사진은 실제로 묵은 {esc(p["credit"])} 님이 찍은 것을 허락받아 실었고, 사진마다 오른쪽 위에 무엇을 찍은 것인지 적었습니다.'
+    return hero, points, note
 
 
 def build_page(h):
@@ -335,11 +365,17 @@ def build_page(h):
     fact_table = ('<div class="table-wrap"><table>\n<thead><tr><th>항목</th><th>내용</th></tr></thead>\n<tbody>\n'
                   + "\n".join(f"<tr><td>{k}</td><td>{v}</td></tr>" for k, v in facts) + "\n</tbody>\n</table></div>")
 
+    hero, points, photo_note = photo_intro(h)
+    og_image = f'{URL}/images/{PHOTOS[slug]["collage"]["file"]}' if slug in PHOTOS else f"{URL}/images/hakata-exit-square.jpg"
+    map_fig = maps.figure([(slug, short)])
+    sections = photo_section(h)
+    if sections:
+        sections.insert(1, map_fig)
     body = [
-        "<h2>한눈에 보기</h2>", fact_table,
+        *sections,
+        "<h2>한눈에 보기</h2>", fact_table, *([] if sections else [map_fig]),
         f'<p class="meta">객실 크기와 침대 폭은 가장 작은 더블 기준입니다. 객실 타입별 설명은 <a href="{detail}">{esc(area["name"])} 호텔 비교의 이 호텔 항목</a>에 있습니다.</p>',
         cta(h),
-        *photo_section(h),
         "<h2>후쿠오카 호텔 29곳 가운데 어디쯤인가</h2>",
         "<p>하카타역, 텐진, 나카스·캐널시티의 호텔 29곳을 같은 기준으로 놓고 본 위치입니다.</p>",
         rank_lines(h),
@@ -415,7 +451,7 @@ def build_page(h):
 <meta property="og:description" content="{esc(lead)}">
 <meta property="og:url" content="{URL}/{slug}/">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="{URL}/images/hakata-exit-square.jpg">
+<meta property="og:image" content="{og_image}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
@@ -431,9 +467,9 @@ def build_page(h):
 <h1>{esc(h1)}</h1>
 <p class="meta">{kdate(WRITTEN)} 작성 · 정보 확인일 {kdate(CHECKED)}</p>
 
-<p class="summary">{summary}</p>
+{hero}<p class="summary">{summary}</p>
 
-<p>직접 숙박한 후기가 아니라 호텔 공식 홈페이지를 확인해 정리한 글입니다. 공식 정보를 확인하지 못한 항목은 그렇게 적었습니다.</p>
+{points}<p>직접 숙박한 후기가 아니라 호텔 공식 홈페이지를 확인해 정리한 글입니다. 공식 정보를 확인하지 못한 항목은 그렇게 적었습니다.{photo_note}</p>
 
 {chr(10).join(body)}
 
