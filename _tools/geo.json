@@ -357,6 +357,88 @@
     "higashi",
     "nishi"
    ]
+  },
+  "yufuin": {
+   "stations": {
+    "yufuin": {
+     "lat": 33.2625,
+     "lon": 131.355,
+     "ko": "JR 유후인역"
+    }
+   },
+   "refs": [
+    "yufuin"
+   ]
+  },
+  "futsukaichi": {
+   "stations": {
+    "jr": {
+     "lat": 33.4944,
+     "lon": 130.5188,
+     "ko": "JR 후츠카이치역"
+    },
+    "nishitetsu": {
+     "lat": 33.5022,
+     "lon": 130.5178,
+     "ko": "니시테츠 후츠카이치역"
+    },
+    "murasaki": {
+     "lat": 33.4964,
+     "lon": 130.5221,
+     "ko": "무라사키역"
+    }
+   },
+   "refs": [
+    "jr"
+   ]
+  },
+  "osaka": {
+   "stations": {
+    "umeda": {
+     "lat": 34.7022,
+     "lon": 135.4956,
+     "ko": "JR 오사카역(우메다)"
+    },
+    "namba": {
+     "lat": 34.6663,
+     "lon": 135.5003,
+     "ko": "난바역"
+    },
+    "shinsaibashi": {
+     "lat": 34.6745,
+     "lon": 135.5004,
+     "ko": "신사이바시역"
+    },
+    "tennoji": {
+     "lat": 34.6473,
+     "lon": 135.5152,
+     "ko": "덴노지역"
+    },
+    "usj": {
+     "lat": 34.6679,
+     "lon": 135.4387,
+     "ko": "유니버설시티역"
+    },
+    "nishikujo": {
+     "lat": 34.6823,
+     "lon": 135.4663,
+     "ko": "니시쿠조역"
+    },
+    "honmachi": {
+     "lat": 34.6828,
+     "lon": 135.4987,
+     "ko": "혼마치역"
+    },
+    "kyobashi": {
+     "lat": 34.697,
+     "lon": 135.5322,
+     "ko": "교바시역"
+    }
+   },
+   "refs": [
+    "umeda",
+    "namba"
+   ]
   }
  },
  "hotels": {
@@ -703,6 +785,66 @@
   "o-liber": {
    "lat": 34.6613,
    "lon": 135.43297,
+   "src": "OpenStreetMap"
+  },
+  "y-sansuikan": {
+   "lat": 33.25936,
+   "lon": 131.35698,
+   "src": "OpenStreetMap"
+  },
+  "y-shuhokan": {
+   "lat": 33.2599,
+   "lon": 131.36272,
+   "src": "OpenStreetMap"
+  },
+  "y-makibanoie": {
+   "lat": 33.260845,
+   "lon": 131.359818,
+   "src": "address 湯布院町川上2870 via GSI address search"
+  },
+  "y-tamanoyu": {
+   "lat": 33.26561,
+   "lon": 131.36302,
+   "src": "OpenStreetMap"
+  },
+  "y-hanayoshi": {
+   "lat": 33.261005,
+   "lon": 131.332916,
+   "src": "address 湯布院町川北913 via GSI address search"
+  },
+  "y-kamenoi": {
+   "lat": 33.265785,
+   "lon": 131.368439,
+   "src": "address 湯布院町川上2633 via GSI address search"
+  },
+  "y-murata": {
+   "lat": 33.27578,
+   "lon": 131.36975,
+   "src": "OpenStreetMap"
+  },
+  "y-countryroad": {
+   "lat": 33.279842,
+   "lon": 131.372589,
+   "src": "address 湯布院町川上441 (lot centre, approximate) via GSI address search"
+  },
+  "r-daimaru": {
+   "lat": 33.48988,
+   "lon": 130.51351,
+   "src": "OpenStreetMap"
+  },
+  "r-daikanso": {
+   "lat": 33.49186,
+   "lon": 130.51293,
+   "src": "OpenStreetMap"
+  },
+  "r-ivy": {
+   "lat": 33.4917,
+   "lon": 130.51503,
+   "src": "address 筑紫野市湯町1-14-3 via GSI address search"
+  },
+  "r-onoya": {
+   "lat": 33.35146,
+   "lon": 130.78118,
    "src": "OpenStreetMap"
   }
  }

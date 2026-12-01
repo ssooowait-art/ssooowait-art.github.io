@@ -87,6 +87,9 @@ def figure(pins, frame=None, show=None, minspan=500, note="", lead="", region="f
         xs, ys = f[0::2], f[1::2]
         return max(xs) >= vx0 - m and min(xs) <= vx1 + m and max(ys) >= vy0 - m and min(ys) <= vy1 + m
 
+    def big(f, px):
+        return (max(f[0::2]) - min(f[0::2]) + max(f[1::2]) - min(f[1::2])) * sc >= px
+
     def d(f, close=False):
         q = []
         for i in range(0, len(f), 2):
@@ -103,14 +106,14 @@ def figure(pins, frame=None, show=None, minspan=500, note="", lead="", region="f
         show = MAIN if detail else CORE
     o = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{esc(", ".join(p[1] for p in pins) or "후쿠오카 시내")} 위치 지도">']
     for cls, key in (("m-water", "sea"), ("m-water", "water"), ("m-park", "parks")):
-        ds = "".join(d(f, True) for f in BASE[key] if vis(f))
+        ds = "".join(d(f, True) for f in BASE[key] if vis(f) and big(f, 4))
         if ds:
             o.append(f'<path class="{cls}" d="{ds}"/>')
     for c in ((4, 3, 2, 1, 0) if detail else (2, 1, 0) if sc >= 0.06 else (1, 0)):
         ds = "".join(d(f) for f in BASE["roads"][c] if vis(f))
         if ds:
             o.append(f'<path class="m-r m-r{c}" stroke-width="{max(ROAD_MIN[c], ROAD_M[c] * sc):.1f}" d="{ds}"/>')
-    ds = "".join(d(f) for f in BASE["rail"] if vis(f))
+    ds = "".join(d(f) for f in BASE["rail"] if vis(f) and big(f, 6 if sc < 0.08 else 0))
     if ds:
         o.append(f'<path class="m-rail" d="{ds}"/>')
     marks = [m for m in BASE["marks"] if inside(T(*m["at"]), 2) and (detail or m["pri"] <= 1 or not m["ko"])]
@@ -292,6 +295,12 @@ PAGES = {
                              dict(region="namba", frame=("nankai", "metro", "jr")))], None),
     "osaka-umeda-hotels": ([(lambda: [("o-apa-umeda", "APA 우메다역 타워"), ("o-intergate", "인터게이트 오사카 우메다"), ("o-vischio", "비스키오 오사카"), ("o-respire", "한큐 레스파이어"), ("o-gran-respire", "한큐 그란 레스파이어"), ("o-canopy", "캐노피 by 힐튼"), ("o-granvia", "그란비아 오사카"), ("o-station-hotel", "오사카 스테이션 호텔")],
                              dict(region="umeda", frame=("jr", "hankyu", "higashi")))], None),
+    "yufuin-ryokan": ([(lambda: [("y-sansuikan", "유후인 산스이칸", 1), ("y-shuhokan", "유후인 호텔 슈호칸", 2), ("y-makibanoie", "마키바노이에", 3), ("y-tamanoyu", "유후인 다마노유", 4), ("y-kamenoi", "가메노이 벳소", 6)], dict(region="yufuin", frame=("yufuin",), lead="유후인역에서 긴린코 호수까지의 마을 지도입니다. 번호는 글의 숙소 번호입니다.")),
+                        (lambda: [("y-sansuikan", "유후인 산스이칸", 1), ("y-shuhokan", "유후인 호텔 슈호칸", 2), ("y-makibanoie", "마키바노이에", 3), ("y-tamanoyu", "유후인 다마노유", 4), ("y-hanayoshi", "하나요시", 5), ("y-kamenoi", "가메노이 벳소", 6), ("y-murata", "산소 무라타", 7), ("y-countryroad", "컨트리로드 유스호스텔", 8)], dict(region="yufuin", frame=("yufuin",), lead="숙소 8곳 전체 지도입니다. 5번, 7번, 8번은 마을에서 떨어져 있습니다.", note="8번은 번지 중심 좌표라 실제 위치와 조금 다를 수 있습니다."))], None),
+    "fukuoka-ryokan": ([(lambda: [("r-daimaru", "다이마루 벳소", 1), ("r-daikanso", "다이칸소", 2), ("r-ivy", "아이비 호텔 지쿠시노", 3)],
+                         dict(region="futsukaichi", frame=("jr", "nishitetsu"), lead="후츠카이치 온천 지도입니다. 번호는 글의 숙소 번호입니다."))], "후츠카이치 온천 가는 법</h2>\n"),
+    "osaka-where-to-stay": ([(lambda: [], dict(region="osaka", frame=("umeda", "namba", "usj", "tennoji"), show=["umeda", "namba", "usj", "tennoji", "shinsaibashi", "nishikujo", "kyobashi"],
+                              lead="오사카 시내 지도입니다. JR 오사카역(우메다)에서 난바역까지 직선거리로 " + station_gap("umeda", "namba", "osaka") + ", 유니버설시티역까지 " + station_gap("umeda", "usj", "osaka") + "입니다."))], None),
     "fukuoka-where-to-stay": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="후쿠오카 시내 중심부 지도입니다. " + CENTER))], None),
     "fukuoka-3-days-itinerary-where-to-stay": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="숙소 후보 지역인 하카타역, 나카스, 텐진의 위치입니다. " + CENTER))], None),
     "fukuoka-yatai-guide": ([(lambda: [], dict(frame=("nakasu", "tenjin", "tenjinminami", "kushida"), lead="야타이가 모여 있는 나카스와 텐진 일대 지도입니다."))], None),

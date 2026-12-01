@@ -112,6 +112,11 @@ for raw in raws:
                 outer = [[pt(g) for g in m["geometry"]] for m in e.get("members", []) if m.get("role") != "inner" and m.get("geometry")]
                 parks += [simp(r, 3) for r in stitch(outer) if len(r) > 3]
 
+for k, v in LABELS.items():   # "@lat,lon" entries are plain points
+    if k.startswith("@"):
+        la, lo = map(float, k[1:].split(","))
+        marks[k] = {"ko": v[0], "pri": v[1], "at": pt({"lat": la, "lon": lo})}
+
 # sea: coastline chains closed far to the north (Hakata Bay lies north of the city)
 sea = []
 for ch in stitch(coast):
