@@ -39,14 +39,16 @@
           "pages": [
             "fukuoka-tenjin-hotels",
             "fukuoka-nakasu-canal-city-hotels",
-            "hakata-gion-hotels"
+            "hakata-gion-hotels",
+            "mitsui-garden-hotel-fukuoka-gion"
           ]
         },
         {
           "name": "모모치 해변 호텔",
           "pages": [
             "fukuoka-momochi-hotels",
-            "fukuoka-prince-hotel-momochihama"
+            "fukuoka-prince-hotel-momochihama",
+            "hilton-fukuoka-sea-hawk"
           ]
         },
         {
@@ -606,6 +608,16 @@
     "fukuoka-prince-hotel-momochihama": {
       "card": "후쿠오카 프린스 호텔 모모치하마 사진 정리",
       "blurb": "2026년 개업, 전 객실 바다 전망. 객실·욕실·전망 사진 19장과 조식·버스 교통",
+      "kind": "hotels"
+    },
+    "hilton-fukuoka-sea-hawk": {
+      "card": "힐튼 후쿠오카 씨호크: 대욕장·수영장·조식",
+      "blurb": "돔 옆 1,052실 호텔의 객실 크기, 대욕장 1,760엔·수영장 2,200엔, 아이 요금, 버스로 가는 법",
+      "kind": "hotels"
+    },
+    "mitsui-garden-hotel-fukuoka-gion": {
+      "card": "미쓰이 가든 호텔 후쿠오카 기온 정리",
+      "blurb": "13층 무료 대욕장, 조식 2,860엔, 3인 트리플, 나카스점과의 차이, 2027년 1월 휴관",
       "kind": "hotels"
     }
   }

@@ -296,11 +296,9 @@ PAGES = {
     "fukuoka-prince-hotel-momochihama": ([(lambda: PRINCE, dict(MOMO_NEAR, lead="프린스 호텔 모모치하마 주변 지도입니다. 가장 가까운 지하철역인 니시진역도 직선거리로 약 1.4km라서 보통 버스를 탑니다.")),
                                           (lambda: PRINCE, MOMOCHI)], "위치와 가는 법 <small>후쿠오카 타워 바로 옆</small></h2>\n"),
     "hilton-fukuoka-sea-hawk": ([(lambda: HILTON, dict(MOMO_NEAR, lead="힐튼 후쿠오카 씨호크 주변 지도입니다. 가장 가까운 지하철역인 도진마치역도 직선거리로 약 1.1km라서 보통 버스를 탑니다.")),
-                                 (lambda: HILTON, MOMOCHI)], "위치와 가는 법 <small>돔 바로 옆, 버스 정류장에서 1분</small></h2>
-"),
+                                 (lambda: HILTON, MOMOCHI)], "위치와 가는 법 <small>돔 바로 옆, 버스 정류장에서 1분</small></h2>\n"),
     "mitsui-garden-hotel-fukuoka-gion": ([(lambda: MITSUI_GION, dict(frame=("gion",), minspan=760, lead="미쓰이 가든 호텔 기온 주변 지도입니다. 골목과 가까운 역, 주요 건물을 표시했습니다. 점선 원은 호텔에서 200m, 400m입니다.")),
-                                          (lambda: MITSUI_GION, dict(frame=("gion", "kushida", "hakata", "nakasu")))], "위치와 가는 법 <small>하카타역에서 걸어서 약 7분</small></h2>
-"),
+                                          (lambda: MITSUI_GION, dict(frame=("gion", "kushida", "hakata", "nakasu")))], "위치와 가는 법 <small>하카타역에서 걸어서 약 7분</small></h2>\n"),
     "fukuoka-momochi-hotels": ([(lambda: BOTH, MOMO_NEAR), (lambda: BOTH, MOMOCHI)], None),
     "hakata-gion-hotels": ([(lambda: [("mitsui-gion", "미쓰이 가든 기온"), ("torifito", "토리피토 하카타 기온"), ("bouncee", "BOUNCEE by RIHGA"), ("tabigoya", "TABIGOYA 하카타 기온"), ("daiwa-gion", "다이와 로이넷 하카타 기온"), ("daiwa-reisen", "다이와 로이넷 하카타 레이센 PREMIER")],
                              dict(frame=("gion", "kushida", "hakata", "nakasu")))], None),
