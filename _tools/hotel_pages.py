@@ -367,7 +367,7 @@ def build_page(h):
 
     hero, points, photo_note = photo_intro(h)
     og_image = f'{URL}/images/{PHOTOS[slug]["collage"]["file"]}' if slug in PHOTOS else f"{URL}/images/hakata-exit-square.jpg"
-    map_fig = maps.figure([(slug, short)])
+    map_fig = maps.hotel_figures(slug, short)
     sections = photo_section(h)
     if sections:
         sections.insert(1, map_fig)
