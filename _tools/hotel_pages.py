@@ -22,6 +22,9 @@ AREAS, HOTELS = DATA["areas"], DATA["hotels"]
 WRITTEN = "2026-11-30"
 CHECKED = "2026-11-29"
 GROUP = "호텔별 정리"
+# Bloggers' photos used with written permission: slug -> credit, source post, photo groups.
+_PHOTOS_PATH = ROOT / "_tools" / "hotel_photos.json"
+PHOTOS = json.loads(_PHOTOS_PATH.read_text("utf-8")) if _PHOTOS_PATH.exists() else {}
 esc = html.escape
 DISCLOSURE = "세시간전 크리에이터 활동을 통해 수익이 발생하는 링크가 포함되어 있습니다. 해당 링크를 통해 상품을 구매할 경우 수수료가 지급됩니다."
 UNKNOWN = "공식 페이지에서 확인하지 못함"
@@ -281,6 +284,21 @@ def peer_table(h):
     return f'<div class="table-wrap"><table>\n<thead><tr>{head}</tr></thead>\n<tbody>\n' + "\n".join(rows) + "\n</tbody>\n</table></div>"
 
 
+def photo_section(h):
+    p = PHOTOS.get(h["slug"])
+    if not p:
+        return []
+    out = ["<h2>사진으로 보기</h2>",
+           f'<p>{esc(p["credit"])} 님이 직접 묵으며 찍은 사진입니다. 허락을 받아 싣습니다.</p>']
+    for g in p["groups"]:
+        imgs = "\n".join(
+            f'<img src="../images/{p["prefix"]}{n}.jpg" width="{w}" height="{ht}" alt="{esc(p["alt"])} {esc(alt)}" loading="lazy" decoding="async">'
+            for n, alt, w, ht in g["imgs"])
+        out.append(f'<figure>\n<div class="photo-grid">\n{imgs}\n</div>\n<figcaption>{esc(g["cap"])} '
+                   f'사진: {esc(p["credit"])} 님 블로그(<a href="{esc(p["source"])}" rel="noopener">원문 보기</a>), 허락 받아 사용</figcaption>\n</figure>')
+    return out
+
+
 def build_page(h):
     slug, name, short = h["slug"], h["name"], h["short"]
     area = AREAS[h["area"]]
@@ -321,6 +339,7 @@ def build_page(h):
         "<h2>한눈에 보기</h2>", fact_table,
         f'<p class="meta">객실 크기와 침대 폭은 가장 작은 더블 기준입니다. 객실 타입별 설명은 <a href="{detail}">{esc(area["name"])} 호텔 비교의 이 호텔 항목</a>에 있습니다.</p>',
         cta(h),
+        *photo_section(h),
         "<h2>후쿠오카 호텔 29곳 가운데 어디쯤인가</h2>",
         "<p>하카타역, 텐진, 나카스·캐널시티의 호텔 29곳을 같은 기준으로 놓고 본 위치입니다.</p>",
         rank_lines(h),
