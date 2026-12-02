@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>사이트 글 검색 · 호텔 야르</title>
+<meta name="description" content="호텔 야르의 호텔·교통·뉴스 글을 호텔 이름, 지역, 역 이름으로 찾습니다.">
+<link rel="canonical" href="https://hotelyarr.com/search/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="호텔 야르">
+<meta property="og:title" content="사이트 글 검색 · 호텔 야르">
+<meta property="og:description" content="호텔 야르의 호텔·교통·뉴스 글을 호텔 이름, 지역, 역 이름으로 찾습니다.">
+<meta property="og:url" content="https://hotelyarr.com/search/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://hotelyarr.com/images/hakata-exit-square.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b5d6b">
+<meta name="robots" content="noindex">
+<link rel="alternate" type="application/rss+xml" title="호텔 야르" href="/feed.xml">
+<link rel="stylesheet" href="/style.css?v=14">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://hotelyarr.com/#org", "name": "호텔 야르", "alternateName": "Hotel Yarr", "url": "https://hotelyarr.com/", "description": "후쿠오카 하카타역·텐진·나카스의 야르한 호텔을 지역별로 추천합니다. 객실 크기, 침대 폭, 대욕장, 조식 가격, 역까지 걷는 시간을 공식 자료로 확인해 정리하고, 유후인·오사카 숙소와 교통 정보도 함께 다룹니다."}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a><header class="site"><div class="wrap"><a class="brand" href="/">호텔 야르</a><nav aria-label="주요 메뉴"><a href="/fukuoka/">후쿠오카</a><a href="/#yufuin">유후인</a><a href="/#kyushu">규슈 근교</a><a href="/#osaka">오사카</a><a href="/#tips">여행 준비</a><a href="/news/">뉴스</a><a href="/about/">소개</a></nav><form class="hsearch" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="호텔·지역 검색" aria-label="사이트 글 검색" autocomplete="off"><button type="submit" aria-label="검색"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></form><a class="search-icon" href="/search/" aria-label="검색"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a></div></header>
+<main id="main">
+<h1>사이트 글 검색</h1><p class="lead">호텔 이름, 지역, 역 이름으로 찾아보세요. 예: 도미인, 하카타역, 대욕장, 유후인 료칸, 공항</p><form class="psearch" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="예: 도미인, 텐진 대욕장" aria-label="사이트 글 검색" autocomplete="off"><button type="submit" aria-label="검색"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></form><p class="s-chips" aria-label="자주 찾는 검색어"><a href="/search/?q=%ED%95%98%EC%B9%B4%ED%83%80%EC%97%AD">하카타역</a><a href="/search/?q=%ED%85%90%EC%A7%84">텐진</a><a href="/search/?q=%EB%82%98%EC%B9%B4%EC%8A%A4">나카스</a><a href="/search/?q=%EB%8C%80%EC%9A%95%EC%9E%A5">대욕장</a><a href="/search/?q=%EB%8F%84%EB%AF%B8%EC%9D%B8">도미인</a><a href="/search/?q=%EA%B3%B5%ED%95%AD">공항</a><a href="/search/?q=%EC%9C%A0%ED%9B%84%EC%9D%B8">유후인</a><a href="/search/?q=%EC%98%A4%EC%82%AC%EC%B9%B4%20%EB%82%9C%EB%B0%94">오사카 난바</a><a href="/search/?q=USJ">USJ</a><a href="/search/?q=%EC%A1%B0%EC%8B%9D">조식</a></p><p id="s-count" class="s-count" aria-live="polite"></p><ol id="s-results" class="s-results"></ol><noscript><p>검색은 자바스크립트가 켜져 있어야 동작합니다. <a href="/sitemap.xml">사이트맵</a>에서 전체 글을 볼 수 있습니다.</p></noscript><script>
+(function(){
+var form=document.querySelector('.psearch'),box=form.querySelector('input'),list=document.getElementById('s-results'),count=document.getElementById('s-count'),data=null;
+var ALIAS=[['씨호크','시호크'],['큐슈','규슈'],['기타큐슈','키타큐슈'],['쿠시다','구시다'],['카와바타','가와바타'],['캐널','커낼'],['도미인','dormy'],['힐튼','hilton'],['미쓰이','미츠이'],['포르자','forza'],['아파','apa'],['난바','namba'],['우메다','umeda'],['리츠칼튼','리츠칼턴'],['료칸','여관'],['대욕장','온천'],['공항','airport']];
+function norm(s){return (s||'').toLowerCase().replace(/[\s·・,.\-()（）'"]/g,'');}
+function variants(w){var out=[w];ALIAS.forEach(function(p){var a=norm(p[0]),b=norm(p[1]);if(w.indexOf(a)>=0)out.push(w.split(a).join(b));if(w.indexOf(b)>=0)out.push(w.split(b).join(a));});return out;}
+function has(hay,w){var vs=variants(w);for(var i=0;i<vs.length;i++){if(hay.indexOf(vs[i])>=0)return true;}return false;}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function run(q){
+  var words=q.trim().split(/\s+/).map(norm).filter(Boolean);
+  list.innerHTML='';
+  if(!words.length){count.textContent='';return;}
+  var res=[];
+  data.forEach(function(it){
+    var title=norm(it.t+' '+it.h),desc=norm(it.d+' '+it.r+' '+it.k),secs=it.s.map(function(x){return norm(x[1]);}),terms=norm(it.w.join(' '));
+    var score=0,hits=[],ok=true;
+    words.forEach(function(w){
+      var s=0;
+      if(has(title,w))s+=10;
+      if(has(desc,w))s+=4;
+      secs.forEach(function(x,i){if(has(x,w)){s+=3;if(hits.indexOf(i)<0)hits.push(i);}});
+      if(has(terms,w))s+=2;
+      if(!s)ok=false;score+=s;
+    });
+    if(ok)res.push({it:it,score:score,hits:hits});
+  });
+  res.sort(function(a,b){return b.score-a.score||(b.it.p>a.it.p?1:-1);});
+  count.textContent='"'+q.trim()+'" 검색 결과 '+res.length+'개';
+  if(!res.length){list.innerHTML='<li class="s-none">찾는 글이 없습니다. 호텔 이름을 짧게(예: 도미인, 힐튼) 넣거나 지역 이름으로 찾아보세요.</li>';return;}
+  list.innerHTML=res.slice(0,40).map(function(r){
+    var it=r.it,sec=r.hits.slice(0,4).map(function(i){return '<a href="'+it.u+'#'+it.s[i][0]+'">'+esc(it.s[i][1])+'</a>';}).join('');
+    return '<li><a class="s-title" href="'+it.u+'">'+esc(it.t)+'</a><span class="s-meta">'+esc([it.k,it.r].filter(function(x,i,a){return x&&a.indexOf(x)===i;}).join(' · '))+'</span>'
+      +'<p>'+esc(it.d)+'</p>'+(sec?'<p class="s-secs"><span>바로 가기</span>'+sec+'</p>':'')+'</li>';
+  }).join('');
+}
+var q=new URLSearchParams(location.search).get('q')||'';
+box.value=q;
+fetch('/search.json').then(function(r){return r.json();}).then(function(d){data=d;run(box.value);});
+form.addEventListener('submit',function(e){e.preventDefault();var v=box.value;history.replaceState(null,'',v?'?q='+encodeURIComponent(v):location.pathname);if(data)run(v);});
+var timer;box.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(function(){if(data)run(box.value);},150);});
+if(!q)box.focus();
+})();
+</script>
+</main>
+<footer class="site"><div class="wrap"><p><strong>호텔 야르</strong> · 후쿠오카를 중심으로 일본 호텔을 추천합니다. 객실 크기·침대 폭·역까지 걷는 시간은 호텔 공식 자료로 확인합니다.</p><p>일부 링크는 세시간전 제휴 링크이며, 해당 링크로 예약하면 수수료를 받을 수 있습니다. 순위와 평가는 수수료와 관계없이 정합니다.</p><p class="foot-links"><a href="/about/">소개·작성 원칙</a><a href="/fukuoka/">후쿠오카</a><a href="/sitemap.xml">사이트맵</a><a href="/feed.xml">RSS</a></p><p class="visits" hidden>오늘 방문자 <strong id="v-today"></strong>명 · 전체 방문자 <strong id="v-total"></strong>명</p></div><script>(function(){var b='https://hakata-note.goatcounter.com/counter/TOTAL.json',d=new Date().toISOString().slice(0,10),g=function(u){return fetch(u).then(function(r){return r.ok?r.json():{count:'0'}})};Promise.all([g(b+'?start='+d),g(b)]).then(function(r){document.getElementById('v-today').textContent=r[0].count;document.getElementById('v-total').textContent=r[1].count;document.querySelector('footer .visits').hidden=false}).catch(function(){})})()</script></footer>
+<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

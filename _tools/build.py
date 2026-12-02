@@ -13,6 +13,7 @@ To add an article: write <slug>/index.html like the others, add it to
 import datetime
 import html
 import json
+import urllib.parse
 import pathlib
 import re
 import sys
@@ -25,7 +26,7 @@ CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
 SITE = CFG["site"]
 URL = SITE["url"]
 NAME = SITE["name"]
-CSS_VER = "13"
+CSS_VER = "14"
 TODAY = datetime.date.today().isoformat()
 GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 # Visitor counts in the footer, read from GoatCounter's public counter
@@ -115,6 +116,8 @@ def header_html():
         '<a class="skip" href="#main">본문으로 건너뛰기</a><header class="site"><div class="wrap">'
         f'<a class="brand" href="/">{esc(NAME)}</a>'
         f'<nav aria-label="주요 메뉴">{links}<a href="/about/">소개</a></nav>'
+        + SEARCH_FORM.format(cls="hsearch", ph="호텔·지역 검색")
+        + '<a class="search-icon" href="/search/" aria-label="검색">' + SEARCH_SVG + "</a>"
         "</div></header>"
     )
 
@@ -476,6 +479,7 @@ def build_home(metas):
     body = [f"""<section class="hero">
 <h1>후쿠오카 야르한 호텔 추천!</h1>
 <p>하카타역·텐진·나카스를 중심으로, 유후인과 오사카까지 지역별로 호텔을 골라 추천합니다. 객실 크기, 침대 폭, 역까지 걷는 시간은 글마다 표로 정리해 두었습니다.</p>
+""" + SEARCH_FORM.format(cls="psearch home-search", ph="호텔 이름·지역으로 찾기 (예: 도미인, 텐진)") + f"""
 </section>
 <section class="start">
 <h2>처음이라면 여기부터</h2>
@@ -546,9 +550,110 @@ def build_hub(region, metas):
         "utf-8", newline="\n")
 
 
+SEARCH_SVG = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" '
+              'stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>')
+SEARCH_FORM = ('<form class="{cls}" action="/search/" method="get" role="search">'
+               '<input type="search" name="q" placeholder="{ph}" aria-label="사이트 글 검색" autocomplete="off">'
+               '<button type="submit" aria-label="검색">' + SEARCH_SVG + "</button></form>")
+
+
+def _plain(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
+
+
+def build_search(metas):
+    """search.json (titles, sections and table rows of every article) + the /search/ page."""
+    region_name = {}
+    for r in CFG["regions"]:
+        for g in r["groups"]:
+            for s in g["pages"]:
+                region_name.setdefault(s, r["name"])
+    items = []
+    for s in all_slugs():
+        m = metas[s]
+        text = (ROOT / s / "index.html").read_text("utf-8")
+        art = first(r"<article>(.*?)<!--related-->", text) or first(r"<article>(.*?)</article>", text)
+        art = re.sub(r"<!--toc-->.*?<!--/toc-->|<!--compare-->.*?<!--/compare-->|<script.*?</script>|<svg.*?</svg>", "", art, flags=re.S)
+        secs = []
+        for sid, inner in re.findall(r'<h2 id="(s\d+)">(.*?)</h2>', art, re.S):
+            h = _plain(inner)
+            if h and h not in ("자주 묻는 질문", "확인한 자료", "함께 보면 좋은 글"):
+                secs.append([sid, h[:90]])
+        terms = []
+        for x in re.findall(r"<h3[^>]*>(.*?)</h3>", art, re.S) + re.findall(r"<tr>\s*<td[^>]*>(.*?)</td>", art, re.S):
+            p = _plain(x)
+            if p and len(p) <= 60 and p not in terms:
+                terms.append(p)
+        items.append({"u": f"/{s}/", "t": m["card"], "d": m["blurb"], "k": KIND_LABEL.get(m.get("kind"), ""),
+                      "r": region_name.get(s, ""), "h": _plain(first(r"<h1[^>]*>(.*?)</h1>", art)), "s": secs, "w": terms[:80],
+                      "p": m["published"]})
+    (ROOT / "search.json").write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")), "utf-8", newline="\n")
+    body = ('<h1>사이트 글 검색</h1>'
+            '<p class="lead">호텔 이름, 지역, 역 이름으로 찾아보세요. 예: 도미인, 하카타역, 대욕장, 유후인 료칸, 공항</p>'
+            + SEARCH_FORM.format(cls="psearch", ph="예: 도미인, 텐진 대욕장")
+            + '<p class="s-chips" aria-label="자주 찾는 검색어">'
+            + "".join(f'<a href="/search/?q={urllib.parse.quote(w)}">{esc(w)}</a>' for w in
+                      ("하카타역", "텐진", "나카스", "대욕장", "도미인", "공항", "유후인", "오사카 난바", "USJ", "조식"))
+            + '</p><p id="s-count" class="s-count" aria-live="polite"></p><ol id="s-results" class="s-results"></ol>'
+            '<noscript><p>검색은 자바스크립트가 켜져 있어야 동작합니다. <a href="/sitemap.xml">사이트맵</a>에서 전체 글을 볼 수 있습니다.</p></noscript>'
+            + SEARCH_JS)
+    out = ROOT / "search"
+    out.mkdir(exist_ok=True)
+    (out / "index.html").write_text(
+        page(f"사이트 글 검색 · {NAME}", "호텔 야르의 호텔·교통·뉴스 글을 호텔 이름, 지역, 역 이름으로 찾습니다.", URL + "/search/",
+             body, [ORG], noindex=True), "utf-8", newline="\n")
+    return len(items)
+
+
+SEARCH_JS = r"""<script>
+(function(){
+var form=document.querySelector('.psearch'),box=form.querySelector('input'),list=document.getElementById('s-results'),count=document.getElementById('s-count'),data=null;
+var ALIAS=[['씨호크','시호크'],['큐슈','규슈'],['기타큐슈','키타큐슈'],['쿠시다','구시다'],['카와바타','가와바타'],['캐널','커낼'],['도미인','dormy'],['힐튼','hilton'],['미쓰이','미츠이'],['포르자','forza'],['아파','apa'],['난바','namba'],['우메다','umeda'],['리츠칼튼','리츠칼턴'],['료칸','여관'],['대욕장','온천'],['공항','airport']];
+function norm(s){return (s||'').toLowerCase().replace(/[\s·・,.\-()（）'"]/g,'');}
+function variants(w){var out=[w];ALIAS.forEach(function(p){var a=norm(p[0]),b=norm(p[1]);if(w.indexOf(a)>=0)out.push(w.split(a).join(b));if(w.indexOf(b)>=0)out.push(w.split(b).join(a));});return out;}
+function has(hay,w){var vs=variants(w);for(var i=0;i<vs.length;i++){if(hay.indexOf(vs[i])>=0)return true;}return false;}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function run(q){
+  var words=q.trim().split(/\s+/).map(norm).filter(Boolean);
+  list.innerHTML='';
+  if(!words.length){count.textContent='';return;}
+  var res=[];
+  data.forEach(function(it){
+    var title=norm(it.t+' '+it.h),desc=norm(it.d+' '+it.r+' '+it.k),secs=it.s.map(function(x){return norm(x[1]);}),terms=norm(it.w.join(' '));
+    var score=0,hits=[],ok=true;
+    words.forEach(function(w){
+      var s=0;
+      if(has(title,w))s+=10;
+      if(has(desc,w))s+=4;
+      secs.forEach(function(x,i){if(has(x,w)){s+=3;if(hits.indexOf(i)<0)hits.push(i);}});
+      if(has(terms,w))s+=2;
+      if(!s)ok=false;score+=s;
+    });
+    if(ok)res.push({it:it,score:score,hits:hits});
+  });
+  res.sort(function(a,b){return b.score-a.score||(b.it.p>a.it.p?1:-1);});
+  count.textContent='"'+q.trim()+'" 검색 결과 '+res.length+'개';
+  if(!res.length){list.innerHTML='<li class="s-none">찾는 글이 없습니다. 호텔 이름을 짧게(예: 도미인, 힐튼) 넣거나 지역 이름으로 찾아보세요.</li>';return;}
+  list.innerHTML=res.slice(0,40).map(function(r){
+    var it=r.it,sec=r.hits.slice(0,4).map(function(i){return '<a href="'+it.u+'#'+it.s[i][0]+'">'+esc(it.s[i][1])+'</a>';}).join('');
+    return '<li><a class="s-title" href="'+it.u+'">'+esc(it.t)+'</a><span class="s-meta">'+esc([it.k,it.r].filter(function(x,i,a){return x&&a.indexOf(x)===i;}).join(' · '))+'</span>'
+      +'<p>'+esc(it.d)+'</p>'+(sec?'<p class="s-secs"><span>바로 가기</span>'+sec+'</p>':'')+'</li>';
+  }).join('');
+}
+var q=new URLSearchParams(location.search).get('q')||'';
+box.value=q;
+fetch('/search.json').then(function(r){return r.json();}).then(function(d){data=d;run(box.value);});
+form.addEventListener('submit',function(e){e.preventDefault();var v=box.value;history.replaceState(null,'',v?'?q='+encodeURIComponent(v):location.pathname);if(data)run(v);});
+var timer;box.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(function(){if(data)run(box.value);},150);});
+if(!q)box.focus();
+})();
+</script>"""
+
+
 def build_404(metas):
     cards = "".join(card_html(metas[s]) for s in all_slugs()[:4])
-    body = ('<h1>페이지를 찾을 수 없습니다</h1><p>주소가 바뀌었거나 없는 페이지입니다. 아래 글에서 다시 찾아보세요.</p>'
+    body = ('<h1>페이지를 찾을 수 없습니다</h1><p>주소가 바뀌었거나 없는 페이지입니다. 검색하거나 아래 글에서 다시 찾아보세요.</p>'
+            + SEARCH_FORM.format(cls="psearch", ph="호텔 이름·지역으로 찾기") +
             f'<div class="cards">{cards}</div><p class="more"><a href="/">홈으로 가기 →</a></p>')
     (ROOT / "404.html").write_text(
         page(f"페이지를 찾을 수 없습니다 · {NAME}", "요청한 페이지를 찾을 수 없습니다.", URL + "/404.html",
@@ -641,10 +746,12 @@ def main():
         if r.get("hub"):
             build_hub(r, metas)
     build_404(metas)
+    n_search = build_search(metas)
     build_sitemap(metas, statics)
     build_feed(metas)
     build_llms(metas)
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {URL}/sitemap.xml\n", "utf-8", newline="\n")
+    print(f"search index: {n_search} articles")
     print(f"built {len(slugs)} articles, {len(statics)} static pages, hubs: "
           + ", ".join(r["id"] for r in CFG["regions"] if r.get("hub")))
 
