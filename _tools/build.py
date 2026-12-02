@@ -83,7 +83,7 @@ def read_meta(slug):
         try:
             data = json.loads(ld)
             for node in data.get("@graph", [data]):
-                if node.get("@type") == "Article":
+                if node.get("@type") in ARTICLE_TYPES:
                     pub = node.get("datePublished", "")
                     mod = node.get("dateModified", pub)
         except json.JSONDecodeError:
@@ -175,7 +175,8 @@ def thumb_for(image_url):
     return (f"/images/thumb/{out.name}", 480, 270)
 
 
-KIND_LABEL = {"hotels": "호텔 비교", "transit": "교통", "guide": "지역 가이드", "compare": "기준별 비교", "hotel": "호텔별 정리"}
+KIND_LABEL = {"hotels": "호텔 비교", "transit": "교통", "guide": "지역 가이드", "compare": "기준별 비교", "hotel": "호텔별 정리", "news": "뉴스"}
+ARTICLE_TYPES = ("Article", "NewsArticle")
 
 
 def card_html(meta):
@@ -299,7 +300,7 @@ def upgrade_article(slug, metas):
     # related articles
     rel = []
     if region:
-        same_group = [s for s in group["pages"] if s != slug]
+        same_group = [s for s in group_pages(group, metas) if s != slug]
         others = [s for g in region["groups"] for s in g["pages"] if s != slug and s not in same_group]
         guides = [s for s in others if CFG["pages"][s].get("kind") == "guide"]
         rest = [s for s in others if s not in guides]
@@ -331,14 +332,14 @@ def upgrade_article(slug, metas):
                  if x.get("@type") not in ("BreadcrumbList", "Organization")]
         for node in graph:
             node.pop("@context", None)
-            if node.get("@type") == "Article":
+            if node.get("@type") in ARTICLE_TYPES:
                 if CFG["pages"][slug].get("ogcard") and meta["image"]:
                     node["image"] = [meta["image"]]
                 node["author"] = {"@type": "Organization", "name": NAME, "url": URL + "/about/"}
                 node["publisher"] = {"@id": URL + "/#org"}
                 node["description"] = meta["desc"]
                 node["isPartOf"] = {"@type": "WebSite", "name": NAME, "url": URL + "/"}
-                if region:
+                if region and region.get("place", True):
                     node["about"] = {"@type": "Place", "name": region["name"]}
         graph.append(crumbs_ld(items))
         graph.append(ORG)
@@ -449,7 +450,13 @@ def page(title, desc, canonical, body, graph, og_image=None, extra_head="", noin
 """
 
 
-def region_sections(region, metas, level=2):
+def group_pages(g, metas):
+    if g.get("sort") == "newest":
+        return sorted(g["pages"], key=lambda s: (metas[s]["published"], metas[s]["modified"]), reverse=True)
+    return list(g["pages"])
+
+
+def region_sections(region, metas, level=2, limit=None):
     out = []
     for g in region["groups"]:
         if g.get("list"):  # long groups (one page per hotel): plain links, hub page only
@@ -458,7 +465,7 @@ def region_sections(region, metas, level=2):
                 out.append(f'<h{level}>{esc(g["name"])}</h{level}><p>호텔 한 곳씩 객실 크기, 침대 폭, 대욕장, 조식, '
                            f'체크인·체크아웃을 정리한 글입니다.</p><ul style="columns:17em;column-gap:28px">{lis}</ul>')
             continue
-        cards = "".join(card_html(metas[s]) for s in g["pages"])
+        cards = "".join(card_html(metas[s]) for s in group_pages(g, metas)[:limit])
         out.append(f'<h{level}>{esc(g["name"])}</h{level}><div class="cards">{cards}</div>')
     return "\n".join(out)
 
@@ -477,7 +484,7 @@ def build_home(metas):
     for r in CFG["regions"]:
         more = f'<p class="more"><a href="/{r["id"]}/">{esc(r["name"])} 가이드 전체 보기 →</a></p>' if r.get("hub") else ""
         body.append(f'<section class="region" id="{r["id"]}"><h2>{esc(r["name"])}</h2><p class="lead">{esc(r["lead"])}</p>'
-                    + region_sections(r, metas, 3) + more + "</section>")
+                    + region_sections(r, metas, 3, r.get("home_limit")) + more + "</section>")
     body.append('<section class="latest"><h2>최근에 쓴 글</h2><div class="cards">'
                 + "".join(card_html(metas[s]) for s in latest) + "</div></section>")
     body.append("""<section class="principles">
@@ -507,7 +514,7 @@ def build_home(metas):
 
 
 def build_hub(region, metas):
-    slugs = [s for g in region["groups"] for s in g["pages"]]
+    slugs = [s for g in region["groups"] for s in group_pages(g, metas)]
     items = [("홈", URL + "/"), (region["name"], f'{URL}/{region["id"]}/')]
     body = (crumbs_html(items)
             + f'\n<h1>{esc(region["title"].split(":")[0])}</h1>\n<p class="summary">{esc(region["lead"])}</p>\n'
@@ -520,7 +527,7 @@ def build_hub(region, metas):
     graph = [
         {"@type": "CollectionPage", "name": region["title"], "description": region["desc"],
          "url": f'{URL}/{region["id"]}/', "inLanguage": "ko", "dateModified": TODAY,
-         "about": {"@type": "Place", "name": region["name"]},
+         **({"about": {"@type": "Place", "name": region["name"]}} if region.get("place", True) else {}),
          "isPartOf": {"@type": "WebSite", "name": NAME, "url": URL + "/"}},
         {"@type": "ItemList", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": metas[s]["card"], "url": f"{URL}/{s}/"}
@@ -532,7 +539,7 @@ def build_hub(region, metas):
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
     out = ROOT / region["id"]
     out.mkdir(exist_ok=True)
-    card = og.og_card(region["id"], region["title"].split(":")[0], "지역 가이드", NAME, SITE["tagline"])
+    card = og.og_card(region["id"], region["title"].split(":")[0], region.get("label", "지역 가이드"), NAME, SITE["tagline"])
     img = URL + card if card else next((metas[s]["image"] for s in slugs if metas[s]["image"]), None)
     (out / "index.html").write_text(
         page(region["title"], region["desc"], f'{URL}/{region["id"]}/', body, graph, og_image=img),
