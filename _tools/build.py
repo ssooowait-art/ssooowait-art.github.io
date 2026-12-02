@@ -26,7 +26,7 @@ CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
 SITE = CFG["site"]
 URL = SITE["url"]
 NAME = SITE["name"]
-CSS_VER = "15"
+CSS_VER = "16"
 TODAY = datetime.date.today().isoformat()
 GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 # Visitor counts in the footer, read from GoatCounter's public counter
@@ -111,7 +111,8 @@ def read_meta(slug):
 
 # ---- shared chunks ----------------------------------------------------------
 def header_html():
-    links = "".join(f'<a href="{region_href(r)}">{esc(r["name"])}</a>' for r in CFG["regions"])
+    links = "".join(f'<a href="{region_href(r)}">{esc(r["name"])}</a>'
+                    + ('<a href="/klook/">클룩</a>' if r["id"] == "tips" else "") for r in CFG["regions"])
     return (
         '<a class="skip" href="#main">본문으로 건너뛰기</a><header class="site"><div class="wrap">'
         f'<a class="brand" href="/">{esc(NAME)}</a>'
@@ -127,7 +128,7 @@ def footer_html():
         '<footer class="site"><div class="wrap">'
         f"<p><strong>{esc(NAME)}</strong> · 후쿠오카를 중심으로 일본 호텔을 추천합니다. 객실 크기·침대 폭·역까지 걷는 시간은 호텔 공식 자료로 확인합니다.</p>"
         "<p>일부 링크는 세시간전 제휴 링크이며, 해당 링크로 예약하면 수수료를 받을 수 있습니다. 순위와 평가는 수수료와 관계없이 정합니다.</p>"
-        '<p class="foot-links"><a href="/about/">소개·작성 원칙</a><a href="/fukuoka/">후쿠오카</a><a href="/sitemap.xml">사이트맵</a><a href="/feed.xml">RSS</a></p>'
+        '<p class="foot-links"><a href="/about/">소개·작성 원칙</a><a href="/fukuoka/">후쿠오카</a><a href="/klook/">클룩 교통패스·투어</a><a href="/sitemap.xml">사이트맵</a><a href="/feed.xml">RSS</a></p>'
         '<p class="visits" hidden>오늘 방문자 <strong id="v-today"></strong>명 · 전체 방문자 <strong id="v-total"></strong>명</p>'
         "</div>" + VISITS_JS + "</footer>"
     )

@@ -215,6 +215,12 @@
           "pages": [
             "japan-accommodation-tax"
           ]
+        },
+        {
+          "name": "교통패스·투어 (클룩)",
+          "pages": [
+            "klook"
+          ]
         }
       ]
     },
@@ -687,6 +693,12 @@
       "kind": "news",
       "ogcard": true,
       "badge": "노조미 요금 인상"
+    },
+    "klook": {
+      "card": "후쿠오카 교통패스·투어 클룩 모음",
+      "blurb": "공항버스 티켓·지하철 패스·시티 패스·다자이후 유후인 벳푸 버스투어, 이용 방법과 주의점",
+      "kind": "guide",
+      "ogcard": true
     }
   },
   "usimsa_pages": [
