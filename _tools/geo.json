@@ -1001,6 +1001,31 @@
    "lat": 33.35397,
    "lon": 130.7789,
    "src": "OpenStreetMap"
+  },
+  "o-ssb-nikko": {
+   "lat": 34.6739,
+   "lon": 135.49974,
+   "src": "OpenStreetMap"
+  },
+  "o-ssb-gate": {
+   "lat": 34.6756,
+   "lon": 135.50083,
+   "src": "OpenStreetMap"
+  },
+  "o-ssb-candeo": {
+   "lat": 34.67051,
+   "lon": 135.50075,
+   "src": "OpenStreetMap"
+  },
+  "o-ssb-del": {
+   "lat": 34.67762,
+   "lon": 135.50098,
+   "src": "GSI address search (南船場3-9-8, official address)"
+  },
+  "o-ssb-justsleep": {
+   "lat": 34.67786,
+   "lon": 135.50348,
+   "src": "GSI address search (南船場2-9-15, official address)"
   }
  }
 }

@@ -308,6 +308,8 @@ PAGES = {
                                   dict(frame=("hakata", "tenjin"), note="3번 프린스 호텔 모모치하마는 텐진역에서 서쪽으로 약 4.5km 떨어져 있어 이 지도 밖입니다."))], None),
     "osaka-namba-hotels": ([(lambda: [("o-apa-namba", "APA 난바역전 타워"), ("o-keihan-namba", "게이한 난바 그란데"), ("o-monterey-grasmere", "몬터레이 그라스미어"), ("o-namba-oriental", "난바 오리엔탈"), ("o-cross", "크로스 호텔 오사카"), ("o-fraser", "프레이저 레지던스 난카이"), ("o-royal-classic", "로열 클래식 오사카"), ("o-swissotel", "스위스호텔 난카이")],
                              dict(region="namba", frame=("nankai", "metro", "jr")))], None),
+    "shinsaibashi-hotels": ([(lambda: [("o-ssb-nikko", "호텔 닛코 오사카", 3), ("o-ssb-gate", "더 게이트 호텔 오사카", 4), ("o-ssb-candeo", "칸데오 오사카 신사이바시", 5), ("o-ssb-del", "DEL style 오사카 신사이바시", 6), ("o-ssb-justsleep", "저스트 슬립 오사카 신사이바시", 7)],
+                              dict(region="namba", frame=("shinsaibashi",), lead="신사이바시역 주변 지도입니다. 번호는 글의 소제목 번호입니다."))], "</figure>\n"),
     "osaka-umeda-hotels": ([(lambda: [("o-apa-umeda", "APA 우메다역 타워"), ("o-intergate", "인터게이트 오사카 우메다"), ("o-vischio", "비스키오 오사카"), ("o-respire", "한큐 레스파이어"), ("o-gran-respire", "한큐 그란 레스파이어"), ("o-canopy", "캐노피 by 힐튼"), ("o-granvia", "그란비아 오사카"), ("o-station-hotel", "오사카 스테이션 호텔")],
                              dict(region="umeda", frame=("jr", "hankyu", "higashi")))], None),
     "yufuin-ryokan": ([(lambda: [("y-sansuikan", "유후인 산스이칸", 1), ("y-shuhokan", "유후인 호텔 슈호칸", 2), ("y-makibanoie", "마키바노이에", 3), ("y-tamanoyu", "유후인 다마노유", 4), ("y-kamenoi", "가메노이 벳소", 6)], dict(region="yufuin", frame=("yufuin",), lead="유후인역에서 긴린코 호수까지의 마을 지도입니다. 번호는 글의 숙소 번호입니다.")),

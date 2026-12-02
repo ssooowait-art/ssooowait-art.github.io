@@ -161,6 +161,12 @@
           "pages": [
             "beppu-onsen-hotels"
           ]
+        },
+        {
+          "name": "고쿠라(기타큐슈) 호텔",
+          "pages": [
+            "kokura-station-hotels"
+          ]
         }
       ]
     },
@@ -179,7 +185,8 @@
         {
           "name": "난바 호텔",
           "pages": [
-            "osaka-namba-hotels"
+            "osaka-namba-hotels",
+            "shinsaibashi-hotels"
           ]
         },
         {
@@ -618,6 +625,16 @@
     "mitsui-garden-hotel-fukuoka-gion": {
       "card": "미쓰이 가든 호텔 후쿠오카 기온 정리",
       "blurb": "13층 무료 대욕장, 조식 2,860엔, 3인 트리플, 나카스점과의 차이, 2027년 1월 휴관",
+      "kind": "hotels"
+    },
+    "shinsaibashi-hotels": {
+      "card": "신사이바시 호텔 추천 5곳 비교",
+      "blurb": "역 직결 닛코·게이트, 대욕장 칸데오, 조식 2,200엔 DEL style까지 공식 자료로 비교",
+      "kind": "hotels"
+    },
+    "kokura-station-hotels": {
+      "card": "고쿠라역 호텔 추천 5곳 비교",
+      "blurb": "역 건물 안 스테이션 호텔, 대욕장 니시테츠 인, 30㎡ 리가 로열까지 공식 자료로 비교",
       "kind": "hotels"
     }
   }
