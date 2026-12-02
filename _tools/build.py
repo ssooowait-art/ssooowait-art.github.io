@@ -26,7 +26,7 @@ CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
 SITE = CFG["site"]
 URL = SITE["url"]
 NAME = SITE["name"]
-CSS_VER = "14"
+CSS_VER = "15"
 TODAY = datetime.date.today().isoformat()
 GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 # Visitor counts in the footer, read from GoatCounter's public counter
@@ -239,6 +239,33 @@ def set_block(text, name, inner, insert):
     return insert(text, new)
 
 
+USIMSA_URL = "https://3ha.in/r/997507"  # 세시간전 유심사 제휴링크, 2026-12-02 발급 (-> usimsa.com/partners/136104)
+USIMSA_HTML = (
+    '<aside class="esim-banner" aria-label="일본 유심·eSIM 준비">'
+    '<div class="esim-body">'
+    '<p class="esim-kicker">여행 준비 팁</p>'
+    '<p class="esim-title">일본 여행 유심·eSIM, 공항에서 줄 서지 말고 미리 준비</p>'
+    '<p class="esim-text">eSIM은 한국에서 미리 설치해 두고, 일본에 도착해 현지 망에 접속한 때부터 24시간 단위로 씁니다. '
+    '유심사 일본 eSIM은 KDDI·소프트뱅크 망을 쓰는 데이터 전용 상품입니다(통화·문자 불가).</p>'
+    '<p class="esim-price">예: 3일·매일 1GB 이후 저속 무제한 <strong>3,520원</strong> '
+    '<span>호텔 야르 전용 페이지 20% 할인가, 2026년 12월 기준. 가격은 바뀔 수 있습니다.</span></p>'
+    '</div>'
+    f'<a class="esim-cta" href="{USIMSA_URL}" target="_blank" rel="noopener sponsored">유심사에서 요금 보기</a>'
+    '<p class="esim-note">이 배너의 링크는 유심사 제휴 링크이며, 해당 링크로 구매하면 호텔 야르가 수수료를 받을 수 있습니다.</p>'
+    '</aside>'
+)
+
+
+def usimsa_insert(text, b):
+    """Above the FAQ when there is one, else just before the related-articles block."""
+    i = text.find('">자주 묻는 질문</h2>')
+    if i >= 0:
+        i = text.rfind("<h2", 0, i)
+        return text[:i] + b + text[i:]
+    j = text.find("<!--related-->")
+    return text[:j] + b + text[j:] if j >= 0 else text.replace("</article>", b + "</article>", 1)
+
+
 def upgrade_article(slug, metas):
     path = ROOT / slug / "index.html"
     text = path.read_text("utf-8")
@@ -312,6 +339,10 @@ def upgrade_article(slug, metas):
         newest = sorted((s for s in metas if s != slug and s not in rel),
                         key=lambda s: metas[s]["published"], reverse=True)
         rel = (rel + newest)[:3]
+    if slug in CFG.get("usimsa_pages", []):
+        text = set_block(text, "usimsa", USIMSA_HTML, usimsa_insert)
+    else:
+        text = re.sub(r"<!--usimsa-->.*?<!--/usimsa-->\n?", "", text, flags=re.S)
     # hotel articles: links to the pages that compare the same hotels by one criterion
     compare = [s for g in (region["groups"] if region else []) for s in g["pages"]
                if CFG["pages"][s].get("kind") == "compare" and s != slug]
@@ -488,7 +519,8 @@ def build_home(metas):
     for r in CFG["regions"]:
         more = f'<p class="more"><a href="/{r["id"]}/">{esc(r["name"])} 가이드 전체 보기 →</a></p>' if r.get("hub") else ""
         body.append(f'<section class="region" id="{r["id"]}"><h2>{esc(r["name"])}</h2><p class="lead">{esc(r["lead"])}</p>'
-                    + region_sections(r, metas, 3, r.get("home_limit")) + more + "</section>")
+                    + region_sections(r, metas, 3, r.get("home_limit")) + more
+                    + (USIMSA_HTML if r["id"] == "tips" else "") + "</section>")
     body.append('<section class="latest"><h2>최근에 쓴 글</h2><div class="cards">'
                 + "".join(card_html(metas[s]) for s in latest) + "</div></section>")
     body.append("""<section class="principles">

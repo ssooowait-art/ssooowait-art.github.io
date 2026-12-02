@@ -688,5 +688,13 @@
       "ogcard": true,
       "badge": "노조미 요금 인상"
     }
-  }
+  },
+  "usimsa_pages": [
+    "fukuoka-airport-to-hakata-tenjin",
+    "hakata-chikushiguchi-to-fukuoka-airport",
+    "kansai-airport-to-namba",
+    "fukuoka-3-days-itinerary-where-to-stay",
+    "osaka-where-to-stay",
+    "hilton-fukuoka-sea-hawk"
+  ]
 }
