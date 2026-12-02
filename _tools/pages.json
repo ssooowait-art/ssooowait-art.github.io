@@ -235,7 +235,8 @@
           "pages": [
             "news-kyushu-korea-flights-winter",
             "news-japan-departure-tax-3000",
-            "news-japan-tax-free-refund"
+            "news-japan-tax-free-refund",
+            "news-nozomi-fare-rise-2027"
           ]
         }
       ]
@@ -679,6 +680,13 @@
       "kind": "news",
       "ogcard": true,
       "badge": "면세 리펀드 방식"
+    },
+    "news-nozomi-fare-rise-2027": {
+      "card": "신칸센 노조미 지정석 요금 인상 (27년 7월)",
+      "blurb": "7월 1일 구입분부터 도쿄–신오사카 700엔·신오사카–하카타 280엔 인상, 자유석은 그대로",
+      "kind": "news",
+      "ogcard": true,
+      "badge": "노조미 요금 인상"
     }
   }
 }
