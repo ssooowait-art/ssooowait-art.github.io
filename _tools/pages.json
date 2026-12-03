@@ -159,7 +159,8 @@
         {
           "name": "벳푸 호텔",
           "pages": [
-            "beppu-onsen-hotels"
+            "beppu-onsen-hotels",
+            "suginoi-hotel-beppu"
           ]
         },
         {
@@ -699,6 +700,11 @@
       "blurb": "공항버스 티켓·지하철 패스·시티 패스·다자이후 유후인 벳푸 버스투어, 이용 방법과 주의점",
       "kind": "guide",
       "ogcard": true
+    },
+    "suginoi-hotel-beppu": {
+      "card": "스기노이 호텔 벳푸: 숙박동·온천·셔틀",
+      "blurb": "소라칸·호시칸·니지칸 객실 21~90㎡ 비교, 다나유 시간, 벳푸역 무료 셔틀, 뷔페 3곳",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
