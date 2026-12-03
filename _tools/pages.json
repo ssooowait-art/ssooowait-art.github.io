@@ -244,6 +244,7 @@
           "name": "최신 뉴스",
           "sort": "newest",
           "pages": [
+            "news-zipair-narita-seoul-feb",
             "news-kyushu-korea-flights-winter",
             "news-japan-departure-tax-3000",
             "news-japan-tax-free-refund",
@@ -729,6 +730,13 @@
       "card": "한큐 레스파이어 오사카: 객실·조식",
       "blurb": "오사카역 3분, 객실 19~60㎡, 4인실·5인 커넥팅룸, 조식 3,200엔, 12시 체크아웃",
       "kind": "hotels"
+    },
+    "news-zipair-narita-seoul-feb": {
+      "card": "집에어 인천–나리타 2월 하루 2왕복",
+      "blurb": "2027년 2월 23일간 ZG43·ZG44 증편, 인천 17:15 출발·나리타발 11,000엔부터",
+      "kind": "news",
+      "ogcard": true,
+      "badge": "집에어 서울 노선 증편"
     }
   },
   "usimsa_pages": [
