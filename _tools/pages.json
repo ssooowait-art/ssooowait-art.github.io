@@ -160,7 +160,8 @@
           "name": "벳푸 호텔",
           "pages": [
             "beppu-onsen-hotels",
-            "suginoi-hotel-beppu"
+            "suginoi-hotel-beppu",
+            "ana-intercontinental-beppu"
           ]
         },
         {
@@ -716,6 +717,11 @@
     "cross-hotel-osaka": {
       "card": "크로스호텔 오사카: 객실·조식·트리플",
       "blurb": "도톤보리 1분, 객실 24~103㎡와 침대 폭, 트리플룸 27㎡, 조식 3,300엔, 대욕장 없음",
+      "kind": "hotels"
+    },
+    "ana-intercontinental-beppu": {
+      "card": "ANA 인터컨티넨탈 벳푸: 객실·온천·풀",
+      "blurb": "객실 62㎡부터, 온천 5~24시, 인피니티 풀 겨울 운영, 조식 4,783엔, 벳푸역 택시 20분",
       "kind": "hotels"
     }
   },
