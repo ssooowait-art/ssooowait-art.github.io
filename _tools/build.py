@@ -702,6 +702,22 @@ def upgrade_static(slug):
     return first(r'dateModified":"(\d{4}-\d\d-\d\d)', text, TODAY)
 
 
+# Hand-written pages the generator does not rebuild, but which must keep
+# the GoatCounter tracking script.
+KEEP_ANALYTICS = ("klook",)
+
+
+def ensure_analytics(slug):
+    path = ROOT / slug / "index.html"
+    if not path.exists():
+        return
+    text = path.read_text("utf-8")
+    if "data-goatcounter" in text or "</body>" not in text:
+        return
+    text = text.replace("</body>", GOAT + "\n</body>", 1)
+    path.write_text(text, "utf-8", newline="\n")
+
+
 def build_sitemap(metas, statics):
     rows = [(URL + "/", TODAY)]
     rows += [(f'{URL}/{r["id"]}/', TODAY) for r in CFG["regions"] if r.get("hub")]
@@ -761,6 +777,8 @@ def main():
     for s in slugs:
         upgrade_article(s, metas)
     statics = {s: upgrade_static(s) for s in static_pages()}
+    for s in KEEP_ANALYTICS:
+        ensure_analytics(s)
     build_home(metas)
     for r in CFG["regions"]:
         if r.get("hub"):
