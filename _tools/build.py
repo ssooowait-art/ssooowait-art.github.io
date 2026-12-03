@@ -29,18 +29,6 @@ NAME = SITE["name"]
 CSS_VER = "16"
 TODAY = datetime.date.today().isoformat()
 GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
-# Visitor counts in the footer, read from GoatCounter's public counter
-# (needs "Allow adding visitor counts on your website" in its settings).
-# "Today" follows GoatCounter's UTC day, so it resets at 09:00 Korean time.
-VISITS_JS = (
-    "<script>(function(){var b='https://hakata-note.goatcounter.com/counter/TOTAL.json',"
-    "d=new Date().toISOString().slice(0,10),"
-    "g=function(u){return fetch(u).then(function(r){return r.ok?r.json():{count:'0'}})};"
-    "Promise.all([g(b+'?start='+d),g(b)]).then(function(r){"
-    "document.getElementById('v-today').textContent=r[0].count;"
-    "document.getElementById('v-total').textContent=r[1].count;"
-    "document.querySelector('footer .visits').hidden=false}).catch(function(){})})()</script>"
-)
 NAVER_VERIFY = ('<meta name="naver-site-verification" content="6a9e6e4375dc405a54ae610f2441c76fa3ed1915" />\n'
                 '<meta name="naver-site-verification" content="ebc0f40e857e864e0609b4fc6a5f4f77813a240f" />')
 
@@ -129,8 +117,7 @@ def footer_html():
         f"<p><strong>{esc(NAME)}</strong> · 후쿠오카를 중심으로 일본 호텔을 추천합니다. 객실 크기·침대 폭·역까지 걷는 시간은 호텔 공식 자료로 확인합니다.</p>"
         "<p>일부 링크는 세시간전 제휴 링크이며, 해당 링크로 예약하면 수수료를 받을 수 있습니다. 순위와 평가는 수수료와 관계없이 정합니다.</p>"
         '<p class="foot-links"><a href="/about/">소개·작성 원칙</a><a href="/fukuoka/">후쿠오카</a><a href="/klook/">클룩 교통패스·투어</a><a href="/sitemap.xml">사이트맵</a><a href="/feed.xml">RSS</a></p>'
-        '<p class="visits" hidden>오늘 방문자 <strong id="v-today"></strong>명 · 전체 방문자 <strong id="v-total"></strong>명</p>'
-        "</div>" + VISITS_JS + "</footer>"
+        "</div></footer>"
     )
 
 
