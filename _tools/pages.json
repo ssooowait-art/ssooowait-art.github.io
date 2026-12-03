@@ -188,7 +188,8 @@
           "pages": [
             "osaka-namba-hotels",
             "shinsaibashi-hotels",
-            "hotel-nikko-osaka"
+            "hotel-nikko-osaka",
+            "cross-hotel-osaka"
           ]
         },
         {
@@ -710,6 +711,11 @@
     "hotel-nikko-osaka": {
       "card": "호텔 닛코 오사카: 객실·조식·리무진",
       "blurb": "신사이바시역 직결, 객실 17~75㎡와 침대 폭, 조식 4,500엔, 간사이공항 리무진 하루 3편",
+      "kind": "hotels"
+    },
+    "cross-hotel-osaka": {
+      "card": "크로스호텔 오사카: 객실·조식·트리플",
+      "blurb": "도톤보리 1분, 객실 24~103㎡와 침대 폭, 트리플룸 27㎡, 조식 3,300엔, 대욕장 없음",
       "kind": "hotels"
     }
   },
