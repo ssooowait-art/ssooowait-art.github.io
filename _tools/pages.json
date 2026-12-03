@@ -187,7 +187,8 @@
           "name": "난바 호텔",
           "pages": [
             "osaka-namba-hotels",
-            "shinsaibashi-hotels"
+            "shinsaibashi-hotels",
+            "hotel-nikko-osaka"
           ]
         },
         {
@@ -704,6 +705,11 @@
     "suginoi-hotel-beppu": {
       "card": "스기노이 호텔 벳푸: 숙박동·온천·셔틀",
       "blurb": "소라칸·호시칸·니지칸 객실 21~90㎡ 비교, 다나유 시간, 벳푸역 무료 셔틀, 뷔페 3곳",
+      "kind": "hotels"
+    },
+    "hotel-nikko-osaka": {
+      "card": "호텔 닛코 오사카: 객실·조식·리무진",
+      "blurb": "신사이바시역 직결, 객실 17~75㎡와 침대 폭, 조식 4,500엔, 간사이공항 리무진 하루 3편",
       "kind": "hotels"
     }
   },
