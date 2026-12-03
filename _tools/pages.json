@@ -203,7 +203,8 @@
           "name": "우메다·USJ 호텔",
           "pages": [
             "osaka-umeda-hotels",
-            "osaka-usj-hotels"
+            "osaka-usj-hotels",
+            "hotel-hankyu-respire-osaka"
           ]
         }
       ]
@@ -722,6 +723,11 @@
     "ana-intercontinental-beppu": {
       "card": "ANA 인터컨티넨탈 벳푸: 객실·온천·풀",
       "blurb": "객실 62㎡부터, 온천 5~24시, 인피니티 풀 겨울 운영, 조식 4,783엔, 벳푸역 택시 20분",
+      "kind": "hotels"
+    },
+    "hotel-hankyu-respire-osaka": {
+      "card": "한큐 레스파이어 오사카: 객실·조식",
+      "blurb": "오사카역 3분, 객실 19~60㎡, 4인실·5인 커넥팅룸, 조식 3,200엔, 12시 체크아웃",
       "kind": "hotels"
     }
   },
