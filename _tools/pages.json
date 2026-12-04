@@ -28,7 +28,8 @@
         {
           "name": "겨울·연말 정보",
           "pages": [
-            "fukuoka-christmas-market"
+            "fukuoka-christmas-market",
+            "fukuoka-new-year-opening-hours"
           ]
         },
         {
@@ -747,6 +748,11 @@
     "fukuoka-christmas-market": {
       "card": "후쿠오카 크리스마스 마켓 2026",
       "blurb": "하카타역 12/25까지 평일 16~23시, 텐진 12/26까지. 회장별 기간·시간과 1월까지 남는 불빛, 근처 호텔",
+      "kind": "guide"
+    },
+    "fukuoka-new-year-opening-hours": {
+      "card": "후쿠오카 1월 1일 휴무: 하카타역 연말연시",
+      "blurb": "1/1 한큐·아뮤플라자 휴무, 데이토스 식당가 11~20시 영업. 12/31 단축 시간과 다자이후 새해 24시간 개문",
       "kind": "guide"
     }
   },
