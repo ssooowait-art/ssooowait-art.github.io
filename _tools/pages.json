@@ -143,7 +143,8 @@
           "name": "유후인 료칸·교통",
           "pages": [
             "yufuin-ryokan",
-            "hakata-to-yufuin"
+            "hakata-to-yufuin",
+            "yufuin-sansuikan"
           ]
         }
       ]
@@ -759,6 +760,11 @@
     "candeo-hotels-osaka-shinsaibashi": {
       "card": "칸데오 오사카 신사이바시: 객실·스카이스파",
       "blurb": "객실 19~38㎡와 3~5인 트리플, 옥상 노천탕·사우나 15:00~11:00, 조식 3,630엔, 신사이바시·난바역 5분",
+      "kind": "hotels"
+    },
+    "yufuin-sansuikan": {
+      "card": "유후인 산스이칸: 대욕장·뷔페·당일 온천",
+      "blurb": "유후인역 8분, 대욕장 2곳 남녀 교대 시간, 석식·조식 뷔페, 객실 7종, 당일 온천 1,000엔. 가족탕 없음",
       "kind": "hotels"
     }
   },
