@@ -197,7 +197,8 @@
             "osaka-namba-hotels",
             "shinsaibashi-hotels",
             "hotel-nikko-osaka",
-            "cross-hotel-osaka"
+            "cross-hotel-osaka",
+            "candeo-hotels-osaka-shinsaibashi"
           ]
         },
         {
@@ -754,6 +755,11 @@
       "card": "후쿠오카 1월 1일 휴무: 하카타역 연말연시",
       "blurb": "1/1 한큐·아뮤플라자 휴무, 데이토스 식당가 11~20시 영업. 12/31 단축 시간과 다자이후 새해 24시간 개문",
       "kind": "guide"
+    },
+    "candeo-hotels-osaka-shinsaibashi": {
+      "card": "칸데오 오사카 신사이바시: 객실·스카이스파",
+      "blurb": "객실 19~38㎡와 3~5인 트리플, 옥상 노천탕·사우나 15:00~11:00, 조식 3,630엔, 신사이바시·난바역 5분",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
