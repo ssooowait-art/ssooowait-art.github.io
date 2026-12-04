@@ -213,7 +213,8 @@
           "pages": [
             "osaka-umeda-hotels",
             "osaka-usj-hotels",
-            "hotel-hankyu-respire-osaka"
+            "hotel-hankyu-respire-osaka",
+            "hotel-granvia-osaka"
           ]
         }
       ]
@@ -765,6 +766,11 @@
     "yufuin-sansuikan": {
       "card": "유후인 산스이칸: 대욕장·뷔페·당일 온천",
       "blurb": "유후인역 8분, 대욕장 2곳 남녀 교대 시간, 석식·조식 뷔페, 객실 7종, 당일 온천 1,000엔. 가족탕 없음",
+      "kind": "hotels"
+    },
+    "hotel-granvia-osaka": {
+      "card": "호텔 그란비아 오사카: 트리플·4인·조식",
+      "blurb": "JR 오사카역 직결, 트리플 25㎡·4인 43㎡·7인 70㎡, 조식 4,700엔(투숙객 4,100엔), 간사이공항 리무진 약 60분",
       "kind": "hotels"
     }
   },
