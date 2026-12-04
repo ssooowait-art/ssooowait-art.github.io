@@ -26,6 +26,12 @@
           ]
         },
         {
+          "name": "겨울·연말 정보",
+          "pages": [
+            "fukuoka-christmas-market"
+          ]
+        },
+        {
           "name": "하카타역 호텔",
           "pages": [
             "hakata-station-hakataguchi-hotels",
@@ -737,6 +743,11 @@
       "kind": "news",
       "ogcard": true,
       "badge": "집에어 서울 노선 증편"
+    },
+    "fukuoka-christmas-market": {
+      "card": "후쿠오카 크리스마스 마켓 2026",
+      "blurb": "하카타역 12/25까지 평일 16~23시, 텐진 12/26까지. 회장별 기간·시간과 1월까지 남는 불빛, 근처 호텔",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [

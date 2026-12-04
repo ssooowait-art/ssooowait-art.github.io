@@ -355,6 +355,8 @@ PAGES = {
                             "위치와 가는 법 <small>벳푸역에서 무료 셔틀로 약 10분</small></h2>\n"),
     "fukuoka-airport-to-hakata-tenjin": ([(lambda: [], dict(frame=("airport", "hakata", "tenjin"), show=["airport", "higashihie", "hakata", "gion", "nakasu", "tenjin"], lead="후쿠오카공항역에서 직선거리로 하카타역 " + station_gap("airport", "hakata") + ", 텐진역 " + station_gap("airport", "tenjin") + "입니다. 지하철역은 국내선 터미널에 있습니다."))], None),
     "hakata-chikushiguchi-to-fukuoka-airport": ([(lambda: [], dict(frame=("airport", "hakata", "tenjin"), show=["airport", "higashihie", "hakata", "gion", "nakasu", "tenjin"], lead="후쿠오카공항역에서 직선거리로 하카타역 " + station_gap("airport", "hakata") + ", 텐진역 " + station_gap("airport", "tenjin") + "입니다. 지하철역은 국내선 터미널에 있습니다."))], None),
+    "fukuoka-christmas-market": ([(lambda: [("x-cityhall", "시청 서쪽 광장", 2), ("x-chuo-park", "텐진 중앙공원", 3), ("x-kihinkan", "귀빈관 앞", 4), ("x-daimyo-gc", "다이묘 가든시티", 5), ("x-passage", "파사주 광장", 6)],
+                                   dict(frame=("tenjin", "nakasu", "tenjinminami"), lead="텐진 일대 회장 다섯 곳의 지도입니다. 번호는 위 표의 회장 번호입니다. 1번 하카타역 앞 광장은 하카타역 하카타구치 바로 앞, 7번 모모치하마는 후쿠오카 타워 앞이라 이 지도 밖에 있습니다.", note="2번은 시청 건물 좌표로, 회장은 그 서쪽 광장입니다."))], "텐진 일대 다섯 곳 <small>걸어서 이어 보기</small></h2>\n"),
     "fukuoka-where-to-stay": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="후쿠오카 시내 중심부 지도입니다. " + CENTER))], None),
     "fukuoka-3-days-itinerary-where-to-stay": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="숙소 후보 지역인 하카타역, 나카스, 텐진의 위치입니다. " + CENTER))], None),
     "fukuoka-yatai-guide": ([(lambda: [], dict(frame=("nakasu", "tenjin", "tenjinminami", "kushida"), lead="야타이가 모여 있는 나카스와 텐진 일대 지도입니다."))], None),

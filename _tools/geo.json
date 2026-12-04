@@ -1026,6 +1026,31 @@
    "lat": 34.67786,
    "lon": 135.50348,
    "src": "GSI address search (南船場2-9-15, official address)"
+  },
+  "x-cityhall": {
+   "lat": 33.59007,
+   "lon": 130.4014,
+   "src": "OpenStreetMap 福岡市役所 (event plaza is on its west side)"
+  },
+  "x-chuo-park": {
+   "lat": 33.59041,
+   "lon": 130.40295,
+   "src": "OpenStreetMap 天神中央公園"
+  },
+  "x-kihinkan": {
+   "lat": 33.59161,
+   "lon": 130.40442,
+   "src": "OpenStreetMap 旧福岡県公会堂貴賓館"
+  },
+  "x-daimyo-gc": {
+   "lat": 33.58954,
+   "lon": 130.39508,
+   "src": "OpenStreetMap 福岡大名ガーデンシティ"
+  },
+  "x-passage": {
+   "lat": 33.58891,
+   "lon": 130.4014,
+   "src": "OpenStreetMap エルガーラ"
   }
  }
 }
