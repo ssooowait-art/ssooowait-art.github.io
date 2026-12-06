@@ -347,13 +347,18 @@ def build_page(h):
         bits.append(f'체크인 {h["cin"]}·체크아웃 {h["cout"]}')
     lead = ", ".join(bits)
 
-    title = f"{name}: 객실 크기·침대 폭·대욕장·조식 가격 정리 (2026)"
-    h1 = f"{name}: 객실 크기·침대 폭·대욕장·조식"
-    desc = (f"{name}의 위치, 객실 크기, 더블 침대 폭, 대욕장, 조식 가격, 체크인·체크아웃 시간을 공식 자료 기준으로 정리했습니다. "
+    aka = h.get("aka") or []  # other Korean spellings people search for
+    title = f"{name}" + (f" ({aka[0]})" if aka else "") + ": 객실 크기·침대 폭·대욕장·조식 가격 정리 (2026)"
+    h1 = f"{name}" + (f" ({aka[0]})" if aka else "") + ": 객실 크기·침대 폭·대욕장·조식"
+    desc = (f"{name}" + (f"({', '.join(aka)})" if aka else "") + "의 위치, 객실 크기, 더블 침대 폭, 대욕장, 조식 가격, 체크인·체크아웃 시간을 공식 자료 기준으로 정리했습니다. "
             f"{lead}. 후쿠오카 호텔 29곳 가운데 어디쯤인지, {area['name']}의 다른 호텔과 무엇이 다른지도 비교합니다.")
     summary = (f"<strong>{esc(name)}: {esc(lead)}.</strong> "
                f"{esc(area['name'])} 지역 호텔이고, 아래에 후쿠오카 시내 호텔 29곳과 비교한 순위와 같은 지역의 다른 호텔을 함께 적었습니다.")
 
+    if aka:
+        facts_head = f"<h2>{esc(short)} 한눈에 보기</h2>\n<p class=\"meta\">다른 표기: {esc(' · '.join(aka))}</p>"
+    else:
+        facts_head = "<h2>한눈에 보기</h2>"
     facts = [("지역", f'<a href="/{area["slug"]}/">{esc(area["name"])}</a>'),
              ("역에서", esc(h["walk"])),
              ("더블 객실", esc(h["dbl"])),
@@ -373,7 +378,7 @@ def build_page(h):
         sections.insert(1, map_fig)
     body = [
         *sections,
-        "<h2>한눈에 보기</h2>", fact_table, *([] if sections else [map_fig]),
+        facts_head, fact_table, *([] if sections else [map_fig]),
         f'<p class="meta">객실 크기와 침대 폭은 가장 작은 더블 기준입니다. 객실 타입별 설명은 <a href="{detail}">{esc(area["name"])} 호텔 비교의 이 호텔 항목</a>에 있습니다.</p>',
         cta(h),
         "<h2>후쿠오카 호텔 29곳 가운데 어디쯤인가</h2>",
