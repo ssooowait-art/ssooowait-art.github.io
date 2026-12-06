@@ -29,7 +29,8 @@
           "name": "겨울·연말 정보",
           "pages": [
             "fukuoka-christmas-market",
-            "fukuoka-new-year-opening-hours"
+            "fukuoka-new-year-opening-hours",
+            "fukuoka-winter-weather"
           ]
         },
         {
@@ -71,7 +72,8 @@
             "fukuoka-hotel-finder",
             "fukuoka-hotels-with-public-bath",
             "fukuoka-hotel-bed-width",
-            "fukuoka-hotel-breakfast-checkout"
+            "fukuoka-hotel-breakfast-checkout",
+            "fukuoka-family-hotels"
           ]
         },
         {
@@ -80,7 +82,8 @@
             "fukuoka-airport-to-hakata-tenjin",
             "hakata-chikushiguchi-to-fukuoka-airport",
             "hakata-to-dazaifu",
-            "hakata-to-yufuin"
+            "hakata-to-yufuin",
+            "fukuoka-transit-pass"
           ]
         },
         {
@@ -161,7 +164,9 @@
             "jr-kyushu-rail-pass-worth-it",
             "hakata-to-beppu",
             "hakata-to-kumamoto",
-            "hakata-to-nagasaki"
+            "hakata-to-nagasaki",
+            "hakata-to-hiroshima",
+            "hakata-to-kagoshima"
           ]
         },
         {
@@ -772,6 +777,37 @@
       "card": "호텔 그란비아 오사카: 트리플·4인·조식",
       "blurb": "JR 오사카역 직결, 트리플 25㎡·4인 43㎡·7인 70㎡, 조식 4,700엔(투숙객 4,100엔), 간사이공항 리무진 약 60분",
       "kind": "hotels"
+    },
+    "fukuoka-winter-weather": {
+      "card": "후쿠오카 겨울 날씨와 옷차림 (12·1·2월)",
+      "blurb": "기상청 평년값으로 본 달별 기온·비·눈과 옷차림, 짐 목록, 대욕장 있는 역 앞 호텔",
+      "kind": "guide"
+    },
+    "hakata-to-hiroshima": {
+      "card": "하카타→히로시마 당일치기 신칸센 vs 버스",
+      "blurb": "노조미 66분 9,430엔 vs 고후쿠 라이너 4,500엔, 원폭 돔·미야지마 동선과 막차",
+      "kind": "transit",
+      "ogcard": true,
+      "badge": "하카타 → 히로시마"
+    },
+    "fukuoka-family-hotels": {
+      "card": "아이와 후쿠오카 호텔 고르기 6곳",
+      "blurb": "무료 소이네 나이·어린이 조식·대욕장 기저귀 규칙·4인실을 공식 자료로 비교",
+      "kind": "hotels"
+    },
+    "hakata-to-kagoshima": {
+      "card": "하카타역에서 가고시마 가는 법",
+      "blurb": "신칸센 최단 1시간 23분·11,950엔, 비행기 하루 1편, 고속버스 7,000엔 비교",
+      "kind": "transit",
+      "ogcard": true,
+      "badge": "하카타 → 가고시마"
+    },
+    "fukuoka-transit-pass": {
+      "card": "후쿠오카 지하철·버스 패스 비교",
+      "blurb": "지하철 1일권·터치결제 상한·버스 디지털권·시티 패스 일정별 본전 계산",
+      "kind": "transit",
+      "ogcard": true,
+      "badge": "지하철·버스 패스"
     }
   },
   "usimsa_pages": [
@@ -780,6 +816,9 @@
     "kansai-airport-to-namba",
     "fukuoka-3-days-itinerary-where-to-stay",
     "osaka-where-to-stay",
-    "hilton-fukuoka-sea-hawk"
+    "hilton-fukuoka-sea-hawk",
+    "hakata-to-hiroshima",
+    "hakata-to-kagoshima",
+    "fukuoka-transit-pass"
   ]
 }

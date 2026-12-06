@@ -283,6 +283,7 @@ PRINCE = [("prince", "프린스 호텔 모모치하마")]
 BOTH = [("hilton", "힐튼 후쿠오카 시호크"), ("prince", "프린스 호텔 모모치하마")]
 HILTON = [("hilton", "힐튼 후쿠오카 씨호크")]
 MITSUI_GION = [("mitsui-gion", "미쓰이 가든 호텔 기온")]
+FAMILY = [("hilton", "힐튼 씨호크"), ("prince", "프린스 모모치하마"), ("miyako-hotel-hakata", "미야코 하카타"), ("the-blossom-hakata-premier", "블러섬 프리미어"), ("canal-city-fukuoka-washington-hotel", "캐널시티 워싱턴"), ("dormy-inn-premium-hakata-canal-city", "도미인 캐널시티")]
 MOMOCHI = dict(frame=("hakata", "tenjin", "nishijin", "tojinmachi"), show=["hakata", "tenjin", "nishijin", "tojinmachi"])
 MOMO_NEAR = dict(frame=("nishijin", "tojinmachi"), show=["nishijin", "tojinmachi", "fujisaki"], minspan=1500)
 # slug -> ([(pins, figure options)], text the block goes right after; None = just before the table of contents)
@@ -374,6 +375,8 @@ PAGES = {
     "fukuoka-hotel-bed-width": ([(lambda: all_pins(), dict(dots=True, lead="주황 점이 이 글의 호텔 29곳입니다. " + CENTER))], None),
     "fukuoka-hotel-breakfast-checkout": ([(lambda: all_pins(), dict(dots=True, lead="주황 점이 이 글의 호텔 29곳입니다. " + CENTER))], None),
     "fukuoka-hotels-with-public-bath": ([(lambda: all_pins(bath=True), dict())], None),
+    "fukuoka-family-hotels": ([(lambda: FAMILY, dict(MOMOCHI, lead="이 글의 호텔 6곳 위치입니다. 모모치 두 곳은 해변 옆이고, 나머지 네 곳은 하카타역과 캐널시티 근처입니다."))], None),
+    "fukuoka-transit-pass": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="지하철 공항선이 지나는 후쿠오카 시내 중심부 지도입니다. " + CENTER))], None),
 }
 
 
