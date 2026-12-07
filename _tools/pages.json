@@ -264,6 +264,7 @@
           "name": "최신 뉴스",
           "sort": "newest",
           "pages": [
+            "news-kyoto-railway-museum-vr",
             "news-zipair-narita-seoul-feb",
             "news-kyushu-korea-flights-winter",
             "news-japan-departure-tax-3000",
@@ -842,6 +843,13 @@
       "card": "후쿠오카 공항 밤 도착 막차·심야 체크인",
       "blurb": "국제선 21시 이후 도착 시 연결버스·지하철 막차, 택시 할증, 24시간 프런트 숙소",
       "kind": "guide"
+    },
+    "news-kyoto-railway-museum-vr": {
+      "card": "교토 철도박물관 VR관 12월 18일 개관",
+      "blurb": "세트권 일반 2,700엔·12월 11일 17시 예매 시작, 10:20~16:40 운영·7세 미만 체험 불가",
+      "kind": "news",
+      "ogcard": true,
+      "badge": "교토 철도박물관 VR관"
     }
   },
   "usimsa_pages": [
