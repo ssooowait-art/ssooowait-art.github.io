@@ -30,7 +30,9 @@
           "pages": [
             "fukuoka-christmas-market",
             "fukuoka-new-year-opening-hours",
-            "fukuoka-winter-weather"
+            "fukuoka-winter-weather",
+            "fukuoka-hatsumode",
+            "fukuoka-winter-illumination"
           ]
         },
         {
@@ -83,7 +85,8 @@
             "hakata-chikushiguchi-to-fukuoka-airport",
             "hakata-to-dazaifu",
             "hakata-to-yufuin",
-            "fukuoka-transit-pass"
+            "fukuoka-transit-pass",
+            "fukuoka-airport-late-night-arrival"
           ]
         },
         {
@@ -166,7 +169,9 @@
             "hakata-to-kumamoto",
             "hakata-to-nagasaki",
             "hakata-to-hiroshima",
-            "hakata-to-kagoshima"
+            "hakata-to-kagoshima",
+            "hakata-to-miyazaki",
+            "hakata-to-kurokawa-onsen"
           ]
         },
         {
@@ -808,6 +813,35 @@
       "kind": "transit",
       "ogcard": true,
       "badge": "지하철·버스 패스"
+    },
+    "fukuoka-hatsumode": {
+      "card": "후쿠오카 하쓰모데 추천 신사 BEST 4",
+      "blurb": "다자이후 텐만구 1/1~3 24시간 개문·교통 규제, 구시다·하코자키·스미요시 새해 시간",
+      "kind": "guide"
+    },
+    "fukuoka-winter-illumination": {
+      "card": "후쿠오카 일루미네이션 5곳 (2026)",
+      "blurb": "하카타역·캐널시티·텐진·나카스·후쿠오카 타워 점등 기간·시간과 야경 코스",
+      "kind": "guide"
+    },
+    "hakata-to-miyazaki": {
+      "card": "하카타→미야자키 가는 법 3가지 비교",
+      "blurb": "피닉스호 4시간 반 7,000엔(인터넷 3,500엔~)·JR 신칸센+기리시마·비행기 비교",
+      "kind": "transit",
+      "ogcard": true,
+      "badge": "하카타 → 미야자키"
+    },
+    "hakata-to-kurokawa-onsen": {
+      "card": "하카타→구로카와 온천 가는 법",
+      "blurb": "직행버스 약 2시간 36분·4,000엔, 유후인 경유 5,950엔, 당일치기 막차·입탕 테가타",
+      "kind": "transit",
+      "ogcard": true,
+      "badge": "하카타 → 구로카와 온천"
+    },
+    "fukuoka-airport-late-night-arrival": {
+      "card": "후쿠오카 공항 밤 도착 막차·심야 체크인",
+      "blurb": "국제선 21시 이후 도착 시 연결버스·지하철 막차, 택시 할증, 24시간 프런트 숙소",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
@@ -819,6 +853,9 @@
     "hilton-fukuoka-sea-hawk",
     "hakata-to-hiroshima",
     "hakata-to-kagoshima",
-    "fukuoka-transit-pass"
+    "fukuoka-transit-pass",
+    "hakata-to-miyazaki",
+    "hakata-to-kurokawa-onsen",
+    "fukuoka-airport-late-night-arrival"
   ]
 }
