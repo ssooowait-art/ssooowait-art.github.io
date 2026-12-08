@@ -269,6 +269,7 @@
           "name": "최신 뉴스",
           "sort": "newest",
           "pages": [
+            "news-trinity-busan-haneda",
             "news-kyoto-railway-museum-vr",
             "news-zipair-narita-seoul-feb",
             "news-kyushu-korea-flights-winter",
@@ -882,6 +883,13 @@
       "card": "후쿠오카 온천 당일치기 6곳",
       "blurb": "하카타유 350엔부터 다케오 모토유까지, 시내·근교 온천 요금·이용 시간·가는 법",
       "kind": "guide"
+    },
+    "news-trinity-busan-haneda": {
+      "card": "트리니티항공 부산–하네다 12월 18일 취항",
+      "blurb": "매일 1회, 김해 22:10 출발·하네다 00:30 도착, 12월 7일 예약 시작·심야 버스 시각",
+      "kind": "news",
+      "ogcard": true,
+      "badge": "부산–하네다 취항"
     }
   },
   "usimsa_pages": [
