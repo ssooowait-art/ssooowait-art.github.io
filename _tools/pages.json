@@ -32,7 +32,8 @@
             "fukuoka-new-year-opening-hours",
             "fukuoka-winter-weather",
             "fukuoka-hatsumode",
-            "fukuoka-winter-illumination"
+            "fukuoka-winter-illumination",
+            "fukuoka-new-year-sale"
           ]
         },
         {
@@ -75,7 +76,8 @@
             "fukuoka-hotels-with-public-bath",
             "fukuoka-hotel-bed-width",
             "fukuoka-hotel-breakfast-checkout",
-            "fukuoka-family-hotels"
+            "fukuoka-family-hotels",
+            "fukuoka-solo-travel"
           ]
         },
         {
@@ -86,7 +88,9 @@
             "hakata-to-dazaifu",
             "hakata-to-yufuin",
             "fukuoka-transit-pass",
-            "fukuoka-airport-late-night-arrival"
+            "fukuoka-airport-late-night-arrival",
+            "fukuoka-luggage-storage",
+            "fukuoka-onsen-day-trip"
           ]
         },
         {
@@ -171,7 +175,8 @@
             "hakata-to-hiroshima",
             "hakata-to-kagoshima",
             "hakata-to-miyazaki",
-            "hakata-to-kurokawa-onsen"
+            "hakata-to-kurokawa-onsen",
+            "hakata-to-oita"
           ]
         },
         {
@@ -850,6 +855,33 @@
       "kind": "news",
       "ogcard": true,
       "badge": "교토 철도박물관 VR관"
+    },
+    "fukuoka-solo-travel": {
+      "card": "후쿠오카 혼자 여행: 1인실 호텔·혼밥·동선",
+      "blurb": "싱글룸·대욕장 호텔 6곳, 이치란·야타이·1인 모츠나베, 혼자 도는 2박 3일 동선",
+      "kind": "guide"
+    },
+    "fukuoka-luggage-storage": {
+      "card": "하카타역·텐진 짐 보관 6곳 총정리",
+      "blurb": "하카타역·텐진·공항 코인로커 요금과 유인 보관소, 호텔·공항 당일 배송까지",
+      "kind": "guide"
+    },
+    "fukuoka-new-year-sale": {
+      "card": "후쿠오카 초매·후쿠부쿠로 8곳 2027",
+      "blurb": "백화점 1월 2일 10시, 도스 아울렛 1월 1일부터. 후쿠부쿠로 예약·면세 환급 정리",
+      "kind": "guide"
+    },
+    "hakata-to-oita": {
+      "card": "하카타→오이타 소닉 vs 고속버스",
+      "blurb": "소닉 최단 2시간 1분·넷 티켓 3,500엔 vs 고속버스 3,500엔, 비행기 직항 없음",
+      "kind": "transit",
+      "ogcard": true,
+      "badge": "하카타 → 오이타"
+    },
+    "fukuoka-onsen-day-trip": {
+      "card": "후쿠오카 온천 당일치기 6곳",
+      "blurb": "하카타유 350엔부터 다케오 모토유까지, 시내·근교 온천 요금·이용 시간·가는 법",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
@@ -864,6 +896,10 @@
     "fukuoka-transit-pass",
     "hakata-to-miyazaki",
     "hakata-to-kurokawa-onsen",
-    "fukuoka-airport-late-night-arrival"
+    "fukuoka-airport-late-night-arrival",
+    "fukuoka-solo-travel",
+    "fukuoka-luggage-storage",
+    "hakata-to-oita",
+    "fukuoka-onsen-day-trip"
   ]
 }
