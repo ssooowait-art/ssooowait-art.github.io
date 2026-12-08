@@ -376,6 +376,11 @@ PAGES = {
     "fukuoka-hotel-breakfast-checkout": ([(lambda: all_pins(), dict(dots=True, lead="주황 점이 이 글의 호텔 29곳입니다. " + CENTER))], None),
     "fukuoka-hotels-with-public-bath": ([(lambda: all_pins(bath=True), dict())], None),
     "fukuoka-family-hotels": ([(lambda: FAMILY, dict(MOMOCHI, lead="이 글의 호텔 6곳 위치입니다. 모모치 두 곳은 해변 옆이고, 나머지 네 곳은 하카타역과 캐널시티 근처입니다."))], None),
+    "fukuoka-parents-3-days-route": ([(lambda: [("miyako-hotel-hakata", "미야코 하카타"), ("route-inn-hakata-ekimae-hakataguchi", "루트인 하카타구치")],
+                                       dict(frame=("hakata", "kushida", "nakasu"), lead="1박째 숙소 후보와 3일차에 가는 쿠시다 신사·나카스 쪽 위치입니다. " + CENTER)),
+                                      (lambda: [("y-sansuikan", "유후인 산스이칸")],
+                                       dict(region="yufuin", frame=("yufuin",), lead="2박째 숙소 산스이칸과 유후인역 주변 지도입니다. 숙소는 역 남쪽에 있습니다."))],
+                                     "숙소 두 곳 <small>하카타역 1박 + 유후인 1박</small></h2>\n"),
     "fukuoka-transit-pass": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="지하철 공항선이 지나는 후쿠오카 시내 중심부 지도입니다. " + CENTER))], None),
 }
 

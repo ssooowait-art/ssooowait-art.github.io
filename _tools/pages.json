@@ -26,6 +26,12 @@
           ]
         },
         {
+          "name": "여행 루트",
+          "pages": [
+            "fukuoka-parents-3-days-route"
+          ]
+        },
+        {
           "name": "겨울·연말 정보",
           "pages": [
             "fukuoka-christmas-market",
@@ -890,6 +896,13 @@
       "kind": "news",
       "ogcard": true,
       "badge": "부산–하네다 취항"
+    },
+    "fukuoka-parents-3-days-route": {
+      "card": "부모님과 후쿠오카 2박3일 루트",
+      "blurb": "다자이후 → 유후인노모리로 료칸 1박 → 긴린코·쿠시다 신사. 시간표·교통비 14,520엔·식당",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "부모님과 2박3일"
     }
   },
   "usimsa_pages": [
@@ -908,6 +921,7 @@
     "fukuoka-solo-travel",
     "fukuoka-luggage-storage",
     "hakata-to-oita",
-    "fukuoka-onsen-day-trip"
+    "fukuoka-onsen-day-trip",
+    "fukuoka-parents-3-days-route"
   ]
 }
