@@ -382,6 +382,12 @@ PAGES = {
                                        dict(region="yufuin", frame=("yufuin",), lead="2박째 숙소 산스이칸과 유후인역 주변 지도입니다. 숙소는 역 남쪽에 있습니다."))],
                                      "숙소 두 곳 <small>하카타역 1박 + 유후인 1박</small></h2>\n"),
     "fukuoka-transit-pass": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="지하철 공항선이 지나는 후쿠오카 시내 중심부 지도입니다. " + CENTER))], None),
+    "fukuoka-budget-hotels": ([(lambda: [("route-inn-hakata-ekimae-hakataguchi", "루트인 하카타구치"), ("nishitetsu-hotel-croom-hakata", "크룸 하카타"), ("apa-hotel-hakataeki-chikushiguchi", "아파 치쿠시구치"), ("richmond-hotel-hakata-ekimae", "리치먼드 하카타"), ("hotel-mystays-fukuoka-tenjin", "마이스테이즈 텐진"), ("candeo-hotels-fukuoka-tenjin", "칸데오 텐진")],
+                                dict(frame=("hakata", "tenjin"), lead="이 글의 호텔 6곳 위치입니다. 네 곳은 하카타역 양쪽, 두 곳은 텐진에 있습니다. " + CENTER))], None),
+    "fukuoka-hotel-parking": ([(lambda: [("route-inn-hakata-ekimae-hakataguchi", "루트인 하카타구치"), ("hotel-nikko-fukuoka", "호텔 닛코"), ("miyako-hotel-hakata", "미야코 하카타"), ("dormy-inn-premium-hakata-canal-city", "도미인 캐널시티"), ("canal-city-fukuoka-washington-hotel", "캐널시티 워싱턴"), ("hotel-okura-fukuoka", "호텔 오쿠라"), ("solaria-nishitetsu-hotel-fukuoka", "솔라리아 니시테츠")],
+                                dict(frame=("hakata", "tenjin"), lead="글에 나오는 호텔 중 7곳의 위치입니다. 나머지 호텔은 비교표의 지역을 참고하세요. " + CENTER))], None),
+    "fukuoka-shopping-guide": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="쇼핑 코스 두 곳인 텐진과 하카타역, 그 사이 나카스(캐널시티) 위치입니다. " + CENTER))], None),
+    "fukuoka-sakura-2027": ([(lambda: [], dict(frame=("tenjin", "akasaka", "ohori"), show=["tenjin", "akasaka", "ohori", "tojinmachi"], lead="시내 벚꽃 명소가 모인 텐진 서쪽 지도입니다. 마이즈루공원은 아카사카역·오호리공원역 사이, 니시공원은 오호리공원 북쪽에 있습니다."))], None),
 }
 
 
