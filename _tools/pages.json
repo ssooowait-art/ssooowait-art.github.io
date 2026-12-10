@@ -292,7 +292,8 @@
             "news-kyushu-korea-flights-winter",
             "news-japan-departure-tax-3000",
             "news-japan-tax-free-refund",
-            "news-nozomi-fare-rise-2027"
+            "news-nozomi-fare-rise-2027",
+            "news-jal-power-bank-100wh"
           ]
         }
       ]
@@ -975,6 +976,13 @@
       "kind": "transit",
       "ogcard": true,
       "badge": "하카타 → 모지코"
+    },
+    "news-jal-power-bank-100wh": {
+      "card": "JAL 보조배터리 기내 반입 100Wh 이하로",
+      "blurb": "2027년 1월 1일 탑승분부터 상한 160Wh→100Wh, 1명 2개·위탁 불가, 3.7V 기준 약 27,000mAh",
+      "kind": "news",
+      "ogcard": true,
+      "badge": "보조배터리 100Wh"
     }
   },
   "usimsa_pages": [
