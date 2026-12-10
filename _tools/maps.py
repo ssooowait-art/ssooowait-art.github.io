@@ -388,6 +388,11 @@ PAGES = {
                                 dict(frame=("hakata", "tenjin"), lead="글에 나오는 호텔 중 7곳의 위치입니다. 나머지 호텔은 비교표의 지역을 참고하세요. " + CENTER))], None),
     "fukuoka-shopping-guide": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="쇼핑 코스 두 곳인 텐진과 하카타역, 그 사이 나카스(캐널시티) 위치입니다. " + CENTER))], None),
     "fukuoka-sakura-2027": ([(lambda: [], dict(frame=("tenjin", "akasaka", "ohori"), show=["tenjin", "akasaka", "ohori", "tojinmachi"], lead="시내 벚꽃 명소가 모인 텐진 서쪽 지도입니다. 마이즈루공원은 아카사카역·오호리공원역 사이, 니시공원은 오호리공원 북쪽에 있습니다."))], None),
+    "fukuoka-coin-laundry": ([(lambda: [], dict(frame=("hakata", "tenjin", "nakasu"), lead="코인세탁방을 찾는 기준이 되는 하카타·나카스·텐진 위치입니다. " + CENTER))], None),
+    "fukuoka-airport-lounge": ([(lambda: [], dict(frame=("airport", "hakata", "tenjin"), show=["airport", "higashihie", "hakata", "gion", "nakasu", "tenjin"], lead="후쿠오카공항역에서 직선거리로 하카타역 " + station_gap("airport", "hakata") + ", 텐진역 " + station_gap("airport", "tenjin") + "입니다. 지하철역은 국내선 터미널에 있습니다."))], None),
+    "fukuoka-sim-wifi": ([(lambda: [], dict(frame=("airport", "hakata", "tenjin"), show=["airport", "higashihie", "hakata", "gion", "nakasu", "tenjin"], lead="무료 와이파이가 있는 후쿠오카공항역·하카타역·텐진역 위치입니다."))], None),
+    "osaka-transport-pass": ([(lambda: [], dict(region="osaka", frame=("umeda", "namba", "usj", "tennoji"), show=["umeda", "namba", "usj", "tennoji", "shinsaibashi"], lead="패스를 쓰며 다니는 오사카 시내 주요 역 지도입니다."))], None),
+    "kitakyushu-day-trip": ([(lambda: [], dict(region="kyushu", frame=("hakata", "kokura"), show=["hakata", "kokura"], link=[("hakata", "kokura")], minspan=20000, lead="하카타역에서 고쿠라역까지 직선거리로 " + station_gap("hakata", "kokura", "kyushu") + "입니다."))], None),
 }
 
 

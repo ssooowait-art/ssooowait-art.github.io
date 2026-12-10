@@ -101,7 +101,11 @@
             "fukuoka-airport-late-night-arrival",
             "fukuoka-luggage-storage",
             "fukuoka-onsen-day-trip",
-            "hakata-to-yanagawa"
+            "hakata-to-yanagawa",
+            "fukuoka-airport-lounge",
+            "fukuoka-sim-wifi",
+            "fukuoka-coin-laundry",
+            "kitakyushu-day-trip"
           ]
         },
         {
@@ -231,7 +235,8 @@
         {
           "name": "공항·교통",
           "pages": [
-            "kansai-airport-to-namba"
+            "kansai-airport-to-namba",
+            "osaka-transport-pass"
           ]
         },
         {
@@ -943,6 +948,33 @@
       "kind": "news",
       "ogcard": true,
       "badge": "야간 특급 루나 아줄"
+    },
+    "fukuoka-coin-laundry": {
+      "card": "후쿠오카 코인세탁방 8곳 요금 비교",
+      "blurb": "하카타·나카스·텐진 24시간 세탁방 요금과 결제, 호텔 세탁기까지 공식 정보로 비교",
+      "kind": "guide"
+    },
+    "fukuoka-airport-lounge": {
+      "card": "후쿠오카 공항 라운지 추천 7곳",
+      "blurb": "누구나 1,100엔 라운지부터 프리오리티 패스, 새벽 대기·샤워·무료 충전까지",
+      "kind": "guide"
+    },
+    "fukuoka-sim-wifi": {
+      "card": "후쿠오카 유심·eSIM·와이파이 비교",
+      "blurb": "혼자면 eSIM, 둘 이상이면 포켓 와이파이? 3박 4일 가격과 공항 수령 시간",
+      "kind": "guide"
+    },
+    "osaka-transport-pass": {
+      "card": "오사카 교통패스 5가지 비교와 본전 계산",
+      "blurb": "주유패스 3,500엔·지하철 1일권 820엔, 몇 번 타고 어디에 가야 이득인지 계산",
+      "kind": "transit"
+    },
+    "kitakyushu-day-trip": {
+      "card": "하카타→고쿠라·모지코 당일치기",
+      "blurb": "신칸센 15분 2,160엔·소닉 넷 티켓 1,550엔 비교, 모지코 동선과 막차",
+      "kind": "transit",
+      "ogcard": true,
+      "badge": "하카타 → 모지코"
     }
   },
   "usimsa_pages": [
@@ -965,6 +997,10 @@
     "fukuoka-parents-3-days-route",
     "fukuoka-shopping-guide",
     "hakata-to-yanagawa",
-    "fukuoka-sakura-2027"
+    "fukuoka-sakura-2027",
+    "fukuoka-sim-wifi",
+    "fukuoka-airport-lounge",
+    "osaka-transport-pass",
+    "kitakyushu-day-trip"
   ]
 }
