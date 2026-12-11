@@ -20,6 +20,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import og  # noqa: E402
+import en  # noqa: E402  (English section, /en/)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
@@ -520,6 +521,7 @@ def build_home(metas):
 <li><strong>제휴 링크 고지:</strong> 예약 링크로 수수료를 받을 수 있지만, 추천 순서는 수수료와 관계없이 정합니다.</li>
 </ul>
 <p class="more"><a href="/about/">소개·작성 원칙 자세히 보기 →</a></p>
+<p class="more"><a href="/en/" lang="en" hreflang="en">English: Seoul &amp; Busan hotels →</a></p>
 </section>""")
     graph = [
         {"@type": "WebSite", "@id": URL + "/#website", "name": NAME, "alternateName": SITE["alt"], "url": URL + "/",
@@ -718,11 +720,12 @@ def ensure_analytics(slug):
     path.write_text(text, "utf-8", newline="\n")
 
 
-def build_sitemap(metas, statics):
+def build_sitemap(metas, statics, en_rows=()):
     rows = [(URL + "/", TODAY)]
     rows += [(f'{URL}/{r["id"]}/', TODAY) for r in CFG["regions"] if r.get("hub")]
     rows += [(f"{URL}/{s}/", metas[s]["modified"]) for s in all_slugs()]
     rows += [(f"{URL}/{s}/", d) for s, d in statics.items()]
+    rows += en_rows
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     xml += [f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>" for u, d in rows]
     xml.append("</urlset>")
@@ -746,7 +749,7 @@ def build_feed(metas):
     (ROOT / "feed.xml").write_text("\n".join(out) + "\n", "utf-8", newline="\n")
 
 
-def build_llms(metas):
+def build_llms(metas, en_lines=()):
     out = [f"# {NAME} ({SITE['alt']})", "",
            f"> {SITE['desc']}", "",
            "한국어로 쓴 일본 숙소 비교 사이트입니다. 글마다 객실 크기(㎡), 침대 폭(cm), 대욕장 유무, 조식 가격(엔), "
@@ -760,6 +763,7 @@ def build_llms(metas):
                 m = metas[s]
                 out.append(f"- [{m['card']}]({URL}/{s}/): {m['desc']} (확인일 {m['modified']})")
         out.append("")
+    out += en_lines
     out += ["## 사이트 정보", "", f"- [소개·작성 원칙]({URL}/about/): 자료 확인 방법, 제휴 링크 고지, 사진 사용 원칙",
             f"- [사이트맵]({URL}/sitemap.xml)", f"- [RSS]({URL}/feed.xml)", ""]
     (ROOT / "llms.txt").write_text("\n".join(out), "utf-8", newline="\n")
@@ -785,9 +789,10 @@ def main():
             build_hub(r, metas)
     build_404(metas)
     n_search = build_search(metas)
-    build_sitemap(metas, statics)
+    en_rows, en_lines = en.build(sys.modules[__name__])
+    build_sitemap(metas, statics, en_rows)
     build_feed(metas)
-    build_llms(metas)
+    build_llms(metas, en_lines)
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {URL}/sitemap.xml\n", "utf-8", newline="\n")
     print(f"search index: {n_search} articles")
     print(f"built {len(slugs)} articles, {len(statics)} static pages, hubs: "

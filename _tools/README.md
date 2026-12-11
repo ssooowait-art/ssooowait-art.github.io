@@ -22,3 +22,11 @@ Never hand-edit generated files or the header/footer/breadcrumb/TOC/related bloc
 `build.py` whenever the hotel data or an area article changes. Keep slugs at 35 characters or fewer:
 longer ones push the thumbnail path past the Windows limit. Hotels with `page` instead of `slug`
 already have a hand-written article.
+
+## English section (/en/)
+
+`build.py` calls `en.py`, which writes every page under `/en/`. Don't hand-edit `/en/**/index.html`.
+- New article: body in `en_src/<slug>.html`, entry in `en_pages.json` (`pages`), hotel links in `hotels`, map points in `en_geo.json`.
+- Affiliate later: add `"aff": "<url>"` to a hotel in `en_pages.json`; buttons, `rel` and the disclosure follow.
+- English pages stay out of the Korean home lists, search, RSS and related blocks. They are in `sitemap.xml` and `llms.txt`.
+- Notify Bing only (Naver is not needed).

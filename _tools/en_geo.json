@@ -1,0 +1,123 @@
+{
+ "myeongdong": {
+  "region": {
+   "base": "myeongdong",
+   "stations": {
+    "md": {
+     "ko": "Myeongdong Station",
+     "lat": 37.5609,
+     "lon": 126.9857
+    },
+    "e1": {
+     "ko": "Euljiro 1-ga Station",
+     "lat": 37.5661,
+     "lon": 126.9825
+    }
+   },
+   "near": [
+    "md"
+   ],
+   "main": [
+    "md",
+    "e1"
+   ],
+   "core": [
+    "md",
+    "e1"
+   ],
+   "refs": [
+    "md"
+   ]
+  },
+  "hotels": {
+   "nt": {
+    "label": "Nine Tree Myeongdong I",
+    "ko": "Nine Tree Myeongdong I",
+    "lat": 37.56151,
+    "lon": 126.98608
+   },
+   "l7m": {
+    "label": "L7 Myeongdong",
+    "ko": "L7 Myeongdong",
+    "lat": 37.56123,
+    "lon": 126.98689
+   },
+   "pr": {
+    "label": "Hotel Prince Seoul",
+    "ko": "Hotel Prince Seoul",
+    "lat": 37.56072,
+    "lon": 126.9862
+   },
+   "sj": {
+    "label": "Sejong Hotel",
+    "ko": "Sejong Hotel",
+    "lat": 37.56141,
+    "lon": 126.988
+   },
+   "ib": {
+    "label": "ibis Styles Myeongdong",
+    "ko": "ibis Styles Myeongdong",
+    "lat": 37.56166,
+    "lon": 126.98933
+   },
+   "gl": {
+    "label": "The Grand Lotte Seoul",
+    "ko": "The Grand Lotte Seoul",
+    "lat": 37.56523,
+    "lon": 126.98063
+   }
+  },
+  "caption": "The numbers match the list. Bus 6001 from the airport and bus 6015 both serve Myeongdong Station."
+ },
+ "haeundae": {
+  "region": {
+   "base": "haeundae",
+   "stations": {
+    "hs": {
+     "ko": "Haeundae Station",
+     "lat": 35.1636,
+     "lon": 129.1588
+    }
+   },
+   "refs": [
+    "hs"
+   ],
+   "core": [
+    "hs"
+   ]
+  },
+  "hotels": {
+   "fx": {
+    "label": "Felix by STX",
+    "ko": "Felix by STX",
+    "lat": 35.1629764,
+    "lon": 129.1584423
+   },
+   "sh": {
+    "label": "Shilla Stay Haeundae",
+    "ko": "Shilla Stay Haeundae",
+    "lat": 35.1597964,
+    "lon": 129.1587338
+   },
+   "l7h": {
+    "label": "L7 Haeundae",
+    "ko": "L7 Haeundae",
+    "lat": 35.1601581,
+    "lon": 129.159975
+   },
+   "gj": {
+    "label": "Grand Josun Busan",
+    "ko": "Grand Josun Busan",
+    "lat": 35.1601506,
+    "lon": 129.1632158
+   },
+   "pd": {
+    "label": "Paradise Hotel Busan",
+    "ko": "Paradise Hotel Busan",
+    "lat": 35.1602041,
+    "lon": 129.1652071
+   }
+  },
+  "caption": "The numbers match the list. The beach runs along the blue area at the bottom."
+ }
+}

@@ -1,0 +1,6 @@
+/* English section: replaces the Korean wording and line breaking in style.css */
+body{word-break:normal;overflow-wrap:break-word;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.7}
+.summary::before{content:"In short"}
+main>.summary::before{content:"At a glance"}
+.toc details:not([open]) .toc-n::after{content:" · show"}
+.shots .ptag{font-size:9.5pt}

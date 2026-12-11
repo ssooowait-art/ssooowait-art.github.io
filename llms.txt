@@ -136,6 +136,11 @@
 - [신칸센 노조미 지정석 요금 인상 (27년 7월)](https://hotelyarr.com/news-nozomi-fare-rise-2027/): 도카이도·산요 신칸센 노조미·미즈호 지정석 특급 요금이 2027년 7월 1일 구입분부터 오릅니다. 도쿄–신오사카 14,720엔에서 15,420엔, 신오사카–하카타 16,020엔에서 16,300엔. 자유석은 그대로, 그린샤는 12월 15일 승차분부터 인상. (확인일 2026-12-02)
 - [JAL 보조배터리 기내 반입 100Wh 이하로](https://hotelyarr.com/news-jal-power-bank-100wh/): 일본항공(JAL)이 2027년 1월 1일(일본 시간) 탑승분부터 기내에 들고 탈 수 있는 보조배터리 용량 상한을 160Wh에서 100Wh로 낮춥니다. 1명 2개까지, 위탁 수하물은 불가. 3.7V 기준 약 27,000mAh가 100Wh입니다. (확인일 2026-12-10)
 
+## English: hotels in Seoul and Busan, South Korea
+
+- [Myeongdong hotels by airport bus stop](https://hotelyarr.com/en/seoul/myeongdong-airport-bus-hotels/): Bus 6001 and 6015 from Incheon stop on different sides of Myeongdong Station. Six hotels nearby, compared by walk, bed size, luggage storage and laundry. (facts checked 2026-12-11)
+- [Haeundae hotels between subway and beach](https://hotelyarr.com/en/busan/haeundae-hotels-subway-beach/): Five Haeundae hotels compared by subway exit, winter pool, checkout time and room size, plus the airport limousine to Busan's beach and rules found only in Korean. (facts checked 2026-12-11)
+
 ## 사이트 정보
 
 - [소개·작성 원칙](https://hotelyarr.com/about/): 자료 확인 방법, 제휴 링크 고지, 사진 사용 원칙

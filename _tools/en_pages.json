@@ -1,0 +1,104 @@
+{
+ "tagline": "Seoul & Busan hotels",
+ "home": {
+  "title": "Seoul and Busan Hotel Guides for Visitors | Hotel Yarr",
+  "desc": "Hotel guides to Seoul and Busan for international visitors: airport bus stops, subway exits, bed sizes, luggage storage and check-in rules, checked on hotels' Korean pages.",
+  "h1": "Seoul and Busan hotels, with the small print read for you",
+  "lead": "Which bus stop is outside the door? How wide is the bed? Can you leave your bags? Many Korean hotels answer these questions only in Korean. We read those pages and put the answers in one table.",
+  "how": "<h2>How we check</h2>\n<ul>\n<li><strong>The hotel's own pages first:</strong> we read both the Korean and the English version. When a detail appears only in Korean, we say so.</li>\n<li><strong>Dated facts:</strong> every guide shows the day its facts were checked and lists the pages used.</li>\n<li><strong>No guessing:</strong> anything we could not confirm is marked \"to be confirmed\".</li>\n<li><strong>Booking links:</strong> if a page has affiliate links, a notice appears at the top. Hotels are chosen by location and room facts, whether or not a link pays us.</li>\n<li><strong>Photos:</strong> freely licensed pictures from Wikimedia Commons, with the photographer and licence under each one.</li>\n</ul>\n<p>Hotel Yarr is the English edition of <a href=\"/\" lang=\"ko\" hreflang=\"ko\">호텔 야르</a>, a Korean hotel guide site. The English guides are written separately for visitors to Korea.</p>"
+ },
+ "hubs": [
+  {
+   "id": "seoul",
+   "name": "Seoul",
+   "title": "Seoul Hotel Guides by Area and Airport Bus Stop | Hotel Yarr",
+   "desc": "Seoul hotel guides by neighborhood, with airport bus stops, subway exits, room and bed sizes and luggage rules taken from each hotel's official pages.",
+   "h1": "Seoul hotel guides",
+   "lead": "One neighborhood and one practical question per guide, starting with Myeongdong hotels you can reach from the airport without changing transport.",
+   "body": "<h2>Coming next</h2>\n<p>Hongdae, Seongsu, Dongdaemun, hotels near Incheon Airport, and rooms that sleep three or four.</p>"
+  },
+  {
+   "id": "busan",
+   "name": "Busan",
+   "title": "Busan Hotel Guides by Beach and Station | Hotel Yarr",
+   "desc": "Busan hotel guides by beach and station, with walking minutes, ocean-view room names, pool rules and check-in details taken from each hotel's official pages.",
+   "h1": "Busan hotel guides",
+   "lead": "Where to stay by beach and by station, starting with Haeundae hotels between the subway and the sand.",
+   "body": "<h2>Coming next</h2>\n<p>Seomyeon, Busan Station, and ocean-view rooms at Gwangalli.</p>"
+  }
+ ],
+ "hotels": {
+  "felix": {
+   "name": "Felix by STX",
+   "url": "https://www.felixbystx.com/en"
+  },
+  "shilla": {
+   "name": "Shilla Stay Haeundae",
+   "url": "https://www.shillahotels.com/en/shillastay/haeundae/index.do"
+  },
+  "l7": {
+   "name": "L7 Haeundae",
+   "url": "https://www.lottehotel.com/haeundae-l7/en"
+  },
+  "josun": {
+   "name": "Grand Josun Busan",
+   "url": "https://gjb.josunhotel.com/main.do?locale=en"
+  },
+  "paradise": {
+   "name": "Paradise Hotel Busan",
+   "url": "https://www.busanparadisehotel.co.kr/front?language=EN"
+  },
+  "ninetree": {
+   "name": "Nine Tree Myeongdong I",
+   "url": "https://www.ninetreehotels.com/en/myeongdong1/room/standard-double"
+  },
+  "l7md": {
+   "name": "L7 Myeongdong",
+   "url": "https://www.lottehotel.com/myeongdong-l7/en"
+  },
+  "prince": {
+   "name": "Hotel Prince Seoul",
+   "url": "https://en.hotelprinceseoul.co.kr/"
+  },
+  "sejong": {
+   "name": "Sejong Hotel",
+   "url": "https://www.sejong.co.kr/eng/about/location.html"
+  },
+  "ibisstyles": {
+   "name": "ibis Styles Ambassador Seoul Myeongdong",
+   "url": "https://www.ambatel.com/ibisstyles/myeongdong/en/main.do"
+  },
+  "lotte": {
+   "name": "The Grand Lotte Seoul",
+   "url": "https://www.lottehotel.com/seoul-grand/en"
+  }
+ },
+ "pages": {
+  "myeongdong-airport-bus-hotels": {
+   "hub": "seoul",
+   "place": "Myeongdong, Seoul",
+   "tag": "Seoul",
+   "card": "Myeongdong hotels by airport bus stop",
+   "blurb": "Six hotels near the 6001, 6015 and night bus stops, with bed sizes and luggage rules.",
+   "title": "6 Myeongdong Hotels Near the Airport Bus Stop (2026)",
+   "h1": "Myeongdong hotels steps from the airport bus stop",
+   "desc": "Bus 6001 and 6015 from Incheon stop on different sides of Myeongdong Station. Six hotels nearby, compared by walk, bed size, luggage storage and laundry.",
+   "image": "en-md-market.jpg",
+   "published": "2026-12-11",
+   "modified": "2026-12-11"
+  },
+  "haeundae-hotels-subway-beach": {
+   "hub": "busan",
+   "place": "Haeundae, Busan",
+   "tag": "Busan",
+   "card": "Haeundae hotels between subway and beach",
+   "blurb": "Five hotels compared by walk, winter pool, checkout time and view names.",
+   "title": "5 Haeundae Hotels Between the Subway and the Beach (2026)",
+   "h1": "Haeundae hotels between the subway and the beach",
+   "desc": "Five Haeundae hotels compared by subway exit, winter pool, checkout time and room size, plus the airport limousine to Busan's beach and rules found only in Korean.",
+   "image": "en-hd-beach2.jpg",
+   "published": "2026-12-11",
+   "modified": "2026-12-11"
+  }
+ }
+}
