@@ -294,7 +294,8 @@
             "news-japan-departure-tax-3000",
             "news-japan-tax-free-refund",
             "news-nozomi-fare-rise-2027",
-            "news-jal-power-bank-100wh"
+            "news-jal-power-bank-100wh",
+            "news-jr-kyushu-timetable-march"
           ]
         }
       ]
@@ -991,6 +992,13 @@
       "kind": "news",
       "ogcard": true,
       "badge": "보조배터리 100Wh"
+    },
+    "news-jr-kyushu-timetable-march": {
+      "card": "JR 규슈 3월 13일 시간표 개편",
+      "blurb": "나가사키행 오전 매일 증편, 벳푸행 소닉 낮 매시 8분·38분, 구마모토 남쪽 신칸센 서행 계속",
+      "kind": "news",
+      "ogcard": true,
+      "badge": "JR 규슈 시간표"
     }
   },
   "usimsa_pages": [
