@@ -30,7 +30,8 @@
         {
           "name": "여행 루트",
           "pages": [
-            "fukuoka-parents-3-days-route"
+            "fukuoka-parents-3-days-route",
+            "fukuoka-kids-3-days-route"
           ]
         },
         {
@@ -909,6 +910,13 @@
       "ogcard": true,
       "badge": "부산–하네다 취항"
     },
+    "fukuoka-kids-3-days-route": {
+      "card": "아이와 후쿠오카 2박3일 루트",
+      "blurb": "호빵맨 박물관 → 수족관 마린월드 → 후쿠오카 타워. 숙소 한 곳, 시간표·입장료·가족 숙소",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "아이와 2박3일"
+    },
     "fukuoka-parents-3-days-route": {
       "card": "부모님과 후쿠오카 2박3일 루트",
       "blurb": "다자이후 → 유후인노모리로 료칸 1박 → 긴린코·쿠시다 신사. 시간표·교통비 14,520엔·식당",
@@ -1003,6 +1011,7 @@
     "hakata-to-oita",
     "fukuoka-onsen-day-trip",
     "fukuoka-parents-3-days-route",
+    "fukuoka-kids-3-days-route",
     "fukuoka-shopping-guide",
     "hakata-to-yanagawa",
     "fukuoka-sakura-2027",
