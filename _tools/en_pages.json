@@ -30,47 +30,58 @@
  "hotels": {
   "felix": {
    "name": "Felix by STX",
-   "url": "https://www.felixbystx.com/en"
+   "url": "https://www.felixbystx.com/en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=65112975&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-haeundae"
   },
   "shilla": {
    "name": "Shilla Stay Haeundae",
-   "url": "https://www.shillahotels.com/en/shillastay/haeundae/index.do"
+   "url": "https://www.shillahotels.com/en/shillastay/haeundae/index.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=7074941&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-haeundae"
   },
   "l7": {
    "name": "L7 Haeundae",
-   "url": "https://www.lottehotel.com/haeundae-l7/en"
+   "url": "https://www.lottehotel.com/haeundae-l7/en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=118354608&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-haeundae"
   },
   "josun": {
    "name": "Grand Josun Busan",
-   "url": "https://gjb.josunhotel.com/main.do?locale=en"
+   "url": "https://gjb.josunhotel.com/main.do?locale=en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=67688375&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-haeundae"
   },
   "paradise": {
    "name": "Paradise Hotel Busan",
-   "url": "https://www.busanparadisehotel.co.kr/front?language=EN"
+   "url": "https://www.busanparadisehotel.co.kr/front?language=EN",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=689014&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-haeundae"
   },
   "ninetree": {
    "name": "Nine Tree Myeongdong I",
-   "url": "https://www.ninetreehotels.com/en/myeongdong1/room/standard-double"
+   "url": "https://www.ninetreehotels.com/en/myeongdong1/room/standard-double",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988649&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-myeongdong"
   },
   "l7md": {
    "name": "L7 Myeongdong",
-   "url": "https://www.lottehotel.com/myeongdong-l7/en"
+   "url": "https://www.lottehotel.com/myeongdong-l7/en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=3732591&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-myeongdong"
   },
   "prince": {
    "name": "Hotel Prince Seoul",
-   "url": "https://en.hotelprinceseoul.co.kr/"
+   "url": "https://en.hotelprinceseoul.co.kr/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988630&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-myeongdong"
   },
   "sejong": {
    "name": "Sejong Hotel",
-   "url": "https://www.sejong.co.kr/eng/about/location.html"
+   "url": "https://www.sejong.co.kr/eng/about/location.html",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988675&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-myeongdong"
   },
   "ibisstyles": {
    "name": "ibis Styles Ambassador Seoul Myeongdong",
-   "url": "https://www.ambatel.com/ibisstyles/myeongdong/en/main.do"
+   "url": "https://www.ambatel.com/ibisstyles/myeongdong/en/main.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1613811&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-myeongdong"
   },
   "lotte": {
    "name": "The Grand Lotte Seoul",
-   "url": "https://www.lottehotel.com/seoul-grand/en"
+   "url": "https://www.lottehotel.com/seoul-grand/en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988396&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-myeongdong"
   }
  },
  "pages": {
