@@ -286,6 +286,7 @@
           "name": "최신 뉴스",
           "sort": "newest",
           "pages": [
+            "news-jr-west-timetable-march",
             "news-luna-azul-night-train",
             "news-trinity-busan-haneda",
             "news-kyoto-railway-museum-vr",
@@ -999,6 +1000,13 @@
       "kind": "news",
       "ogcard": true,
       "badge": "JR 규슈 시간표"
+    },
+    "news-jr-west-timetable-march": {
+      "card": "JR 서일본 3월 13일 시간표 개편",
+      "blurb": "히카리 자유석 1·2·14~16호차로, 하카타 19:21 임시 노조미, 신쾌속 A시트 평일 40편",
+      "kind": "news",
+      "ogcard": true,
+      "badge": "JR 서일본 시간표"
     }
   },
   "usimsa_pages": [
