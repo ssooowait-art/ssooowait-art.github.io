@@ -247,7 +247,8 @@
             "osaka-usj-hotels",
             "hotel-hankyu-respire-osaka",
             "hotel-granvia-osaka",
-            "osaka-station-hotel"
+            "osaka-station-hotel",
+            "hotel-liber-osaka"
           ]
         }
       ]
@@ -1012,6 +1013,11 @@
     "osaka-station-hotel": {
       "card": "오사카 스테이션 호텔: 대욕장·조식·객실",
       "blurb": "JR 오사카역 서쪽 개찰구 직결, 객실 40·57㎡, 대욕장은 스페셜티·스위트 전용, 조식 9,000엔",
+      "kind": "hotels"
+    },
+    "hotel-liber-osaka": {
+      "card": "리베르 호텔 오사카: 조식·온천·가족 객실",
+      "blurb": "사쿠라지마역 1분·USJ 13분, 4~6인 49~66㎡, 조식 4,400엔, 투숙객 온천 무료",
       "kind": "hotels"
     }
   },
