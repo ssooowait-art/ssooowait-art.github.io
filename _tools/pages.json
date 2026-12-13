@@ -246,7 +246,8 @@
             "osaka-umeda-hotels",
             "osaka-usj-hotels",
             "hotel-hankyu-respire-osaka",
-            "hotel-granvia-osaka"
+            "hotel-granvia-osaka",
+            "osaka-station-hotel"
           ]
         }
       ]
@@ -1007,6 +1008,11 @@
       "kind": "news",
       "ogcard": true,
       "badge": "JR 서일본 시간표"
+    },
+    "osaka-station-hotel": {
+      "card": "오사카 스테이션 호텔: 대욕장·조식·객실",
+      "blurb": "JR 오사카역 서쪽 개찰구 직결, 객실 40·57㎡, 대욕장은 스페셜티·스위트 전용, 조식 9,000엔",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
