@@ -1051,6 +1051,26 @@
    "lat": 33.58891,
    "lon": 130.4014,
    "src": "OpenStreetMap エルガーラ"
+  },
+  "ox-skybldg": {
+   "lat": 34.7053,
+   "lon": 135.4905,
+   "src": "OpenStreetMap"
+  },
+  "ox-hankyu": {
+   "lat": 34.7027,
+   "lon": 135.4984,
+   "src": "OpenStreetMap"
+  },
+  "ox-tenshiba": {
+   "lat": 34.6486,
+   "lon": 135.5109,
+   "src": "OpenStreetMap"
+  },
+  "ox-nakanoshima": {
+   "lat": 34.6924,
+   "lon": 135.5078,
+   "src": "OpenStreetMap"
   }
  }
 }

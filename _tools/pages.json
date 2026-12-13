@@ -224,6 +224,12 @@
           ]
         },
         {
+          "name": "겨울·연말 정보",
+          "pages": [
+            "osaka-christmas-market"
+          ]
+        },
+        {
           "name": "난바 호텔",
           "pages": [
             "osaka-namba-hotels",
@@ -1025,6 +1031,11 @@
       "card": "캐노피 바이 힐튼 오사카 우메다",
       "blurb": "그랑 그린 오사카 북관, JR 오사카역 약 7분. 32㎡ 객실·스위트·조식·사우나 정리",
       "kind": "hotels"
+    },
+    "osaka-christmas-market": {
+      "card": "오사카 크리스마스 마켓 2026 4곳 정리",
+      "blurb": "우메다 스카이빌딩·한큐·덴시바·나카노시마 기간, 시간, 머그컵 가격과 근처 호텔",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
