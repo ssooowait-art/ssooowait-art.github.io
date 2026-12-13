@@ -226,7 +226,8 @@
         {
           "name": "겨울·연말 정보",
           "pages": [
-            "osaka-christmas-market"
+            "osaka-christmas-market",
+            "osaka-winter-weather"
           ]
         },
         {
@@ -1035,6 +1036,11 @@
     "osaka-christmas-market": {
       "card": "오사카 크리스마스 마켓 2026 4곳 정리",
       "blurb": "우메다 스카이빌딩·한큐·덴시바·나카노시마 기간, 시간, 머그컵 가격과 근처 호텔",
+      "kind": "guide"
+    },
+    "osaka-winter-weather": {
+      "card": "오사카 겨울 날씨와 옷차림 (12·1·2월)",
+      "blurb": "기상청 평년값으로 본 달별 기온·비·눈, 옷차림, 예보 보는 법, 교토·USJ 메모",
       "kind": "guide"
     }
   },
