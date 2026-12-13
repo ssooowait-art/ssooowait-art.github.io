@@ -14,8 +14,8 @@
    "title": "Seoul Hotel Guides by Area and Airport Bus Stop | Hotel Yarr",
    "desc": "Seoul hotel guides by neighborhood, with airport bus stops, subway exits, room and bed sizes and luggage rules taken from each hotel's official pages.",
    "h1": "Seoul hotel guides",
-   "lead": "One neighborhood and one practical question per guide, starting with Myeongdong hotels you can reach from the airport without changing transport.",
-   "body": "<h2>Coming next</h2>\n<p>Hongdae, Seongsu, Dongdaemun, hotels near Incheon Airport, and rooms that sleep three or four.</p>"
+   "lead": "One neighborhood and one practical question per guide: Myeongdong by airport bus stop, Hongdae by AREX train exit.",
+   "body": "<h2>Coming next</h2>\n<p>Seongsu, Dongdaemun, hotels near Incheon Airport, and rooms that sleep three or four.</p>"
   },
   {
    "id": "busan",
@@ -23,8 +23,8 @@
    "title": "Busan Hotel Guides by Beach and Station | Hotel Yarr",
    "desc": "Busan hotel guides by beach and station, with walking minutes, ocean-view room names, pool rules and check-in details taken from each hotel's official pages.",
    "h1": "Busan hotel guides",
-   "lead": "Where to stay by beach and by station, starting with Haeundae hotels between the subway and the sand.",
-   "body": "<h2>Coming next</h2>\n<p>Seomyeon, Busan Station, and ocean-view rooms at Gwangalli.</p>"
+   "lead": "Where to stay by beach and by station: Haeundae between the subway and the sand, and Seomyeon at the Line 1/2 transfer.",
+   "body": "<h2>Coming next</h2>\n<p>Busan Station, and ocean-view rooms at Gwangalli.</p>"
   }
  ],
  "hotels": {
@@ -82,6 +82,46 @@
    "name": "The Grand Lotte Seoul",
    "url": "https://www.lottehotel.com/seoul-grand/en",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=988396&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-myeongdong"
+  },
+  "hiehd": {
+   "name": "Holiday Inn Express Seoul Hongdae",
+   "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/seoul/seohg/hoteldetail",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=21908084&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-hongdae"
+  },
+  "mercurehd": {
+   "name": "Mercure Ambassador Seoul Hongdae",
+   "url": "https://www.ambatel.com/mercure/hongdae/en/main.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=57079911&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-hongdae"
+  },
+  "l7hd": {
+   "name": "L7 Hongdae",
+   "url": "https://www.lottehotel.com/hongdae-l7/en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=14186936&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-hongdae"
+  },
+  "ryse": {
+   "name": "RYSE, Autograph Collection",
+   "url": "https://rysehotel.com/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=687886&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-hongdae"
+  },
+  "amanti": {
+   "name": "Amanti Hotel Seoul",
+   "url": "https://www.hotelamanti.com/view/viewLink.do?page=homepage/ENG/company/location",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=5276189&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-hongdae"
+  },
+  "lottebs": {
+   "name": "Lotte Hotel Busan",
+   "url": "https://www.lottehotel.com/busan-hotel/en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=19517030&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seomyeon"
+  },
+  "toyokosm": {
+   "name": "Toyoko Inn Busan Seomyeon",
+   "url": "https://www.toyoko-inn.com/eng/search/detail/00221",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=981633&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seomyeon"
+  },
+  "arban": {
+   "name": "Arban Hotel",
+   "url": "http://en.arbanhotel.com",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=4396607&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seomyeon"
   }
  },
  "pages": {
@@ -110,6 +150,32 @@
    "image": "en-hd-beach2.jpg",
    "published": "2026-12-11",
    "modified": "2026-12-11"
+  },
+  "hongdae-arex-airport-train-hotels": {
+   "hub": "seoul",
+   "place": "Hongdae, Seoul",
+   "tag": "Seoul",
+   "card": "Hongdae hotels for the AREX airport train",
+   "blurb": "Five hotels by station exit, with the all-stop fare, laundry and age rules.",
+   "title": "5 Hongdae Hotels for the AREX Airport Train (2026)",
+   "h1": "Hongdae hotels for the AREX airport train",
+   "desc": "The AREX Express skips Hongik Univ. Station; the all-stop train is KRW 4,650 from Terminal 1. Five Hongdae hotels compared by exit, room size, laundry and age rules.",
+   "image": "en-hg-street.jpg",
+   "published": "2026-12-13",
+   "modified": "2026-12-13"
+  },
+  "seomyeon-line-1-2-transfer-hotels": {
+   "hub": "busan",
+   "place": "Seomyeon, Busan",
+   "tag": "Busan",
+   "card": "Seomyeon hotels at the Line 1/2 transfer",
+   "blurb": "Three hotels compared by exit, breakfast, pools and cash-only rules.",
+   "title": "3 Seomyeon Hotels at Busan's Line 1/2 Transfer (2026)",
+   "h1": "Seomyeon hotels at Busan's Line 1 and Line 2 transfer",
+   "desc": "Seomyeon is where Busan's Line 1 and Line 2 cross. Three hotels compared by exit, breakfast, pools and payment, plus the KRW 6,000 airport limousine.",
+   "image": "en-sm-rotary.jpg",
+   "published": "2026-12-13",
+   "modified": "2026-12-13"
   }
  }
 }

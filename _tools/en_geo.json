@@ -119,5 +119,95 @@
    }
   },
   "caption": "The numbers match the list. The beach runs along the blue area at the bottom."
+ },
+ "hongdae": {
+  "region": {
+   "base": "hongdae",
+   "stations": {
+    "hk": {
+     "ko": "Hongik Univ. Station",
+     "lat": 37.5572,
+     "lon": 126.9245
+    }
+   },
+   "refs": [
+    "hk"
+   ],
+   "core": [
+    "hk"
+   ]
+  },
+  "hotels": {
+   "hie": {
+    "label": "Holiday Inn Express Hongdae",
+    "ko": "Holiday Inn Express Hongdae",
+    "lat": 37.55786,
+    "lon": 126.9264
+   },
+   "mch": {
+    "label": "Mercure Hongdae",
+    "ko": "Mercure Hongdae",
+    "lat": 37.55525,
+    "lon": 126.9224
+   },
+   "l7d": {
+    "label": "L7 Hongdae",
+    "ko": "L7 Hongdae",
+    "lat": 37.55574,
+    "lon": 126.92163
+   },
+   "rys": {
+    "label": "RYSE",
+    "ko": "RYSE",
+    "lat": 37.5543,
+    "lon": 126.92127
+   },
+   "amt": {
+    "label": "Amanti Hotel Seoul",
+    "ko": "Amanti Hotel Seoul",
+    "lat": 37.55714,
+    "lon": 126.9187
+   }
+  },
+  "caption": "The numbers match the list. AREX exits 3 and 4 are on the east side of the station; Exits 1 and 9 are on the Line 2 side."
+ },
+ "seomyeon": {
+  "region": {
+   "base": "seomyeon",
+   "stations": {
+    "sm": {
+     "ko": "Seomyeon Station",
+     "lat": 35.15817,
+     "lon": 129.05953
+    }
+   },
+   "refs": [
+    "sm"
+   ],
+   "core": [
+    "sm"
+   ]
+  },
+  "hotels": {
+   "lts": {
+    "label": "Lotte Hotel Busan",
+    "ko": "Lotte Hotel Busan",
+    "lat": 35.15691,
+    "lon": 129.05551
+   },
+   "tys": {
+    "label": "Toyoko Inn Seomyeon",
+    "ko": "Toyoko Inn Seomyeon",
+    "lat": 35.15803,
+    "lon": 129.06418
+   },
+   "arb": {
+    "label": "Arban Hotel",
+    "ko": "Arban Hotel",
+    "lat": 35.1546,
+    "lon": 129.0578
+   }
+  },
+  "caption": "The numbers match the list. Arban Hotel's point is approximate, on its street about 300 m from Exit 7."
  }
 }

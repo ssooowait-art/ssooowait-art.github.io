@@ -147,6 +147,8 @@
 
 - [Myeongdong hotels by airport bus stop](https://hotelyarr.com/en/seoul/myeongdong-airport-bus-hotels/): Bus 6001 and 6015 from Incheon stop on different sides of Myeongdong Station. Six hotels nearby, compared by walk, bed size, luggage storage and laundry. (facts checked 2026-12-11)
 - [Haeundae hotels between subway and beach](https://hotelyarr.com/en/busan/haeundae-hotels-subway-beach/): Five Haeundae hotels compared by subway exit, winter pool, checkout time and room size, plus the airport limousine to Busan's beach and rules found only in Korean. (facts checked 2026-12-11)
+- [Hongdae hotels for the AREX airport train](https://hotelyarr.com/en/seoul/hongdae-arex-airport-train-hotels/): The AREX Express skips Hongik Univ. Station; the all-stop train is KRW 4,650 from Terminal 1. Five Hongdae hotels compared by exit, room size, laundry and age rules. (facts checked 2026-12-13)
+- [Seomyeon hotels at the Line 1/2 transfer](https://hotelyarr.com/en/busan/seomyeon-line-1-2-transfer-hotels/): Seomyeon is where Busan's Line 1 and Line 2 cross. Three hotels compared by exit, breakfast, pools and payment, plus the KRW 6,000 airport limousine. (facts checked 2026-12-13)
 
 ## 사이트 정보
 
