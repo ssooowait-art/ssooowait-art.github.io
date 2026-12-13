@@ -248,6 +248,7 @@
             "hotel-hankyu-respire-osaka",
             "hotel-granvia-osaka",
             "osaka-station-hotel",
+            "canopy-by-hilton-osaka-umeda",
             "hotel-liber-osaka"
           ]
         }
@@ -1018,6 +1019,11 @@
     "hotel-liber-osaka": {
       "card": "리베르 호텔 오사카: 조식·온천·가족 객실",
       "blurb": "사쿠라지마역 1분·USJ 13분, 4~6인 49~66㎡, 조식 4,400엔, 투숙객 온천 무료",
+      "kind": "hotels"
+    },
+    "canopy-by-hilton-osaka-umeda": {
+      "card": "캐노피 바이 힐튼 오사카 우메다",
+      "blurb": "그랑 그린 오사카 북관, JR 오사카역 약 7분. 32㎡ 객실·스위트·조식·사우나 정리",
       "kind": "hotels"
     }
   },
