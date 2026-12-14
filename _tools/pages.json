@@ -240,7 +240,8 @@
             "shinsaibashi-hotels",
             "hotel-nikko-osaka",
             "cross-hotel-osaka",
-            "candeo-hotels-osaka-shinsaibashi"
+            "candeo-hotels-osaka-shinsaibashi",
+            "swissotel-nankai-osaka"
           ]
         },
         {
@@ -1065,6 +1066,11 @@
     "daiwa-roynet-hakata-gion": {
       "card": "다이와 로이넷 하카타 기온: 기온역 1분",
       "blurb": "기온역 3번 출구 1분, 공항 지하철 8분. 객실 18.2㎡~, 야요이켄 조식 800엔, 체크인 14:00",
+      "kind": "hotels"
+    },
+    "swissotel-nankai-osaka": {
+      "card": "스위스호텔 난카이 오사카 객실·조식·가는 법",
+      "blurb": "난카이 난바역 2분, 객실별 최대 인원, 조식 4,150엔, 수영장 조건과 1월 점검",
       "kind": "hotels"
     }
   },
