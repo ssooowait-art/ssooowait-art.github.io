@@ -1071,6 +1071,26 @@
    "lat": 34.6924,
    "lon": 135.5078,
    "src": "OpenStreetMap"
+  },
+  "ox-kitamido": {
+   "lat": 34.685,
+   "lon": 135.4998,
+   "src": "OpenStreetMap (北御堂, 미도스지 일루미네이션 기준점)"
+  },
+  "ox-publichall": {
+   "lat": 34.6935,
+   "lon": 135.504,
+   "src": "OpenStreetMap"
+  },
+  "ox-grandfront": {
+   "lat": 34.7035,
+   "lon": 135.4945,
+   "src": "OpenStreetMap"
+  },
+  "ox-nambaparks": {
+   "lat": 34.6617,
+   "lon": 135.5021,
+   "src": "OpenStreetMap"
   }
  }
 }

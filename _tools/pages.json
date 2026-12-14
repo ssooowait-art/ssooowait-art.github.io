@@ -227,7 +227,8 @@
           "name": "겨울·연말 정보",
           "pages": [
             "osaka-christmas-market",
-            "osaka-winter-weather"
+            "osaka-winter-weather",
+            "osaka-winter-illumination"
           ]
         },
         {
@@ -1048,6 +1049,11 @@
       "card": "더 파크 프런트 호텔: 조식·4인실·USJ",
       "blurb": "USJ 정문 1분 미만. 조식 3,700엔, 4인 객실 42~45.5㎡, 2층 무료 로커 24시간.",
       "kind": "hotels"
+    },
+    "osaka-winter-illumination": {
+      "card": "오사카 일루미네이션 2026 6곳",
+      "blurb": "미도스지·빛의 르네상스·우메다·난바·덴시바 점등 기간과 시간, 가까운 역 출구",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
