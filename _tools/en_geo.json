@@ -209,5 +209,107 @@
    }
   },
   "caption": "The numbers match the list. Arban Hotel's point is approximate, on its street about 300 m from Exit 7."
+ },
+ "seongsu": {
+  "region": {
+   "base": "seongsu",
+   "stations": {
+    "ss": {
+     "ko": "Seongsu Station",
+     "lat": 37.5446,
+     "lon": 127.0559
+    },
+    "ku": {
+     "ko": "Konkuk Univ. Station",
+     "lat": 37.5404,
+     "lon": 127.0692
+    },
+    "gu": {
+     "ko": "Guui Station",
+     "lat": 37.537,
+     "lon": 127.0857
+    }
+   },
+   "refs": [
+    "ss"
+   ],
+   "core": [
+    "ss",
+    "ku",
+    "gu"
+   ]
+  },
+  "hotels": {
+   "po": {
+    "label": "Hotel POCO Seongsu",
+    "ko": "Hotel POCO Seongsu",
+    "lat": 37.54345,
+    "lon": 127.05704
+   },
+   "pz": {
+    "label": "THE CLASSIC 500 Pentaz",
+    "ko": "THE CLASSIC 500 Pentaz",
+    "lat": 37.53839,
+    "lon": 127.07093
+   },
+   "pu": {
+    "label": "Pullman Eastpole",
+    "ko": "Pullman Eastpole",
+    "lat": 37.5373,
+    "lon": 127.087
+   }
+  },
+  "caption": "The numbers match the list. Line 2 runs from Seongsu east through Konkuk Univ. to Guui. Pullman's point is approximate, by Guui Station Exit 3."
+ },
+ "busanstn": {
+  "region": {
+   "base": "busanstn",
+   "stations": {
+    "bs": {
+     "ko": "Busan Station",
+     "lat": 35.1152,
+     "lon": 129.0414
+    },
+    "cr": {
+     "ko": "Choryang Station",
+     "lat": 35.121,
+     "lon": 129.0425
+    }
+   },
+   "refs": [
+    "bs"
+   ],
+   "core": [
+    "bs",
+    "cr"
+   ]
+  },
+  "hotels": {
+   "ty": {
+    "label": "Toyoko Inn No.1",
+    "ko": "Toyoko Inn No.1",
+    "lat": 35.11416,
+    "lon": 129.0408
+   },
+   "rm": {
+    "label": "Ramada Encore",
+    "ko": "Ramada Encore",
+    "lat": 35.11423,
+    "lon": 129.0403
+   },
+   "as": {
+    "label": "Asti Hotel",
+    "ko": "Asti Hotel",
+    "lat": 35.11615,
+    "lon": 129.04179
+   },
+   "hd": {
+    "label": "Hound Hotel",
+    "ko": "Hound Hotel",
+    "lat": 35.11773,
+    "lon": 129.04273
+   }
+  },
+  "caption": "The numbers match the list. Points are approximate, from the hotels' addresses."
  }
 }

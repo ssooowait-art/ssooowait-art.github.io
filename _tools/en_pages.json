@@ -14,8 +14,8 @@
    "title": "Seoul Hotel Guides by Area and Airport Bus Stop | Hotel Yarr",
    "desc": "Seoul hotel guides by neighborhood, with airport bus stops, subway exits, room and bed sizes and luggage rules taken from each hotel's official pages.",
    "h1": "Seoul hotel guides",
-   "lead": "One neighborhood and one practical question per guide: Myeongdong by airport bus stop, Hongdae by AREX train exit.",
-   "body": "<h2>Coming next</h2>\n<p>Seongsu, Dongdaemun, hotels near Incheon Airport, and rooms that sleep three or four.</p>"
+   "lead": "One neighborhood and one practical question per guide: Myeongdong by airport bus stop, Hongdae by AREX train exit, Seongsu for cafes and pop-ups.",
+   "body": "<h2>Coming next</h2>\n<p>Dongdaemun, hotels near Incheon Airport, and rooms that sleep three or four.</p>"
   },
   {
    "id": "busan",
@@ -23,8 +23,8 @@
    "title": "Busan Hotel Guides by Beach and Station | Hotel Yarr",
    "desc": "Busan hotel guides by beach and station, with walking minutes, ocean-view room names, pool rules and check-in details taken from each hotel's official pages.",
    "h1": "Busan hotel guides",
-   "lead": "Where to stay by beach and by station: Haeundae between the subway and the sand, and Seomyeon at the Line 1/2 transfer.",
-   "body": "<h2>Coming next</h2>\n<p>Busan Station, and ocean-view rooms at Gwangalli.</p>"
+   "lead": "Where to stay by beach and by station: Haeundae between the subway and the sand, Seomyeon at the Line 1/2 transfer, and Busan Station for KTX arrivals.",
+   "body": "<h2>Coming next</h2>\n<p>Ocean-view rooms at Gwangalli.</p>"
   }
  ],
  "hotels": {
@@ -122,6 +122,41 @@
    "name": "Arban Hotel",
    "url": "http://en.arbanhotel.com",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=4396607&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seomyeon"
+  },
+  "poco": {
+   "name": "Hotel POCO Seongsu",
+   "url": "https://www.hotelpoco.com/contact-us",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=55212726&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seongsu"
+  },
+  "pentaz": {
+   "name": "THE CLASSIC 500 Pentaz",
+   "url": "https://www.pentaz.co.kr/eng/index.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988574&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seongsu"
+  },
+  "pullmanep": {
+   "name": "Pullman Ambassador Seoul Eastpole",
+   "url": "https://www.ambatel.com/pullman/seoul/en/main.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=129372227&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seongsu"
+  },
+  "toyokobs": {
+   "name": "Toyoko Inn Busan Station No.1",
+   "url": "https://www.toyoko-inn.com/eng/search/detail/00194/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1713757&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-busanstation"
+  },
+  "ramadabs": {
+   "name": "Ramada Encore by Wyndham Busan Station",
+   "url": "https://www.wyndhamhotels.com/ramada/busan-south-korea/ramada-encore-busan-station/overview",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=45866597&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-busanstation"
+  },
+  "asti": {
+   "name": "Asti Hotel Busan Station",
+   "url": "https://en.astihotel.co.kr/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=19636528&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-busanstation"
+  },
+  "houndbs": {
+   "name": "Hound Hotel Busan Station",
+   "url": "https://houndhotelbusanstation.com/homepage/KOR/index/index",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=70870192&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-busanstation"
   }
  },
  "pages": {
@@ -176,6 +211,32 @@
    "image": "en-sm-rotary.jpg",
    "published": "2026-12-13",
    "modified": "2026-12-13"
+  },
+  "seongsu-cafe-popup-hotels-line-2": {
+   "hub": "seoul",
+   "place": "Seongsu, Seoul",
+   "tag": "Seoul",
+   "card": "Seongsu hotels for cafes and pop-ups",
+   "blurb": "One hotel by Exit 3 and two a few stops east on Line 2, with lockers, room sizes and the 6013 airport bus.",
+   "title": "3 Hotels for Seongsu Cafes and Pop-ups on Line 2 (2026)",
+   "h1": "Hotels for Seongsu's cafes and pop-up stores",
+   "desc": "Seongsu has few hotels for its fame. Hotel POCO by Exit 3, plus two larger hotels one and two stops east on Line 2, compared by walk, room size and luggage.",
+   "image": "en-ss-yeonmujang.jpg",
+   "published": "2026-12-14",
+   "modified": "2026-12-14"
+  },
+  "busan-station-ktx-hotels": {
+   "hub": "busan",
+   "place": "Busan Station, Busan",
+   "tag": "Busan",
+   "card": "Busan Station hotels for KTX arrivals",
+   "blurb": "Four hotels within five minutes of the KTX exits, with checkout times, bag storage and harbor-view rooms.",
+   "title": "4 Hotels Near Busan Station for KTX Arrivals (2026)",
+   "h1": "Hotels a few minutes from Busan Station for KTX arrivals",
+   "desc": "Four hotels within about five minutes of Busan Station's KTX exits, compared by walk, room size, checkout and bag storage. The airport bus no longer stops here.",
+   "image": "en-bs-ktx.jpg",
+   "published": "2026-12-14",
+   "modified": "2026-12-14"
   }
  }
 }
