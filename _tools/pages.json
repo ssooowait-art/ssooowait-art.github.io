@@ -256,7 +256,8 @@
             "hotel-granvia-osaka",
             "osaka-station-hotel",
             "canopy-by-hilton-osaka-umeda",
-            "hotel-liber-osaka"
+            "hotel-liber-osaka",
+            "the-park-front-hotel-usj"
           ]
         }
       ]
@@ -1042,6 +1043,11 @@
       "card": "오사카 겨울 날씨와 옷차림 (12·1·2월)",
       "blurb": "기상청 평년값으로 본 달별 기온·비·눈, 옷차림, 예보 보는 법, 교토·USJ 메모",
       "kind": "guide"
+    },
+    "the-park-front-hotel-usj": {
+      "card": "더 파크 프런트 호텔: 조식·4인실·USJ",
+      "blurb": "USJ 정문 1분 미만. 조식 3,700엔, 4인 객실 42~45.5㎡, 2층 무료 로커 24시간.",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
