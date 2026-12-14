@@ -31,7 +31,8 @@
           "name": "여행 루트",
           "pages": [
             "fukuoka-parents-3-days-route",
-            "fukuoka-kids-3-days-route"
+            "fukuoka-kids-3-days-route",
+            "fukuoka-couple-yufuin-route"
           ]
         },
         {
@@ -927,6 +928,13 @@
       "ogcard": true,
       "badge": "부산–하네다 취항"
     },
+    "fukuoka-couple-yufuin-route": {
+      "card": "커플 후쿠오카 2박3일 + 유후인 료칸",
+      "blurb": "나카스·후쿠오카 타워 야경 → 유후인 객실 노천탕 료칸 → 긴린코 아침. 시간표·교통비",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "커플 2박3일"
+    },
     "fukuoka-kids-3-days-route": {
       "card": "아이와 후쿠오카 2박3일 루트",
       "blurb": "호빵맨 박물관 → 수족관 마린월드 → 후쿠오카 타워. 숙소 한 곳, 시간표·입장료·가족 숙소",
@@ -1093,6 +1101,7 @@
     "fukuoka-onsen-day-trip",
     "fukuoka-parents-3-days-route",
     "fukuoka-kids-3-days-route",
+    "fukuoka-couple-yufuin-route",
     "fukuoka-shopping-guide",
     "hakata-to-yanagawa",
     "fukuoka-sakura-2027",
