@@ -60,7 +60,8 @@
             "fukuoka-tenjin-hotels",
             "fukuoka-nakasu-canal-city-hotels",
             "hakata-gion-hotels",
-            "mitsui-garden-hotel-fukuoka-gion"
+            "mitsui-garden-hotel-fukuoka-gion",
+            "daiwa-roynet-hakata-gion"
           ]
         },
         {
@@ -1060,6 +1061,11 @@
       "card": "오사카 1월 1일 휴무·영업 14곳",
       "blurb": "1월 1일 백화점 전부 휴무, 1월 2일 여는 곳, USJ 카운트다운·지하철 다이어 (2026~27)",
       "kind": "guide"
+    },
+    "daiwa-roynet-hakata-gion": {
+      "card": "다이와 로이넷 하카타 기온: 기온역 1분",
+      "blurb": "기온역 3번 출구 1분, 공항 지하철 8분. 객실 18.2㎡~, 야요이켄 조식 800엔, 체크인 14:00",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
