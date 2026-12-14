@@ -228,7 +228,8 @@
           "pages": [
             "osaka-christmas-market",
             "osaka-winter-weather",
-            "osaka-winter-illumination"
+            "osaka-winter-illumination",
+            "osaka-new-year-opening-hours"
           ]
         },
         {
@@ -1053,6 +1054,11 @@
     "osaka-winter-illumination": {
       "card": "오사카 일루미네이션 2026 6곳",
       "blurb": "미도스지·빛의 르네상스·우메다·난바·덴시바 점등 기간과 시간, 가까운 역 출구",
+      "kind": "guide"
+    },
+    "osaka-new-year-opening-hours": {
+      "card": "오사카 1월 1일 휴무·영업 14곳",
+      "blurb": "1월 1일 백화점 전부 휴무, 1월 2일 여는 곳, USJ 카운트다운·지하철 다이어 (2026~27)",
       "kind": "guide"
     }
   },
