@@ -32,7 +32,8 @@
           "pages": [
             "fukuoka-parents-3-days-route",
             "fukuoka-kids-3-days-route",
-            "fukuoka-couple-yufuin-route"
+            "fukuoka-couple-yufuin-route",
+            "fukuoka-solo-1-night-route"
           ]
         },
         {
@@ -928,6 +929,13 @@
       "ogcard": true,
       "badge": "부산–하네다 취항"
     },
+    "fukuoka-solo-1-night-route": {
+      "card": "혼자 후쿠오카 1박2일 루트",
+      "blurb": "하카타역 1박, 캐널시티·나카스 야타이 → 다자이후. 시간표·1인실 숙소·교통비 2,330엔",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "혼자 1박2일"
+    },
     "fukuoka-couple-yufuin-route": {
       "card": "커플 후쿠오카 2박3일 + 유후인 료칸",
       "blurb": "나카스·후쿠오카 타워 야경 → 유후인 객실 노천탕 료칸 → 긴린코 아침. 시간표·교통비",
@@ -1102,6 +1110,7 @@
     "fukuoka-parents-3-days-route",
     "fukuoka-kids-3-days-route",
     "fukuoka-couple-yufuin-route",
+    "fukuoka-solo-1-night-route",
     "fukuoka-shopping-guide",
     "hakata-to-yanagawa",
     "fukuoka-sakura-2027",
