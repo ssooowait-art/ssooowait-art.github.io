@@ -243,7 +243,8 @@
             "hotel-nikko-osaka",
             "cross-hotel-osaka",
             "candeo-hotels-osaka-shinsaibashi",
-            "swissotel-nankai-osaka"
+            "swissotel-nankai-osaka",
+            "namba-oriental-hotel"
           ]
         },
         {
@@ -1093,6 +1094,11 @@
     "hotel-hankyu-gran-respire-osaka": {
       "card": "한큐 그란 레스파이어 오사카 객실·조식·온천",
       "blurb": "오사카역 우메키타 지하 출구 4분, 전 객실 정원 2명, 조식 4,200엔, 온천 렌 2,970엔",
+      "kind": "hotels"
+    },
+    "namba-oriental-hotel": {
+      "card": "난바 오리엔탈 호텔 객실·조식·무료 라운지",
+      "blurb": "난카이 난바역 4분, 전 객실 23㎡ 이상, 조식 3,600엔, 웰컴·세탁 라운지 무료",
       "kind": "hotels"
     }
   },
