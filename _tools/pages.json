@@ -196,7 +196,8 @@
             "hakata-to-kagoshima",
             "hakata-to-miyazaki",
             "hakata-to-kurokawa-onsen",
-            "hakata-to-oita"
+            "hakata-to-oita",
+            "yufuin-to-beppu"
           ]
         },
         {
@@ -1112,6 +1113,11 @@
       "card": "간사이공항에서 우메다·오사카역 가는 법",
       "blurb": "하루카 47분, 간쿠쾌속 약 71분 1,180엔, 리무진버스 1,800엔. 첫차·막차와 내리는 곳",
       "kind": "transit"
+    },
+    "yufuin-to-beppu": {
+      "card": "유후인에서 벳푸 가는 법 (버스·JR)",
+      "blurb": "36번 버스 약 52분 1,100엔, 평일 17편. 간나와 직행 유후린, JR 오이타 환승 비교",
+      "kind": "transit"
     }
   },
   "usimsa_pages": [
@@ -1142,6 +1148,7 @@
     "fukuoka-airport-lounge",
     "osaka-transport-pass",
     "kitakyushu-day-trip",
-    "kansai-airport-to-umeda"
+    "kansai-airport-to-umeda",
+    "yufuin-to-beppu"
   ]
 }
