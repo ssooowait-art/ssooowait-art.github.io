@@ -311,5 +311,113 @@
    }
   },
   "caption": "The numbers match the list. Points are approximate, from the hotels' addresses."
+ },
+ "dongdaemun": {
+  "region": {
+   "base": "dongdaemun",
+   "stations": {
+    "dh": {
+     "ko": "Dongdaemun History & Culture Park Station",
+     "lat": 37.5652,
+     "lon": 127.008
+    },
+    "dd": {
+     "ko": "Dongdaemun Station",
+     "lat": 37.5719,
+     "lon": 127.0115
+    }
+   },
+   "refs": [
+    "dh"
+   ],
+   "core": [
+    "dh",
+    "dd"
+   ]
+  },
+  "hotels": {
+   "nt": {
+    "label": "Nine Tree Dongdaemun",
+    "ko": "Nine Tree Dongdaemun",
+    "lat": 37.56657,
+    "lon": 127.00301
+   },
+   "nv": {
+    "label": "Novotel Dongdaemun",
+    "ko": "Novotel Dongdaemun",
+    "lat": 37.5663,
+    "lon": 127.00439
+   },
+   "sp": {
+    "label": "Sotetsu Splaisir",
+    "ko": "Sotetsu Splaisir",
+    "lat": 37.56479,
+    "lon": 127.00794
+   },
+   "ty": {
+    "label": "Toyoko Inn No.1",
+    "ko": "Toyoko Inn No.1",
+    "lat": 37.56456,
+    "lon": 127.0087
+   },
+   "sk": {
+    "label": "Skypark Kingstown",
+    "ko": "Skypark Kingstown",
+    "lat": 37.56879,
+    "lon": 127.00776
+   }
+  },
+  "caption": "The numbers match the list. Points are approximate, from OpenStreetMap and the hotels' addresses."
+ },
+ "gwangalli": {
+  "region": {
+   "base": "gwangalli",
+   "stations": {
+    "ga": {
+     "ko": "Gwangan Station",
+     "lat": 35.15928,
+     "lon": 129.11346
+    },
+    "gn": {
+     "ko": "Geumnyeonsan Station",
+     "lat": 35.15192,
+     "lon": 129.11148
+    }
+   },
+   "refs": [
+    "ga"
+   ],
+   "core": [
+    "ga",
+    "gn"
+   ]
+  },
+  "hotels": {
+   "h1": {
+    "label": "Hotel 1",
+    "ko": "Hotel 1",
+    "lat": 35.153,
+    "lon": 129.11775
+   },
+   "hm": {
+    "label": "Homers Hotel",
+    "ko": "Homers Hotel",
+    "lat": 35.15365,
+    "lon": 129.11842
+   },
+   "aq": {
+    "label": "Hotel Aqua Palace",
+    "ko": "Hotel Aqua Palace",
+    "lat": 35.15406,
+    "lon": 129.11885
+   },
+   "kt": {
+    "label": "Kent Hotel Gwangalli",
+    "ko": "Kent Hotel Gwangalli",
+    "lat": 35.1543,
+    "lon": 129.11912
+   }
+  },
+  "caption": "The numbers match the list. The four hotels stand side by side on the beach road, so the points are approximate."
  }
 }
