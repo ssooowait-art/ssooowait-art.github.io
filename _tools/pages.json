@@ -33,7 +33,8 @@
             "fukuoka-parents-3-days-route",
             "fukuoka-kids-3-days-route",
             "fukuoka-couple-yufuin-route",
-            "fukuoka-solo-1-night-route"
+            "fukuoka-solo-1-night-route",
+            "fukuoka-food-3-days-route"
           ]
         },
         {
@@ -935,6 +936,13 @@
       "ogcard": true,
       "badge": "부산–하네다 취항"
     },
+    "fukuoka-food-3-days-route": {
+      "card": "친구와 후쿠오카 2박3일 맛집 루트",
+      "blurb": "나카스 2박. 라멘·모츠나베·야타이·멘타이주·철판 교자 식당 8곳 시간표와 교통비 1,370엔",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "맛집 2박3일"
+    },
     "fukuoka-solo-1-night-route": {
       "card": "혼자 후쿠오카 1박2일 루트",
       "blurb": "하카타역 1박, 캐널시티·나카스 야타이 → 다자이후. 시간표·1인실 숙소·교통비 2,330엔",
@@ -1149,6 +1157,7 @@
     "fukuoka-kids-3-days-route",
     "fukuoka-couple-yufuin-route",
     "fukuoka-solo-1-night-route",
+    "fukuoka-food-3-days-route",
     "fukuoka-shopping-guide",
     "hakata-to-yanagawa",
     "fukuoka-sakura-2027",
