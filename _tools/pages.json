@@ -173,7 +173,8 @@
           "pages": [
             "yufuin-ryokan",
             "hakata-to-yufuin",
-            "yufuin-sansuikan"
+            "yufuin-sansuikan",
+            "yufuin-winter-weather"
           ]
         }
       ]
@@ -1100,6 +1101,11 @@
       "card": "난바 오리엔탈 호텔 객실·조식·무료 라운지",
       "blurb": "난카이 난바역 4분, 전 객실 23㎡ 이상, 조식 3,600엔, 웰컴·세탁 라운지 무료",
       "kind": "hotels"
+    },
+    "yufuin-winter-weather": {
+      "card": "유후인 겨울 날씨와 옷차림 (12·1·2월)",
+      "blurb": "1월 평균 2.3℃·아침 -2.2℃, 후쿠오카보다 4~6℃ 낮음. 옷차림, 눈 오는 날 교통, 료칸 고르기",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
