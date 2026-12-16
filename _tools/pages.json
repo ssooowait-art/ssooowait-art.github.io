@@ -308,6 +308,7 @@
           "name": "최신 뉴스",
           "sort": "newest",
           "pages": [
+            "news-aerok-power-bank-2027",
             "news-jr-west-timetable-march",
             "news-luna-azul-night-train",
             "news-trinity-busan-haneda",
@@ -1118,6 +1119,13 @@
       "card": "유후인에서 벳푸 가는 법 (버스·JR)",
       "blurb": "36번 버스 약 52분 1,100엔, 평일 17편. 간나와 직행 유후린, JR 오이타 환승 비교",
       "kind": "transit"
+    },
+    "news-aerok-power-bank-2027": {
+      "card": "에어로케이 보조배터리 100Wh 2개까지",
+      "blurb": "2027년 1월 1일부터 100Wh(27,000mAh) 초과는 기내·위탁 모두 금지, 기내 충전·선반 보관 금지",
+      "kind": "news",
+      "ogcard": true,
+      "badge": "보조배터리 2개까지"
     }
   },
   "usimsa_pages": [
