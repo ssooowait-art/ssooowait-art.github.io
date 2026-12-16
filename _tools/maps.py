@@ -337,6 +337,8 @@ PAGES = {
                  lead="하카타역에서 직선거리로 유후인역 " + station_gap("hakata", "yufuin", "kyushu") + ", 벳푸역 " + station_gap("hakata", "beppu", "kyushu") + ", 구마모토역 " + station_gap("hakata", "kumamoto", "kyushu") + ", 나가사키역 " + station_gap("hakata", "nagasaki", "kyushu") + "입니다."))], None),
     "kansai-airport-to-namba": ([(lambda: [], dict(region="kansai", frame=("kix", "namba", "umeda"), show=["kix", "namba", "umeda"], link=[("kix", "namba")], minspan=20000,
                  lead="간사이공항역에서 난카이 난바역까지 직선거리로 " + station_gap("kix", "namba", "kansai") + "입니다."))], None),
+    "kansai-airport-to-umeda": ([(lambda: [], dict(region="kansai", frame=("kix", "namba", "umeda"), show=["kix", "namba", "umeda"], link=[("kix", "umeda")], minspan=20000,
+                 lead="간사이공항역에서 JR 오사카역까지 직선거리로 " + station_gap("kix", "umeda", "kansai") + "입니다."))], "세 가지 방법 <small>한눈에 비교</small></h2>\n"),
     "osaka-usj-hotels": ([(lambda: [("o-park-front", "더 파크 프런트 호텔"), ("o-kintetsu", "긴테츠 유니버설 시티"), ("o-keihan-tower", "게이한 유니버설 타워"), ("o-singulari", "더 싱귤라리 호텔"), ("o-port-vita", "유니버설 포트 비타"), ("o-port", "유니버설 포트"), ("o-liber", "리베르 호텔 오사카")],
                            dict(region="usj", frame=("city", "sakurajima")))], None),
     "beppu-onsen-hotels": ([(lambda: [("b-amanek", "아마네쿠 벳푸 유라리", 1), ("b-kamenoi", "가메노이 호텔 벳푸", 2), ("b-shiragiku", "호텔 시라기쿠", 3), ("b-bokai", "유사이노야도 보카이", 4), ("b-suginoi", "스기노이 호텔", 5)],

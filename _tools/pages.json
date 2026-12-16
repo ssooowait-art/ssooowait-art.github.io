@@ -252,6 +252,7 @@
           "name": "공항·교통",
           "pages": [
             "kansai-airport-to-namba",
+            "kansai-airport-to-umeda",
             "osaka-transport-pass"
           ]
         },
@@ -1106,6 +1107,11 @@
       "card": "유후인 겨울 날씨와 옷차림 (12·1·2월)",
       "blurb": "1월 평균 2.3℃·아침 -2.2℃, 후쿠오카보다 4~6℃ 낮음. 옷차림, 눈 오는 날 교통, 료칸 고르기",
       "kind": "guide"
+    },
+    "kansai-airport-to-umeda": {
+      "card": "간사이공항에서 우메다·오사카역 가는 법",
+      "blurb": "하루카 47분, 간쿠쾌속 약 71분 1,180엔, 리무진버스 1,800엔. 첫차·막차와 내리는 곳",
+      "kind": "transit"
     }
   },
   "usimsa_pages": [
@@ -1135,6 +1141,7 @@
     "fukuoka-sim-wifi",
     "fukuoka-airport-lounge",
     "osaka-transport-pass",
-    "kitakyushu-day-trip"
+    "kitakyushu-day-trip",
+    "kansai-airport-to-umeda"
   ]
 }
