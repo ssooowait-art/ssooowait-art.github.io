@@ -270,7 +270,8 @@
             "canopy-by-hilton-osaka-umeda",
             "hotel-hankyu-gran-respire-osaka",
             "hotel-liber-osaka",
-            "the-park-front-hotel-usj"
+            "the-park-front-hotel-usj",
+            "universal-port-vs-vita"
           ]
         }
       ]
@@ -1140,6 +1141,11 @@
       "card": "벳푸 지옥 온천 순례 (입장권·버스)",
       "blurb": "7곳 공통 관람권 2,400엔·2일 유효, 8:00~17:00 연중무휴. 벳푸역에서 버스 약 24분, 도는 순서",
       "kind": "guide"
+    },
+    "universal-port-vs-vita": {
+      "card": "유니버설 포트 vs 포트 비타 차이",
+      "blurb": "포트 2005년 개업 600실·미니언 룸, 비타 2018년 개업 428실·역 약 2분. 조식 3,600엔 동일",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
