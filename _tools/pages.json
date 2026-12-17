@@ -269,6 +269,7 @@
             "osaka-station-hotel",
             "canopy-by-hilton-osaka-umeda",
             "hotel-hankyu-gran-respire-osaka",
+            "hotel-intergate-osaka-umeda",
             "hotel-liber-osaka",
             "the-park-front-hotel-usj",
             "universal-port-vs-vita"
@@ -1145,6 +1146,11 @@
     "universal-port-vs-vita": {
       "card": "유니버설 포트 vs 포트 비타 차이",
       "blurb": "포트 2005년 개업 600실·미니언 룸, 비타 2018년 개업 428실·역 약 2분. 조식 3,600엔 동일",
+      "kind": "hotels"
+    },
+    "hotel-intergate-osaka-umeda": {
+      "card": "호텔 인터게이트 오사카 우메다",
+      "blurb": "니시우메다역 약 3분, 386실. 18층 대욕장·라운지 와인·오차즈케 무료, 조식 2,750엔",
       "kind": "hotels"
     }
   },
