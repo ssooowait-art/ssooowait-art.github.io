@@ -206,7 +206,8 @@
           "pages": [
             "beppu-onsen-hotels",
             "suginoi-hotel-beppu",
-            "ana-intercontinental-beppu"
+            "ana-intercontinental-beppu",
+            "beppu-jigoku-meguri"
           ]
         },
         {
@@ -1134,6 +1135,11 @@
       "kind": "news",
       "ogcard": true,
       "badge": "보조배터리 2개까지"
+    },
+    "beppu-jigoku-meguri": {
+      "card": "벳푸 지옥 온천 순례 (입장권·버스)",
+      "blurb": "7곳 공통 관람권 2,400엔·2일 유효, 8:00~17:00 연중무휴. 벳푸역에서 버스 약 24분, 도는 순서",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
@@ -1166,6 +1172,7 @@
     "osaka-transport-pass",
     "kitakyushu-day-trip",
     "kansai-airport-to-umeda",
-    "yufuin-to-beppu"
+    "yufuin-to-beppu",
+    "beppu-jigoku-meguri"
   ]
 }
