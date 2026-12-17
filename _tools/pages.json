@@ -34,7 +34,8 @@
             "fukuoka-kids-3-days-route",
             "fukuoka-couple-yufuin-route",
             "fukuoka-solo-1-night-route",
-            "fukuoka-food-3-days-route"
+            "fukuoka-food-3-days-route",
+            "fukuoka-beppu-family-route"
           ]
         },
         {
@@ -968,6 +969,13 @@
       "ogcard": true,
       "badge": "아이와 2박3일"
     },
+    "fukuoka-beppu-family-route": {
+      "card": "3대 가족 3박4일 후쿠오카·벳푸",
+      "blurb": "하카타 1박 → 소닉 최단 2시간 1분 → 벳푸 온천 2박, 지옥 순례 관람권 2,400엔·후쿠오카 타워",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "3대 가족 3박4일"
+    },
     "fukuoka-parents-3-days-route": {
       "card": "부모님과 후쿠오카 2박3일 루트",
       "blurb": "다자이후 → 유후인노모리로 료칸 1박 → 긴린코·쿠시다 신사. 시간표·교통비 14,520엔·식당",
@@ -1182,6 +1190,7 @@
     "fukuoka-couple-yufuin-route",
     "fukuoka-solo-1-night-route",
     "fukuoka-food-3-days-route",
+    "fukuoka-beppu-family-route",
     "fukuoka-shopping-guide",
     "hakata-to-yanagawa",
     "fukuoka-sakura-2027",
