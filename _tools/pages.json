@@ -35,7 +35,8 @@
             "fukuoka-couple-yufuin-route",
             "fukuoka-solo-1-night-route",
             "fukuoka-food-3-days-route",
-            "fukuoka-beppu-family-route"
+            "fukuoka-beppu-family-route",
+            "fukuoka-new-year-route"
           ]
         },
         {
@@ -974,6 +975,13 @@
       "ogcard": true,
       "badge": "아이와 2박3일"
     },
+    "fukuoka-new-year-route": {
+      "card": "후쿠오카 연말연시 2박3일 루트",
+      "blurb": "12/31 쇼핑·1/1 하쓰모데·1/2 초매 10시, 1월 1일 문 여는 하카타역 식당가와 쿠시다 신사 앞 숙소",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "연말연시 2박3일"
+    },
     "fukuoka-beppu-family-route": {
       "card": "3대 가족 3박4일 후쿠오카·벳푸",
       "blurb": "하카타 1박 → 소닉 최단 2시간 1분 → 벳푸 온천 2박, 지옥 순례 관람권 2,400엔·후쿠오카 타워",
@@ -1221,6 +1229,7 @@
     "fukuoka-solo-1-night-route",
     "fukuoka-food-3-days-route",
     "fukuoka-beppu-family-route",
+    "fukuoka-new-year-route",
     "fukuoka-shopping-guide",
     "hakata-to-yanagawa",
     "fukuoka-sakura-2027",
