@@ -275,6 +275,7 @@
             "canopy-by-hilton-osaka-umeda",
             "hotel-hankyu-gran-respire-osaka",
             "hotel-intergate-osaka-umeda",
+            "hotel-vischio-osaka",
             "hotel-liber-osaka",
             "the-park-front-hotel-usj",
             "universal-port-vs-vita"
@@ -1184,6 +1185,11 @@
       "card": "벳푸 겨울 날씨와 옷차림 (12·1·2월)",
       "blurb": "1월 평균 6.5℃·아침 2.6℃. 후쿠오카와 비슷, 유후인보다 4℃ 따뜻. 옷차림·눈·교통·숙소",
       "kind": "guide"
+    },
+    "hotel-vischio-osaka": {
+      "card": "호텔 비스키오 오사카 (조식·객실)",
+      "blurb": "JR 오사카역 북쪽 5분. 조식 3,500엔, 140cm 더블부터 4인 트윈까지 10종, 1월 12일 정전 점검",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
