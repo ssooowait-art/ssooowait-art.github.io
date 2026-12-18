@@ -209,7 +209,8 @@
             "suginoi-hotel-beppu",
             "ana-intercontinental-beppu",
             "beppu-jigoku-meguri",
-            "hotel-shiragiku-beppu"
+            "hotel-shiragiku-beppu",
+            "amanek-beppu-yulare"
           ]
         },
         {
@@ -1171,6 +1172,11 @@
     "jr-kyushu-station-hotel-kokura": {
       "card": "JR 규슈 스테이션 호텔 고쿠라 (조식·객실)",
       "blurb": "고쿠라역 직결 294실. 조식 3,300엔, 스탠다드 130cm부터 4인실까지, 주차 1박 1,500엔",
+      "kind": "hotels"
+    },
+    "amanek-beppu-yulare": {
+      "card": "아마넥 벳푸 유라리 (대욕장·인피니티 풀)",
+      "blurb": "벳푸역 동쪽 출구 3분, 191실. 14층 대욕장·옥상 풀, 라운지 음료 무료, 1월 11~16일 휴관",
       "kind": "hotels"
     }
   },
