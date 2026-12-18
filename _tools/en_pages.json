@@ -14,8 +14,8 @@
    "title": "Seoul Hotel Guides by Area and Airport Bus Stop | Hotel Yarr",
    "desc": "Seoul hotel guides by neighborhood, with airport bus stops, subway exits, room and bed sizes and luggage rules taken from each hotel's official pages.",
    "h1": "Seoul hotel guides",
-   "lead": "One neighborhood and one practical question per guide: Myeongdong by airport bus stop, Hongdae by AREX train exit, Seongsu for cafes and pop-ups, Dongdaemun for night shopping.",
-   "body": "<h2>Coming next</h2>\n<p>Hotels near Incheon Airport, and rooms that sleep three or four.</p>"
+   "lead": "One neighborhood and one practical question per guide: Myeongdong by airport bus stop, Hongdae by AREX train exit, Seongsu for cafes and pop-ups, Dongdaemun for night shopping, Incheon Airport for early flights, and family rooms for three or four.",
+   "body": ""
   },
   {
    "id": "busan",
@@ -202,6 +202,66 @@
    "name": "Kent Hotel Gwangalli by Kensington",
    "url": "https://www.kensington.co.kr/hga",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=5215454&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gwangalli"
+  },
+  "sejongfam": {
+   "name": "Sejong Hotel",
+   "url": "https://www.sejong.co.kr/eng/accommodation/quadruple.html",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988675&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-family"
+  },
+  "ntinsadong": {
+   "name": "Nine Tree by Parnas Seoul Insadong",
+   "url": "https://www.ninetreehotels.com/en/insadong/room/family-kids",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=45422158&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-family"
+  },
+  "ntmd1fam": {
+   "name": "Nine Tree by Parnas Seoul Myeongdong I",
+   "url": "https://www.ninetreehotels.com/en/myeongdong1/room/deluxe-family-twin",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988649&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-family"
+  },
+  "shillagwh": {
+   "name": "Shilla Stay Gwanghwamun",
+   "url": "https://www.shillahotels.com/en/shillastay/gwanghwamun/index.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=3638608&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-family"
+  },
+  "lottecitymd": {
+   "name": "Lotte City Hotel Myeongdong",
+   "url": "https://www.lottehotel.com/myeongdong-city/en/rooms",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=3265205&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-family"
+  },
+  "novotelfam": {
+   "name": "Novotel Ambassador Seoul Dongdaemun",
+   "url": "https://www.ambatel.com/novotel/dongdaemun/en/main.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=18055967&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-family"
+  },
+  "darakhyut2": {
+   "name": "Darakhyu Capsule Hotel T2",
+   "url": "https://www.walkerhill.com/darakhyu/t2/en/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=16011964&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-incheon"
+  },
+  "transitt1": {
+   "name": "Incheon Airport Transit Hotel",
+   "url": "https://www.walkerhill.com/transithotel/en/Index.jsp",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=688942&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-incheon"
+  },
+  "grandhyattinc": {
+   "name": "Grand Hyatt Incheon",
+   "url": "https://www.hyatt.com/grand-hyatt/en-US/inche-grand-hyatt-incheon",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988259&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-incheon"
+  },
+  "pcity": {
+   "name": "Paradise City",
+   "url": "https://www.p-city.com/?language=EN",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=7240662&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-incheon"
+  },
+  "bwpicn": {
+   "name": "Best Western Premier Incheon Airport",
+   "url": "https://www.airporthotel.co.kr/en/main",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988274&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-incheon"
+  },
+  "nesticn": {
+   "name": "Nest Hotel",
+   "url": "https://nesthotel.co.kr/english/about/about.asp",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1460411&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-incheon"
   }
  },
  "pages": {
@@ -308,6 +368,32 @@
    "image": "en-gw-bridgenight.jpg",
    "published": "2026-12-16",
    "modified": "2026-12-16"
+  },
+  "incheon-airport-hotels-early-late-flights": {
+   "hub": "seoul",
+   "place": "Incheon Airport, Seoul",
+   "tag": "Seoul",
+   "card": "Incheon Airport hotels for early or late flights",
+   "blurb": "Two hotels inside the terminals and four nearby, with the first shuttle times, day-use blocks and check-in rules.",
+   "title": "6 Incheon Airport Hotels for Early or Late Flights (2026)",
+   "h1": "Hotels at Incheon Airport for early or late flights",
+   "desc": "The first AREX Express from Seoul reaches Incheon at 06:43. Six places to sleep in or near the terminals, compared by first shuttle, day use and check-in.",
+   "image": "en-icn-board.jpg",
+   "published": "2026-12-18",
+   "modified": "2026-12-18"
+  },
+  "seoul-family-rooms-3-4-people": {
+   "hub": "seoul",
+   "place": "Central Seoul",
+   "tag": "Seoul",
+   "card": "Seoul hotels with family rooms for 3 or 4",
+   "blurb": "Six central hotels with quad, bunk-bed and two-double rooms, with bed sizes and the rules on children.",
+   "title": "6 Central Seoul Hotels With Family Rooms for 3-4 (2026)",
+   "h1": "Central Seoul hotels with family rooms for three or four",
+   "desc": "Six hotels in Myeongdong, Insadong, Jongno and Dongdaemun with rooms for three or four: bed sizes, occupancy rules for children, cribs and laundry.",
+   "image": "en-fm-stones.jpg",
+   "published": "2026-12-18",
+   "modified": "2026-12-18"
   }
  }
 }

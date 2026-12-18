@@ -419,5 +419,151 @@
    }
   },
   "caption": "The numbers match the list. The four hotels stand side by side on the beach road, so the points are approximate."
+ },
+ "icn": {
+  "region": {
+   "base": "icn",
+   "stations": {
+    "t1": {
+     "ko": "Airport Terminal 1 Station",
+     "lat": 37.447159,
+     "lon": 126.4527808
+    },
+    "t2": {
+     "ko": "Airport Terminal 2 Station",
+     "lat": 37.4689424,
+     "lon": 126.4334747
+    }
+   },
+   "refs": [
+    "t1"
+   ],
+   "core": [
+    "t1",
+    "t2"
+   ]
+  },
+  "hotels": {
+   "dk2": {
+    "label": "Darakhyu T2",
+    "ko": "Darakhyu T2",
+    "lat": 37.4691609,
+    "lon": 126.4343424
+   },
+   "dk1": {
+    "label": "Darakhyu and Transit Hotel T1",
+    "ko": "Darakhyu and Transit Hotel T1",
+    "lat": 37.4495715,
+    "lon": 126.4521194
+   },
+   "gh": {
+    "label": "Grand Hyatt Incheon",
+    "ko": "Grand Hyatt Incheon",
+    "lat": 37.4406252,
+    "lon": 126.4574944
+   },
+   "pc": {
+    "label": "Paradise City",
+    "ko": "Paradise City",
+    "lat": 37.437017,
+    "lon": 126.4567272
+   },
+   "bw": {
+    "label": "Best Western Premier",
+    "ko": "Best Western Premier",
+    "lat": 37.4383114,
+    "lon": 126.4597029
+   },
+   "ns": {
+    "label": "Nest Hotel",
+    "ko": "Nest Hotel",
+    "lat": 37.4250696,
+    "lon": 126.4282186
+   }
+  },
+  "minspan": 2000,
+  "caption": "Darakhyu has a branch in each terminal, and the Transit Hotel too. The Terminal 1 point marks both. Points are approximate, from OpenStreetMap."
+ },
+ "family": {
+  "region": {
+   "base": "family",
+   "stations": {
+    "md": {
+     "ko": "Myeongdong Station",
+     "lat": 37.5608977,
+     "lon": 126.9863762
+    },
+    "ag": {
+     "ko": "Anguk Station",
+     "lat": 37.5768279,
+     "lon": 126.9861709
+    },
+    "jg": {
+     "ko": "Jonggak Station",
+     "lat": 37.5701745,
+     "lon": 126.9831831
+    },
+    "e1": {
+     "ko": "Euljiro 1-ga Station",
+     "lat": 37.5659494,
+     "lon": 126.9826171
+    },
+    "dh": {
+     "ko": "DDP Station",
+     "lat": 37.5658762,
+     "lon": 127.0081569
+    }
+   },
+   "refs": [
+    "md"
+   ],
+   "core": [
+    "md",
+    "ag",
+    "jg",
+    "e1",
+    "dh"
+   ]
+  },
+  "hotels": {
+   "sj": {
+    "label": "Sejong Hotel",
+    "ko": "Sejong Hotel",
+    "lat": 37.5614065,
+    "lon": 126.9880007
+   },
+   "ni": {
+    "label": "Nine Tree Insadong",
+    "ko": "Nine Tree Insadong",
+    "lat": 37.574545,
+    "lon": 126.9832069
+   },
+   "nm": {
+    "label": "Nine Tree Myeongdong I",
+    "ko": "Nine Tree Myeongdong I",
+    "lat": 37.5615126,
+    "lon": 126.9860783
+   },
+   "ss": {
+    "label": "Shilla Stay Gwanghwamun",
+    "ko": "Shilla Stay Gwanghwamun",
+    "lat": 37.5727196,
+    "lon": 126.9811031
+   },
+   "lc": {
+    "label": "Lotte City Myeongdong",
+    "ko": "Lotte City Myeongdong",
+    "lat": 37.5669379,
+    "lon": 126.9879997
+   },
+   "nv": {
+    "label": "Novotel Dongdaemun",
+    "ko": "Novotel Dongdaemun",
+    "lat": 37.5662957,
+    "lon": 127.0043937
+   }
+  },
+  "minspan": 1500,
+  "caption": "The numbers match the list. DDP Station is Dongdaemun History & Culture Park Station. Points are approximate, from OpenStreetMap."
  }
 }
