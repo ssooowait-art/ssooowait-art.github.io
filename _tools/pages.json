@@ -215,7 +215,8 @@
         {
           "name": "고쿠라(기타큐슈) 호텔",
           "pages": [
-            "kokura-station-hotels"
+            "kokura-station-hotels",
+            "jr-kyushu-station-hotel-kokura"
           ]
         }
       ]
@@ -1165,6 +1166,11 @@
     "hotel-shiragiku-beppu": {
       "card": "호텔 시라기쿠 벳푸 (조식·가이세키)",
       "blurb": "벳푸역 서쪽 출구 약 7분. 대욕장 15:00~1:00·5:00~10:00, 조식 7:00~9:00, 저녁 세 가지 방식",
+      "kind": "hotels"
+    },
+    "jr-kyushu-station-hotel-kokura": {
+      "card": "JR 규슈 스테이션 호텔 고쿠라 (조식·객실)",
+      "blurb": "고쿠라역 직결 294실. 조식 3,300엔, 스탠다드 130cm부터 4인실까지, 주차 1박 1,500엔",
       "kind": "hotels"
     }
   },
