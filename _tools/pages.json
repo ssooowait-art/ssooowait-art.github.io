@@ -210,7 +210,8 @@
             "ana-intercontinental-beppu",
             "beppu-jigoku-meguri",
             "hotel-shiragiku-beppu",
-            "amanek-beppu-yulare"
+            "amanek-beppu-yulare",
+            "beppu-winter-weather"
           ]
         },
         {
@@ -1178,6 +1179,11 @@
       "card": "아마넥 벳푸 유라리 (대욕장·인피니티 풀)",
       "blurb": "벳푸역 동쪽 출구 3분, 191실. 14층 대욕장·옥상 풀, 라운지 음료 무료, 1월 11~16일 휴관",
       "kind": "hotels"
+    },
+    "beppu-winter-weather": {
+      "card": "벳푸 겨울 날씨와 옷차림 (12·1·2월)",
+      "blurb": "1월 평균 6.5℃·아침 2.6℃. 후쿠오카와 비슷, 유후인보다 4℃ 따뜻. 옷차림·눈·교통·숙소",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
