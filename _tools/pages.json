@@ -46,6 +46,7 @@
             "fukuoka-new-year-opening-hours",
             "fukuoka-winter-weather",
             "fukuoka-hatsumode",
+            "fukuoka-january-festivals-2027",
             "fukuoka-winter-illumination",
             "fukuoka-new-year-sale"
           ]
@@ -1227,6 +1228,11 @@
     "kobe-luminarie-2027": {
       "card": "고베 루미나리에 2027 (일정·예약)",
       "blurb": "2027년 1월 29일~2월 7일, 21:30까지. 메리켄 파크 유료 500엔부터, 나머지 무료",
+      "kind": "guide"
+    },
+    "fukuoka-january-festivals-2027": {
+      "card": "후쿠오카 1월 축제 2027 (다마세세리·도카에비스)",
+      "blurb": "1/3 하코자키구 다마세세리, 1/7 다자이후 우소카에·오니스베, 1/8~11 도카에비스",
       "kind": "guide"
     }
   },
