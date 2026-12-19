@@ -253,6 +253,7 @@
             "shinsaibashi-hotels",
             "hotel-nikko-osaka",
             "the-gate-hotel-osaka",
+            "del-style-osaka-shinsaibashi",
             "cross-hotel-osaka",
             "candeo-hotels-osaka-shinsaibashi",
             "swissotel-nankai-osaka",
@@ -1215,6 +1216,11 @@
     "apa-hotel-namba-ekimae-tower": {
       "card": "아파호텔 난바 에키마에 타워 (대욕장·조식)",
       "blurb": "JR 난바역 1분 2,055실. 대욕장 새벽 2시까지, 조식 14시까지 3,190엔부터, 짐보관 당일만",
+      "kind": "hotels"
+    },
+    "del-style-osaka-shinsaibashi": {
+      "card": "델 스타일 오사카 신사이바시 (조식·객실)",
+      "blurb": "신사이바시역 3분 190실. 조식 2,200엔, 전 객실 21㎡ 이상·욕실 분리, 체크인 14시",
       "kind": "hotels"
     }
   },
