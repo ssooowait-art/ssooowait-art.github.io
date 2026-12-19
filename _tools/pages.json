@@ -36,7 +36,8 @@
             "fukuoka-solo-1-night-route",
             "fukuoka-food-3-days-route",
             "fukuoka-beppu-family-route",
-            "fukuoka-new-year-route"
+            "fukuoka-new-year-route",
+            "fukuoka-rainy-day-route"
           ]
         },
         {
@@ -980,6 +981,13 @@
       "ogcard": true,
       "badge": "아이와 2박3일"
     },
+    "fukuoka-rainy-day-route": {
+      "card": "비 오는 날 후쿠오카 하루 루트",
+      "blurb": "역 직결 아시아 미술관, 지붕 있는 상점가로 캐널시티, 텐진 지하상가까지 지하철 630엔",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "비 오는 날 하루"
+    },
     "fukuoka-new-year-route": {
       "card": "후쿠오카 연말연시 2박3일 루트",
       "blurb": "12/31 쇼핑·1/1 하쓰모데·1/2 초매 10시, 1월 1일 문 여는 하카타역 식당가와 쿠시다 신사 앞 숙소",
@@ -1260,6 +1268,7 @@
     "fukuoka-food-3-days-route",
     "fukuoka-beppu-family-route",
     "fukuoka-new-year-route",
+    "fukuoka-rainy-day-route",
     "fukuoka-shopping-guide",
     "hakata-to-yanagawa",
     "fukuoka-sakura-2027",
