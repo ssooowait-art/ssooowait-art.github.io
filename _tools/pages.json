@@ -256,7 +256,8 @@
             "cross-hotel-osaka",
             "candeo-hotels-osaka-shinsaibashi",
             "swissotel-nankai-osaka",
-            "namba-oriental-hotel"
+            "namba-oriental-hotel",
+            "apa-hotel-namba-ekimae-tower"
           ]
         },
         {
@@ -1209,6 +1210,11 @@
     "sanso-kannawaen-beppu": {
       "card": "벳푸 칸나와엔 (조식·대욕장·송영)",
       "blurb": "간나와 온천 50실 료칸. 전 객실 원천 실내탕, 대욕장 23시까지, 벳푸역 무료 송영 예약제",
+      "kind": "hotels"
+    },
+    "apa-hotel-namba-ekimae-tower": {
+      "card": "아파호텔 난바 에키마에 타워 (대욕장·조식)",
+      "blurb": "JR 난바역 1분 2,055실. 대욕장 새벽 2시까지, 조식 14시까지 3,190엔부터, 짐보관 당일만",
       "kind": "hotels"
     }
   },
