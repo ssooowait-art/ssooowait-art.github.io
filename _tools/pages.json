@@ -243,6 +243,7 @@
             "osaka-christmas-market",
             "osaka-winter-weather",
             "osaka-winter-illumination",
+            "kobe-luminarie-2027",
             "osaka-new-year-opening-hours"
           ]
         },
@@ -1222,6 +1223,11 @@
       "card": "델 스타일 오사카 신사이바시 (조식·객실)",
       "blurb": "신사이바시역 3분 190실. 조식 2,200엔, 전 객실 21㎡ 이상·욕실 분리, 체크인 14시",
       "kind": "hotels"
+    },
+    "kobe-luminarie-2027": {
+      "card": "고베 루미나리에 2027 (일정·예약)",
+      "blurb": "2027년 1월 29일~2월 7일, 21:30까지. 메리켄 파크 유료 500엔부터, 나머지 무료",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
