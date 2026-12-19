@@ -212,6 +212,7 @@
             "beppu-jigoku-meguri",
             "hotel-shiragiku-beppu",
             "amanek-beppu-yulare",
+            "sanso-kannawaen-beppu",
             "beppu-winter-weather"
           ]
         },
@@ -1203,6 +1204,11 @@
     "the-gate-hotel-osaka": {
       "card": "더 게이트 호텔 오사카 (라운지·조식)",
       "blurb": "신사이바시역 1번 출구 직결, 2026년 6월 개업 223실. 28층 라운지 음료 무료, 조식 투숙객 4,300엔",
+      "kind": "hotels"
+    },
+    "sanso-kannawaen-beppu": {
+      "card": "벳푸 칸나와엔 (조식·대욕장·송영)",
+      "blurb": "간나와 온천 50실 료칸. 전 객실 원천 실내탕, 대욕장 23시까지, 벳푸역 무료 송영 예약제",
       "kind": "hotels"
     }
   },
