@@ -485,6 +485,9 @@ PAGES = {
     "kamenoi-hotel-beppu": ([(lambda: [("b-kamenoi", "카메노이 호텔 벳푸")],
         dict(region="beppu", frame=("beppu",), lead="벳푸역과 카메노이 호텔 벳푸 위치 지도입니다. 호텔은 역 남동쪽 주오마치에 있습니다."))],
         "위치와 가는 법 <small>JR 벳푸역 걸어서 약 5분</small></h2>\n"),
+    "fraser-residence-nankai-osaka": ([(lambda: [("o-fraser", "프레이저 레지던스 난카이 오사카")],
+        dict(region="namba", frame=("nankai", "metro"), lead="프레이저 레지던스 난카이 오사카와 난바역 주변 지도입니다. 호텔은 난카이 난바역 서쪽 난바나카 교차로 옆에 있습니다."))],
+        "위치와 가는 법 <small>난바역 걸어서 3~5분</small></h2>\n"),
 }
 
 

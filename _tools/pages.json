@@ -263,7 +263,8 @@
             "swissotel-nankai-osaka",
             "namba-oriental-hotel",
             "apa-hotel-namba-ekimae-tower",
-            "hotel-keihan-namba-grande"
+            "hotel-keihan-namba-grande",
+            "fraser-residence-nankai-osaka"
           ]
         },
         {
@@ -1253,6 +1254,11 @@
     "kamenoi-hotel-beppu": {
       "card": "카메노이 호텔 벳푸 (조식·대욕장·가족실)",
       "blurb": "벳푸역 5분 온천 호텔. 조식 2,500엔, 대욕장 밤 12시까지, 4~6인실, 투숙객 주차 무료",
+      "kind": "hotels"
+    },
+    "fraser-residence-nankai-osaka": {
+      "card": "프레이저 레지던스 난카이 오사카 (주방·조식)",
+      "blurb": "난바역 3~5분 114실. 전 객실 주방·세탁건조기, 28㎡ 스튜디오 180cm, 무료 사우나",
       "kind": "hotels"
     }
   },
