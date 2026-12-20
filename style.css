@@ -271,3 +271,8 @@ ul.points li::before{content:"✓ ";color:var(--brand);font-weight:700}
 @media (max-width:640px){.kcard-cta{width:100%;text-align:center}}
 .klook-tip{background:var(--soft);border-radius:10px;padding:10px 14px;font-size:15px}
 .klook-tip span{font-size:12.5px;color:var(--muted)}
+
+/* 2026-12-21: one blank line between paragraphs and between text and photos */
+article p{margin:1.8em 0}
+article figure,article .shots{margin:1.8em 0}
+article li>p,article td p,article .summary p{margin:.75em 0}
