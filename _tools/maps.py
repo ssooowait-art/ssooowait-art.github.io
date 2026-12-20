@@ -482,6 +482,9 @@ PAGES = {
     "hotel-keihan-namba-grande": ([(lambda: [("o-keihan-namba", "호텔 게이한 난바 그란데")],
         dict(region="namba", frame=("nankai", "metro"), lead="호텔 게이한 난바 그란데와 난바역 주변 지도입니다. 호텔은 난카이 난바역 남쪽, 난바파크스 남쪽에 있습니다."))],
         "위치와 가는 법 <small>난카이 난바역 남쪽 개찰구 약 6분</small></h2>\n"),
+    "kamenoi-hotel-beppu": ([(lambda: [("b-kamenoi", "카메노이 호텔 벳푸")],
+        dict(region="beppu", frame=("beppu",), lead="벳푸역과 카메노이 호텔 벳푸 위치 지도입니다. 호텔은 역 남동쪽 주오마치에 있습니다."))],
+        "위치와 가는 법 <small>JR 벳푸역 걸어서 약 5분</small></h2>\n"),
 }
 
 

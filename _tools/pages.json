@@ -215,7 +215,8 @@
             "hotel-shiragiku-beppu",
             "amanek-beppu-yulare",
             "sanso-kannawaen-beppu",
-            "beppu-winter-weather"
+            "beppu-winter-weather",
+            "kamenoi-hotel-beppu"
           ]
         },
         {
@@ -1247,6 +1248,11 @@
     "hotel-keihan-namba-grande": {
       "card": "호텔 게이한 난바 그란데 (조식·객실)",
       "blurb": "난카이 난바역 6분 227실. 조식 2,200엔, 체크아웃 11시, 세탁기·주방 있는 44㎡ 가족실",
+      "kind": "hotels"
+    },
+    "kamenoi-hotel-beppu": {
+      "card": "카메노이 호텔 벳푸 (조식·대욕장·가족실)",
+      "blurb": "벳푸역 5분 온천 호텔. 조식 2,500엔, 대욕장 밤 12시까지, 4~6인실, 투숙객 주차 무료",
       "kind": "hotels"
     }
   },
