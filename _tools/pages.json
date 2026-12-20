@@ -261,7 +261,8 @@
             "candeo-hotels-osaka-shinsaibashi",
             "swissotel-nankai-osaka",
             "namba-oriental-hotel",
-            "apa-hotel-namba-ekimae-tower"
+            "apa-hotel-namba-ekimae-tower",
+            "hotel-keihan-namba-grande"
           ]
         },
         {
@@ -1242,6 +1243,11 @@
       "card": "후쿠오카 1월 축제 2027 (다마세세리·도카에비스)",
       "blurb": "1/3 하코자키구 다마세세리, 1/7 다자이후 우소카에·오니스베, 1/8~11 도카에비스",
       "kind": "guide"
+    },
+    "hotel-keihan-namba-grande": {
+      "card": "호텔 게이한 난바 그란데 (조식·객실)",
+      "blurb": "난카이 난바역 6분 227실. 조식 2,200엔, 체크아웃 11시, 세탁기·주방 있는 44㎡ 가족실",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [

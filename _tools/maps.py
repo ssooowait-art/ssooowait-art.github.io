@@ -479,6 +479,9 @@ PAGES = {
     "fukuoka-sim-wifi": ([(lambda: [], dict(frame=("airport", "hakata", "tenjin"), show=["airport", "higashihie", "hakata", "gion", "nakasu", "tenjin"], lead="무료 와이파이가 있는 후쿠오카공항역·하카타역·텐진역 위치입니다."))], None),
     "osaka-transport-pass": ([(lambda: [], dict(region="osaka", frame=("umeda", "namba", "usj", "tennoji"), show=["umeda", "namba", "usj", "tennoji", "shinsaibashi"], lead="패스를 쓰며 다니는 오사카 시내 주요 역 지도입니다."))], None),
     "kitakyushu-day-trip": ([(lambda: [], dict(region="kyushu", frame=("hakata", "kokura"), show=["hakata", "kokura"], link=[("hakata", "kokura")], minspan=20000, lead="하카타역에서 고쿠라역까지 직선거리로 " + station_gap("hakata", "kokura", "kyushu") + "입니다."))], None),
+    "hotel-keihan-namba-grande": ([(lambda: [("o-keihan-namba", "호텔 게이한 난바 그란데")],
+        dict(region="namba", frame=("nankai", "metro"), lead="호텔 게이한 난바 그란데와 난바역 주변 지도입니다. 호텔은 난카이 난바역 남쪽, 난바파크스 남쪽에 있습니다."))],
+        "위치와 가는 법 <small>난카이 난바역 남쪽 개찰구 약 6분</small></h2>\n"),
 }
 
 
