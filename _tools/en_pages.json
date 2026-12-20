@@ -262,6 +262,41 @@
    "name": "Nest Hotel",
    "url": "https://nesthotel.co.kr/english/about/about.asp",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=1460411&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-incheon"
+  },
+  "ibismdb": {
+   "name": "ibis Styles Ambassador Seoul Myeongdong",
+   "url": "https://www.ambatel.com/ibisstyles/myeongdong/en/offersList.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1613811&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-myeongdong"
+  },
+  "sejongmdb": {
+   "name": "Sejong Hotel",
+   "url": "https://www.sejong.co.kr/eng/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988675&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-myeongdong"
+  },
+  "lottecitymdb": {
+   "name": "Lotte City Hotel Myeongdong",
+   "url": "https://www.lottehotel.com/myeongdong-city/en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=3265205&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-myeongdong"
+  },
+  "ntmd2": {
+   "name": "Nine Tree by Parnas Seoul Myeongdong II",
+   "url": "https://www.ninetreehotels.com/en/myeongdong2",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=6651308&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-myeongdong"
+  },
+  "lottemdl": {
+   "name": "The Grand Lotte Seoul",
+   "url": "https://www.lottehotel.com/seoul-grand/en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988396&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-cityhall"
+  },
+  "westinseoul": {
+   "name": "The Westin Josun Seoul",
+   "url": "https://www.josunhotel.com/hotel/westinSeoul.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988507&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-cityhall"
+  },
+  "lescape": {
+   "name": "L'Escape Hotel",
+   "url": "https://les.josunhotel.com/main.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=19631550&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-cityhall"
   }
  },
  "pages": {
@@ -394,6 +429,32 @@
    "image": "en-fm-stones.jpg",
    "published": "2026-12-18",
    "modified": "2026-12-18"
+  },
+  "myeongdong-budget-hotels-near-station": {
+   "hub": "seoul",
+   "place": "Myeongdong, Seoul",
+   "tag": "Seoul",
+   "card": "Budget hotels in Myeongdong near the station",
+   "blurb": "Four value hotels a few minutes from Myeongdong and Euljiro 3-ga stations, with the lowest official rates we found.",
+   "title": "4 Budget Hotels in Myeongdong Near the Station (2026)",
+   "h1": "Budget hotels in Myeongdong, close to the station",
+   "desc": "Four value hotels near Myeongdong and Euljiro 3-ga stations: official rates from about KRW 124,000, room sizes, check-in times, laundry and luggage storage.",
+   "image": "en-mdb-card.jpg",
+   "published": "2026-12-20",
+   "modified": "2026-12-20"
+  },
+  "myeongdong-city-hall-luxury-hotels": {
+   "hub": "seoul",
+   "place": "Myeongdong and City Hall, Seoul",
+   "tag": "Seoul",
+   "card": "Luxury hotels in Myeongdong and City Hall",
+   "blurb": "The Grand Lotte, the Westin Josun and L'Escape compared: from-prices, pools, lounges and the walk from the subway.",
+   "title": "Luxury Hotels in Myeongdong and City Hall, Seoul (2026)",
+   "h1": "Luxury hotels in Myeongdong and around City Hall",
+   "desc": "The Grand Lotte Seoul, the Westin Josun Seoul and L'Escape compared from their official pages: from-prices, room sizes, pools, lounges and subway exits.",
+   "image": "en-mdl-card.jpg",
+   "published": "2026-12-20",
+   "modified": "2026-12-20"
   }
  }
 }

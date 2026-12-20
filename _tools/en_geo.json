@@ -565,5 +565,133 @@
   },
   "minspan": 1500,
   "caption": "The numbers match the list. DDP Station is Dongdaemun History & Culture Park Station. Points are approximate, from OpenStreetMap."
+ },
+ "mdbudget": {
+  "region": {
+   "base": "myeongdong",
+   "stations": {
+    "md": {
+     "ko": "Myeongdong Station",
+     "lat": 37.5609,
+     "lon": 126.9864
+    },
+    "e3": {
+     "ko": "Euljiro 3-ga Station",
+     "lat": 37.5663,
+     "lon": 126.9918
+    }
+   },
+   "near": [
+    "md",
+    "e3"
+   ],
+   "main": [
+    "md",
+    "e3"
+   ],
+   "core": [
+    "md",
+    "e3"
+   ],
+   "refs": [
+    "md"
+   ]
+  },
+  "hotels": {
+   "ib": {
+    "label": "ibis Styles Myeongdong",
+    "ko": "ibis Styles Myeongdong",
+    "lat": 37.56166,
+    "lon": 126.98925
+   },
+   "sj": {
+    "label": "Sejong Hotel",
+    "ko": "Sejong Hotel",
+    "lat": 37.56141,
+    "lon": 126.988
+   },
+   "lc": {
+    "label": "Lotte City Myeongdong",
+    "ko": "Lotte City Myeongdong",
+    "lat": 37.56694,
+    "lon": 126.988
+   },
+   "n2": {
+    "label": "Nine Tree Myeongdong II",
+    "ko": "Nine Tree Myeongdong II",
+    "lat": 37.56435,
+    "lon": 126.99088
+   }
+  },
+  "caption": "The numbers match the list. Myeongdong Station is on Line 4; Euljiro 3-ga is on Lines 2 and 3."
+ },
+ "mdluxury": {
+  "region": {
+   "base": "myeongdong",
+   "stations": {
+    "e1": {
+     "ko": "Euljiro 1-ga Station",
+     "lat": 37.566,
+     "lon": 126.9826
+    },
+    "ch": {
+     "ko": "City Hall Station",
+     "lat": 37.5651,
+     "lon": 126.9772
+    },
+    "hh": {
+     "ko": "Hoehyeon Station",
+     "lat": 37.5586,
+     "lon": 126.9784
+    },
+    "md": {
+     "ko": "Myeongdong Station",
+     "lat": 37.5609,
+     "lon": 126.9864
+    }
+   },
+   "near": [
+    "e1",
+    "ch",
+    "hh"
+   ],
+   "main": [
+    "e1",
+    "ch",
+    "hh",
+    "md"
+   ],
+   "core": [
+    "e1",
+    "ch",
+    "hh",
+    "md"
+   ],
+   "refs": [
+    "md"
+   ]
+  },
+  "hotels": {
+   "gl": {
+    "label": "The Grand Lotte Seoul",
+    "ko": "The Grand Lotte Seoul",
+    "lat": 37.56523,
+    "lon": 126.98063
+   },
+   "tw": {
+    "label": "The Westin Josun Seoul",
+    "ko": "The Westin Josun Seoul",
+    "lat": 37.56441,
+    "lon": 126.97996
+   },
+   "le": {
+    "label": "L'Escape",
+    "ko": "L'Escape",
+    "lat": 37.56003,
+    "lon": 126.97958
+   }
+  },
+  "caption": "The numbers match the list. Euljiro 1-ga and City Hall are on Line 2 (City Hall also on Line 1); Hoehyeon is on Line 4.",
+  "minspan": 950
  }
 }
