@@ -488,6 +488,9 @@ PAGES = {
     "fraser-residence-nankai-osaka": ([(lambda: [("o-fraser", "프레이저 레지던스 난카이 오사카")],
         dict(region="namba", frame=("nankai", "metro"), lead="프레이저 레지던스 난카이 오사카와 난바역 주변 지도입니다. 호텔은 난카이 난바역 서쪽 난바나카 교차로 옆에 있습니다."))],
         "위치와 가는 법 <small>난바역 걸어서 3~5분</small></h2>\n"),
+    "hotel-royal-classic-osaka": ([(lambda: [("o-royal-classic", "호텔 로열 클래식 오사카")],
+        dict(region="namba", frame=("nankai", "metro"), lead="호텔 로열 클래식 오사카와 난바역 주변 지도입니다. 호텔은 지하철 난바역 12번 출구 바로 위에 있습니다."))],
+        "위치와 가는 법 <small>지하철 난바역 12번 출구 직결</small></h2>\n"),
 }
 
 
