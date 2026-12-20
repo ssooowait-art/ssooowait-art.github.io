@@ -491,6 +491,9 @@ PAGES = {
     "hotel-royal-classic-osaka": ([(lambda: [("o-royal-classic", "호텔 로열 클래식 오사카")],
         dict(region="namba", frame=("nankai", "metro"), lead="호텔 로열 클래식 오사카와 난바역 주변 지도입니다. 호텔은 지하철 난바역 12번 출구 바로 위에 있습니다."))],
         "위치와 가는 법 <small>지하철 난바역 12번 출구 직결</small></h2>\n"),
+    "osaka-toka-ebisu-2027": ([(lambda: [("o-imamiya-ebisu", "이마미야 에비스 신사"), ("o-keihan-namba", "호텔 게이한 난바 그란데")],
+        dict(region="namba", frame=("nankai", "metro"), lead="이마미야 에비스 신사와 난바역 주변 지도입니다. 신사는 난카이 난바역 남쪽, 호텔 게이한 난바 그란데보다 더 남쪽에 있습니다."))],
+        "가는 법 <small>난카이 이마미야에비스역에서 바로</small></h2>\n"),
 }
 
 

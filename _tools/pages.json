@@ -247,7 +247,8 @@
             "osaka-winter-weather",
             "osaka-winter-illumination",
             "kobe-luminarie-2027",
-            "osaka-new-year-opening-hours"
+            "osaka-new-year-opening-hours",
+            "osaka-toka-ebisu-2027"
           ]
         },
         {
@@ -1266,6 +1267,11 @@
       "card": "호텔 로열 클래식 오사카 (조식·객실)",
       "blurb": "난바역 12번 출구 직결 150실. 조식 4,500엔, 객실 25.6㎡부터 더블 180cm, 체크아웃 12시",
       "kind": "hotels"
+    },
+    "osaka-toka-ebisu-2027": {
+      "card": "오사카 1월 축제 2027 (도카에비스·돈도야키)",
+      "blurb": "이마미야 에비스 도카에비스 1월 9~11일, 호에카고 1월 9일, 시텐노지 돈도야키 1월 14일",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [

@@ -1091,6 +1091,11 @@
    "lat": 34.6617,
    "lon": 135.5021,
    "src": "OpenStreetMap"
+  },
+  "o-imamiya-ebisu": {
+   "lat": 34.65528,
+   "lon": 135.50235,
+   "src": "OpenStreetMap"
   }
  }
 }
