@@ -37,7 +37,8 @@
             "fukuoka-food-3-days-route",
             "fukuoka-beppu-family-route",
             "fukuoka-new-year-route",
-            "fukuoka-rainy-day-route"
+            "fukuoka-rainy-day-route",
+            "fukuoka-shopping-route"
           ]
         },
         {
@@ -986,6 +987,13 @@
       "ogcard": true,
       "badge": "아이와 2박3일"
     },
+    "fukuoka-shopping-route": {
+      "card": "후쿠오카 1박2일 쇼핑 루트",
+      "blurb": "첫날 텐진 백화점·지하상가, 둘째 날 직행버스 50분 도스 아울렛과 하카타역, 교통비 2,730엔",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "쇼핑 1박2일"
+    },
     "fukuoka-rainy-day-route": {
       "card": "비 오는 날 후쿠오카 하루 루트",
       "blurb": "역 직결 아시아 미술관, 지붕 있는 상점가로 캐널시티, 텐진 지하상가까지 지하철 630엔",
@@ -1299,6 +1307,7 @@
     "fukuoka-beppu-family-route",
     "fukuoka-new-year-route",
     "fukuoka-rainy-day-route",
+    "fukuoka-shopping-route",
     "fukuoka-shopping-guide",
     "hakata-to-yanagawa",
     "fukuoka-sakura-2027",
