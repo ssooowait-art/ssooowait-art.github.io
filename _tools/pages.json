@@ -50,7 +50,8 @@
             "fukuoka-hatsumode",
             "fukuoka-january-festivals-2027",
             "fukuoka-winter-illumination",
-            "fukuoka-new-year-sale"
+            "fukuoka-new-year-sale",
+            "huis-ten-bosch-illumination-2027"
           ]
         },
         {
@@ -1298,6 +1299,11 @@
       "card": "서튼 호텔 하카타 시티: 객실·조식·주차",
       "blurb": "하카타구치 5~7분, 15.1㎡~, 트윈 123cm×2, 6인 패밀리 스위트, 조식 6:30~9:00",
       "kind": "hotels"
+    },
+    "huis-ten-bosch-illumination-2027": {
+      "card": "하우스텐보스 일루미네이션 2026~2027",
+      "blurb": "2월 25일까지, 1월 12~15일 휴원, 애프터3 5,900엔~, 하카타에서 특급 1시간 45분, 근처 호텔",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
