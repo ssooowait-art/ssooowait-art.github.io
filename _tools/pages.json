@@ -70,7 +70,8 @@
             "fukuoka-nakasu-canal-city-hotels",
             "hakata-gion-hotels",
             "mitsui-garden-hotel-fukuoka-gion",
-            "daiwa-roynet-hakata-gion"
+            "daiwa-roynet-hakata-gion",
+            "dormy-inn-hakata-gion"
           ]
         },
         {
@@ -1285,6 +1286,11 @@
     "koko-hotel-hakata-shinkansenguchi": {
       "card": "KOKO 호텔 하카타 신칸센구치(옛 윙 인터내셔널)",
       "blurb": "치쿠시구치 4분, 12㎡ 140cm, 무료 간단 조식, 남녀 대욕장 새벽 1시까지",
+      "kind": "hotels"
+    },
+    "dormy-inn-hakata-gion": {
+      "card": "도미인 하카타 기온: 온천·조식·야식 라멘",
+      "blurb": "기온역 1분, 천연온천 대욕장·사우나, 조식 2,500엔, 4인 화양실 27.5㎡",
       "kind": "hotels"
     }
   },
