@@ -73,7 +73,8 @@
             "hakata-gion-hotels",
             "mitsui-garden-hotel-fukuoka-gion",
             "daiwa-roynet-hakata-gion",
-            "dormy-inn-hakata-gion"
+            "dormy-inn-hakata-gion",
+            "hotel-new-otani-hakata"
           ]
         },
         {
@@ -1304,6 +1305,11 @@
       "card": "하우스텐보스 일루미네이션 2026~2027",
       "blurb": "2월 25일까지, 1월 12~15일 휴원, 애프터3 5,900엔~, 하카타에서 특급 1시간 45분, 근처 호텔",
       "kind": "guide"
+    },
+    "hotel-new-otani-hakata": {
+      "card": "호텔 뉴오타니 하카타: 객실·조식·주차",
+      "blurb": "와타나베도리역 1분, 객실 26.5㎡·더블 180cm, 조식 뷔페 3,900엔, 주차 1,500엔, 1월 휴무일",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [

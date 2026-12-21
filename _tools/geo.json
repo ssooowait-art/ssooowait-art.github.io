@@ -757,6 +757,11 @@
    "lon": 130.416626,
    "src": "address 博多区博多駅前3-4-8 via GSI address search"
   },
+  "newotani-hakata": {
+   "lat": 33.583111,
+   "lon": 130.40657,
+   "src": "address 中央区渡辺通1-1-2 via GSI address search"
+  },
   "daiwa-gion": {
    "lat": 33.5934,
    "lon": 130.41371,
