@@ -752,6 +752,11 @@
    "lon": 130.41304,
    "src": "address 博多区冷泉町1-12 via GSI address search"
   },
+  "sutton-hakata-city": {
+   "lat": 33.586514,
+   "lon": 130.416626,
+   "src": "address 博多区博多駅前3-4-8 via GSI address search"
+  },
   "daiwa-gion": {
    "lat": 33.5934,
    "lon": 130.41371,

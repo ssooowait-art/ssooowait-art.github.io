@@ -60,7 +60,8 @@
             "hakata-station-chikushiguchi-hotels",
             "hotel-forza-hakata-chikushiguchi-1-vs-2",
             "hotel-forza-hakata-chikushiguchi-2",
-            "koko-hotel-hakata-shinkansenguchi"
+            "koko-hotel-hakata-shinkansenguchi",
+            "sutton-hotel-hakata-city"
           ]
         },
         {
@@ -1291,6 +1292,11 @@
     "dormy-inn-hakata-gion": {
       "card": "도미인 하카타 기온: 온천·조식·야식 라멘",
       "blurb": "기온역 1분, 천연온천 대욕장·사우나, 조식 2,500엔, 4인 화양실 27.5㎡",
+      "kind": "hotels"
+    },
+    "sutton-hotel-hakata-city": {
+      "card": "서튼 호텔 하카타 시티: 객실·조식·주차",
+      "blurb": "하카타구치 5~7분, 15.1㎡~, 트윈 123cm×2, 6인 패밀리 스위트, 조식 6:30~9:00",
       "kind": "hotels"
     }
   },
