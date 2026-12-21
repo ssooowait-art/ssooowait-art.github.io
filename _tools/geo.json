@@ -742,6 +742,11 @@
    "lon": 130.41304,
    "src": "address 博多区祇園町6-18 via GSI address search"
   },
+  "koko-hakata-shinkansenguchi": {
+   "lat": 33.590225,
+   "lon": 130.424561,
+   "src": "address 博多区博多駅東1-17-17 via GSI address search"
+  },
   "daiwa-gion": {
    "lat": 33.5934,
    "lon": 130.41371,

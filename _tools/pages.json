@@ -59,7 +59,8 @@
             "hakata-station-hakataguchi-hotels",
             "hakata-station-chikushiguchi-hotels",
             "hotel-forza-hakata-chikushiguchi-1-vs-2",
-            "hotel-forza-hakata-chikushiguchi-2"
+            "hotel-forza-hakata-chikushiguchi-2",
+            "koko-hotel-hakata-shinkansenguchi"
           ]
         },
         {
@@ -1280,6 +1281,11 @@
       "card": "오사카 1월 축제 2027 (도카에비스·돈도야키)",
       "blurb": "이마미야 에비스 도카에비스 1월 9~11일, 호에카고 1월 9일, 시텐노지 돈도야키 1월 14일",
       "kind": "guide"
+    },
+    "koko-hotel-hakata-shinkansenguchi": {
+      "card": "KOKO 호텔 하카타 신칸센구치(옛 윙 인터내셔널)",
+      "blurb": "치쿠시구치 4분, 12㎡ 140cm, 무료 간단 조식, 남녀 대욕장 새벽 1시까지",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
