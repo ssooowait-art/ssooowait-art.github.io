@@ -693,5 +693,108 @@
   },
   "caption": "The numbers match the list. Euljiro 1-ga and City Hall are on Line 2 (City Hall also on Line 1); Hoehyeon is on Line 4.",
   "minspan": 950
+ },
+ "hbudget": {
+  "region": {
+   "base": "haeundae",
+   "stations": {
+    "hs": {
+     "ko": "Haeundae Station",
+     "lat": 35.1636,
+     "lon": 129.1588
+    }
+   },
+   "refs": [
+    "hs"
+   ],
+   "core": [
+    "hs"
+   ]
+  },
+  "hotels": {
+   "ty": {
+    "label": "Toyoko Inn Haeundae No.2",
+    "ko": "Toyoko Inn Haeundae No.2",
+    "lat": 35.1594,
+    "lon": 129.1586
+   },
+   "l7b": {
+    "label": "L7 Haeundae",
+    "ko": "L7 Haeundae",
+    "lat": 35.1601581,
+    "lon": 129.159975
+   },
+   "ssb": {
+    "label": "Shilla Stay Haeundae",
+    "ko": "Shilla Stay Haeundae",
+    "lat": 35.1597964,
+    "lon": 129.1587338
+   },
+   "fxb": {
+    "label": "Felix by STX",
+    "ko": "Felix by STX",
+    "lat": 35.1629764,
+    "lon": 129.1584423
+   }
+  },
+  "caption": "The numbers match the list. Haeundae Station is on Line 2; the beach runs along the blue area at the bottom. The Toyoko Inn pin is approximate."
+ },
+ "hluxury": {
+  "region": {
+   "base": "haeundae",
+   "stations": {
+    "hs": {
+     "ko": "Haeundae Station",
+     "lat": 35.1636,
+     "lon": 129.1588
+    },
+    "jd": {
+     "ko": "Jung Station",
+     "lat": 35.1665,
+     "lon": 129.1676
+    },
+    "db": {
+     "ko": "Dongbaek Station",
+     "lat": 35.16125,
+     "lon": 129.14809
+    }
+   },
+   "refs": [
+    "hs"
+   ],
+   "core": [
+    "hs",
+    "jd",
+    "db"
+   ]
+  },
+  "hotels": {
+   "sg": {
+    "label": "SIGNIEL BUSAN",
+    "ko": "SIGNIEL BUSAN",
+    "lat": 35.1598007,
+    "lon": 129.169609
+   },
+   "gjl": {
+    "label": "Grand Josun Busan",
+    "ko": "Grand Josun Busan",
+    "lat": 35.1601506,
+    "lon": 129.1632158
+   },
+   "pdl": {
+    "label": "Paradise Hotel Busan",
+    "ko": "Paradise Hotel Busan",
+    "lat": 35.1602041,
+    "lon": 129.1652071
+   },
+   "wj": {
+    "label": "The Westin Josun Busan",
+    "ko": "The Westin Josun Busan",
+    "lat": 35.1559,
+    "lon": 129.1522
+   }
+  },
+  "caption": "The numbers match the list. Haeundae, Jung and Dongbaek stations are on Line 2. The Westin pin is approximate.",
+  "minspan": 1300
  }
 }

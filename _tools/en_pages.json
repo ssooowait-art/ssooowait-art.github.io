@@ -297,6 +297,21 @@
    "name": "L'Escape Hotel",
    "url": "https://les.josunhotel.com/main.do",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=19631550&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-cityhall"
+  },
+  "toyokohd2": {
+   "name": "Toyoko Inn Busan Haeundae No.2",
+   "url": "https://www.toyoko-inn.com/eng/search/detail/00256/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=4604704&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-haeundae"
+  },
+  "signielbs": {
+   "name": "SIGNIEL BUSAN",
+   "url": "https://www.lottehotel.com/busan-signiel/en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=61927965&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-haeundae"
+  },
+  "westinbs": {
+   "name": "The Westin Josun Busan",
+   "url": "https://www.marriott.com/en-us/hotels/puswi-the-westin-josun-busan/overview/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=992194&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-haeundae"
   }
  },
  "pages": {
@@ -455,6 +470,32 @@
    "image": "en-mdl-card.jpg",
    "published": "2026-12-20",
    "modified": "2026-12-20"
+  },
+  "haeundae-budget-hotels": {
+   "hub": "busan",
+   "place": "Haeundae, Busan",
+   "tag": "Busan",
+   "card": "Budget hotels in Haeundae",
+   "blurb": "Four value hotels between Haeundae Station and the beach, from KRW 82,000 with breakfast, with official rates and pool rules.",
+   "title": "4 Budget Hotels in Haeundae, Busan (2026)",
+   "h1": "Budget hotels in Haeundae, near the beach and the subway",
+   "desc": "Four value hotels in Haeundae, Busan, from their official websites: rates from KRW 82,000 with breakfast, room sizes, check-out times, a winter rooftop pool and laundry.",
+   "image": "en-hb-card.jpg",
+   "published": "2026-12-21",
+   "modified": "2026-12-21"
+  },
+  "haeundae-luxury-beachfront-hotels": {
+   "hub": "busan",
+   "place": "Haeundae, Busan",
+   "tag": "Busan",
+   "card": "Luxury beachfront hotels in Haeundae",
+   "blurb": "Signiel, Grand Josun, Paradise and the Westin Josun compared: from-prices, room sizes, winter pools and checkout times.",
+   "title": "Luxury Beachfront Hotels in Haeundae, Busan (2026)",
+   "h1": "Luxury beachfront hotels in Haeundae",
+   "desc": "Signiel Busan, Grand Josun, Paradise Hotel Busan and the Westin Josun compared from their official pages: from-prices, room sizes, heated outdoor pools, spa fees and checkout times.",
+   "image": "en-hl-card.jpg",
+   "published": "2026-12-21",
+   "modified": "2026-12-21"
   }
  }
 }
