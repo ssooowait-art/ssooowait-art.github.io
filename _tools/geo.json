@@ -1131,6 +1131,11 @@
    "lat": 33.58982,
    "lon": 130.40468,
    "src": "ilpalazzo.jp 공식 지도"
+  },
+  "f-with-the-style": {
+   "lat": 33.58554,
+   "lon": 130.41947,
+   "src": "withthestyle.com 공식 지도"
   }
  }
 }

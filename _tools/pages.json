@@ -64,7 +64,8 @@
             "hotel-forza-hakata-chikushiguchi-2",
             "koko-hotel-hakata-shinkansenguchi",
             "hakata-green-hotel",
-            "sutton-hotel-hakata-city"
+            "sutton-hotel-hakata-city",
+            "with-the-style-fukuoka"
           ]
         },
         {
@@ -1341,6 +1342,11 @@
     "hotel-il-palazzo-fukuoka": {
       "card": "호텔 일 팔라조: 조식·라운지·객실",
       "blurb": "나카스 야타이 1분, 27㎡ 퀸 160cm부터, 조식·17시 라운지 투숙객 무료, 체크인 16시",
+      "kind": "hotels"
+    },
+    "with-the-style-fukuoka": {
+      "card": "위드 더 스타일 후쿠오카",
+      "blurb": "16실 올인클루시브, 조식·라운지·사우나 포함, 체크인 16시·체크아웃 14시, 1/18~19 휴관",
       "kind": "hotels"
     }
   },
