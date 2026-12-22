@@ -1116,6 +1116,16 @@
    "lat": 34.65528,
    "lon": 135.50235,
    "src": "OpenStreetMap"
+  },
+  "f-hakata-green-1": {
+   "lat": 33.5918131,
+   "lon": 130.4221291,
+   "src": "OpenStreetMap"
+  },
+  "f-hakata-green-annex": {
+   "lat": 33.5913113,
+   "lon": 130.4221653,
+   "src": "OpenStreetMap"
   }
  }
 }

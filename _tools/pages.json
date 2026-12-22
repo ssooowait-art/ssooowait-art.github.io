@@ -63,6 +63,7 @@
             "hotel-forza-hakata-chikushiguchi-1-vs-2",
             "hotel-forza-hakata-chikushiguchi-2",
             "koko-hotel-hakata-shinkansenguchi",
+            "hakata-green-hotel",
             "sutton-hotel-hakata-city"
           ]
         },
@@ -1323,6 +1324,11 @@
     "apa-hotel-osaka-umeda-eki-tower": {
       "card": "아파호텔 오사카 우메다역 타워",
       "blurb": "히가시우메다역 3분, 객실 11㎡부터, 대욕장·노천탕, 조식 6:30~14:00, 주차 3,000엔",
+      "kind": "hotels"
+    },
+    "hakata-green-hotel": {
+      "card": "하카타 그린 호텔 1호관 vs 아넥스",
+      "blurb": "지쿠시구치 1분, 체크인 13시·체크아웃 12시, 조식 2,200엔, 싱글 13㎡/15.3㎡",
       "kind": "hotels"
     }
   },
