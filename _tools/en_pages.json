@@ -312,6 +312,26 @@
    "name": "The Westin Josun Busan",
    "url": "https://www.marriott.com/en-us/hotels/puswi-the-westin-josun-busan/overview/",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=992194&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-haeundae"
+  },
+  "shillamapo": {
+   "name": "Shilla Stay Mapo",
+   "url": "https://www.shillahotels.com/en/shillastay/mapo/index.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=2600709&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-hongdae"
+  },
+  "conrad": {
+   "name": "Conrad Seoul",
+   "url": "https://www.hilton.com/en/hotels/selcici-conrad-seoul/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1465780&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-yeouido"
+  },
+  "fairmont": {
+   "name": "Fairmont Ambassador Seoul",
+   "url": "https://www.ambatel.com/fairmont/seoul/en/main.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=68168684&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-yeouido"
+  },
+  "kensingtonyd": {
+   "name": "Kensington Hotel Yeouido",
+   "url": "https://www.kensington.co.kr/hyd",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988663&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-yeouido"
   }
  },
  "pages": {
@@ -496,6 +516,32 @@
    "image": "en-hl-card.jpg",
    "published": "2026-12-21",
    "modified": "2026-12-21"
+  },
+  "hongdae-budget-hotels": {
+   "hub": "seoul",
+   "place": "Hongdae, Seoul",
+   "tag": "Seoul",
+   "card": "Budget hotels in Hongdae",
+   "blurb": "Official rates for five hotels in and near Hongdae: one under KRW 150,000, one with free breakfast, and what the central chain hotels charge.",
+   "title": "Budget Hotels in Hongdae, Seoul: Official Rates (2026)",
+   "h1": "Budget hotels in Hongdae: what KRW 150,000 gets you",
+   "desc": "Five hotels in and near Hongdae compared from their official websites: Shilla Stay Mapo from KRW 139,590, Holiday Inn Express with free breakfast, and Mercure, Amanti and L7 rates.",
+   "image": "en-hgb-card.jpg",
+   "published": "2026-12-22",
+   "modified": "2026-12-22"
+  },
+  "yeouido-luxury-han-river-hotels": {
+   "hub": "seoul",
+   "place": "Yeouido, Seoul",
+   "tag": "Seoul",
+   "card": "Luxury hotels in Yeouido",
+   "blurb": "Conrad, Fairmont and Kensington compared: official rates, river-view rooms, indoor pools, lounges and check-in times.",
+   "title": "Luxury Hotels in Yeouido, Seoul, with Han River Views (2026)",
+   "h1": "Luxury hotels in Yeouido, by the Han River",
+   "desc": "Conrad Seoul, Fairmont Ambassador Seoul and Kensington Hotel Yeouido compared from their official websites: rates, river-view rooms, indoor pools, executive lounges and check-in times.",
+   "image": "en-ydl-card.jpg",
+   "published": "2026-12-22",
+   "modified": "2026-12-22"
   }
  }
 }

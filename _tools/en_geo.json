@@ -796,5 +796,102 @@
   },
   "caption": "The numbers match the list. Haeundae, Jung and Dongbaek stations are on Line 2. The Westin pin is approximate.",
   "minspan": 1300
+ },
+ "hgbudget": {
+  "region": {
+   "base": "hongdae",
+   "stations": {
+    "hk": {
+     "ko": "Hongik Univ. Station",
+     "lat": 37.5572,
+     "lon": 126.9245
+    }
+   },
+   "refs": [
+    "hk"
+   ],
+   "core": [
+    "hk"
+   ]
+  },
+  "hotels": {
+   "hie2": {
+    "label": "Holiday Inn Express Hongdae",
+    "ko": "Holiday Inn Express Hongdae",
+    "lat": 37.55786,
+    "lon": 126.9264
+   },
+   "mch2": {
+    "label": "Mercure Hongdae",
+    "ko": "Mercure Hongdae",
+    "lat": 37.55525,
+    "lon": 126.9224
+   },
+   "amt2": {
+    "label": "Amanti Hotel Seoul",
+    "ko": "Amanti Hotel Seoul",
+    "lat": 37.55714,
+    "lon": 126.9187
+   },
+   "l7d2": {
+    "label": "L7 Hongdae",
+    "ko": "L7 Hongdae",
+    "lat": 37.55574,
+    "lon": 126.92163
+   }
+  },
+  "caption": "Numbers follow the order of the hotels in the guide that are in Hongdae. Shilla Stay Mapo is off the map, one AREX stop east at Gongdeok Station."
+ },
+ "ydluxury": {
+  "region": {
+   "base": "yeouido",
+   "stations": {
+    "yd": {
+     "ko": "Yeouido Station",
+     "lat": 37.5212,
+     "lon": 126.9245
+    },
+    "yn": {
+     "ko": "Yeouinaru Station",
+     "lat": 37.5274,
+     "lon": 126.9318
+    },
+    "na": {
+     "ko": "National Assembly Station",
+     "lat": 37.5282,
+     "lon": 126.9178
+    }
+   },
+   "refs": [
+    "yd"
+   ],
+   "core": [
+    "yd",
+    "yn",
+    "na"
+   ]
+  },
+  "hotels": {
+   "cr": {
+    "label": "Conrad Seoul",
+    "ko": "Conrad Seoul",
+    "lat": 37.525389,
+    "lon": 126.926633
+   },
+   "fm": {
+    "label": "Fairmont Ambassador Seoul",
+    "ko": "Fairmont Ambassador Seoul",
+    "lat": 37.525161,
+    "lon": 126.929025
+   },
+   "ks": {
+    "label": "Kensington Hotel Yeouido",
+    "ko": "Kensington Hotel Yeouido",
+    "lat": 37.530296,
+    "lon": 126.921952
+   }
+  },
+  "caption": "The numbers match the list. Yeouido Station is on Lines 5 and 9, Yeouinaru on Line 5 and National Assembly on Line 9. The Han River is at the top right.",
+  "minspan": 1300
  }
 }
