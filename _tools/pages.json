@@ -76,7 +76,8 @@
             "mitsui-garden-hotel-fukuoka-gion",
             "daiwa-roynet-hakata-gion",
             "dormy-inn-hakata-gion",
-            "hotel-new-otani-hakata"
+            "hotel-new-otani-hakata",
+            "hotel-il-palazzo-fukuoka"
           ]
         },
         {
@@ -1336,6 +1337,11 @@
       "card": "나가사키 겨울 날씨·랜턴 페스티벌 2027",
       "blurb": "1월 최고 10.7℃·최저 4.0℃, 눈은 거의 안 쌓임. 랜턴 페스티벌 2/5~2/21, 점등 17~22시",
       "kind": "guide"
+    },
+    "hotel-il-palazzo-fukuoka": {
+      "card": "호텔 일 팔라조: 조식·라운지·객실",
+      "blurb": "나카스 야타이 1분, 27㎡ 퀸 160cm부터, 조식·17시 라운지 투숙객 무료, 체크인 16시",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [

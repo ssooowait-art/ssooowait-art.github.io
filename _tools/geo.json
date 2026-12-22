@@ -1126,6 +1126,11 @@
    "lat": 33.5913113,
    "lon": 130.4221653,
    "src": "OpenStreetMap"
+  },
+  "f-il-palazzo": {
+   "lat": 33.58982,
+   "lon": 130.40468,
+   "src": "ilpalazzo.jp 공식 지도"
   }
  }
 }
