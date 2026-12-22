@@ -343,6 +343,7 @@
           "name": "최신 뉴스",
           "sort": "newest",
           "pages": [
+            "news-jejuair-fuel-surcharge-jan",
             "news-aerok-power-bank-2027",
             "news-jr-west-timetable-march",
             "news-luna-azul-night-train",
@@ -1348,6 +1349,13 @@
       "card": "위드 더 스타일 후쿠오카",
       "blurb": "16실 올인클루시브, 조식·라운지·사우나 포함, 체크인 16시·체크아웃 14시, 1/18~19 휴관",
       "kind": "hotels"
+    },
+    "news-jejuair-fuel-surcharge-jan": {
+      "card": "제주항공 1월 유류할증료 일본 노선 인하",
+      "blurb": "2027년 1월 발권분부터 후쿠오카 등 편도 USD 40→27, 도쿄·오사카(인천발) 51→34",
+      "kind": "news",
+      "ogcard": true,
+      "badge": "1월 유류할증료 인하"
     }
   },
   "usimsa_pages": [
