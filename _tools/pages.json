@@ -295,6 +295,7 @@
             "canopy-by-hilton-osaka-umeda",
             "hotel-hankyu-gran-respire-osaka",
             "hotel-intergate-osaka-umeda",
+            "apa-hotel-osaka-umeda-eki-tower",
             "hotel-vischio-osaka",
             "hotel-liber-osaka",
             "the-park-front-hotel-usj",
@@ -1317,6 +1318,11 @@
     "hotel-new-otani-hakata": {
       "card": "호텔 뉴오타니 하카타: 객실·조식·주차",
       "blurb": "와타나베도리역 1분, 객실 26.5㎡·더블 180cm, 조식 뷔페 3,900엔, 주차 1,500엔, 1월 휴무일",
+      "kind": "hotels"
+    },
+    "apa-hotel-osaka-umeda-eki-tower": {
+      "card": "아파호텔 오사카 우메다역 타워",
+      "blurb": "히가시우메다역 3분, 객실 11㎡부터, 대욕장·노천탕, 조식 6:30~14:00, 주차 3,000엔",
       "kind": "hotels"
     }
   },
