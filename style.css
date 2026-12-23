@@ -326,7 +326,7 @@ main>h2 small{font-size:.7em;color:var(--muted);font-weight:700;margin-left:6px}
 .hl{position:relative;display:inline-block;color:var(--ink);isolation:isolate}
 .hl::after{content:"";position:absolute;left:-6px;right:-6px;bottom:.12em;height:.98em;background:var(--lime);border-radius:8px;z-index:-1;transform-origin:left;animation:yarr-swipe .5s .25s cubic-bezier(.2,.8,.2,1) both}
 .hero.yarr .psearch{border-color:transparent;box-shadow:0 6px 18px rgba(0,0,0,.18)}
-.hero.yarr .catnav a{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);color:#fff}
+.hero.yarr .catnav a{background:#30322b;border-color:#54564d;color:#fff}
 .hero.yarr .catnav a:hover{background:#fff;color:var(--ink);border-color:#fff}
 .hero.yarr .catnav a:first-child{background:var(--lime);border-color:var(--lime);color:var(--ink)}
 .live[hidden]{display:none}
