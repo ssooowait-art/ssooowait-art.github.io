@@ -28,7 +28,7 @@ CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
 SITE = CFG["site"]
 URL = SITE["url"]
 NAME = SITE["name"]
-CSS_VER = "18"
+CSS_VER = "19"
 TODAY = datetime.date.today().isoformat()
 GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 NAVER_VERIFY = ('<meta name="naver-site-verification" content="6a9e6e4375dc405a54ae610f2441c76fa3ed1915" />\n'
@@ -125,7 +125,7 @@ def footer_html():
 
 HEAD_EXTRAS = [
     ('rel="icon"', '<link rel="icon" href="/favicon.svg" type="image/svg+xml">'),
-    ('name="theme-color"', '<meta name="theme-color" content="#0b5d6b">'),
+    ('name="theme-color"', '<meta name="theme-color" content="#131313">'),
     ('name="robots"', '<meta name="robots" content="max-image-preview:large">'),
     ('type="application/rss+xml"', f'<link rel="alternate" type="application/rss+xml" title="{esc(NAME)}" href="/feed.xml">'),
 ]
@@ -456,7 +456,7 @@ def page(title, desc, canonical, body, graph, og_image=None, extra_head="", noin
 <meta property="og:image" content="{og_img}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#0b5d6b">
+<meta name="theme-color" content="#131313">
 {robots}
 <link rel="alternate" type="application/rss+xml" title="{esc(NAME)}" href="/feed.xml">
 <link rel="stylesheet" href="/style.css?v={CSS_VER}">

@@ -10,7 +10,7 @@ import pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FONTS = [r"C:\Windows\Fonts\malgunbd.ttf", "/System/Library/Fonts/AppleSDGothicNeo.ttc",
          "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc", "/usr/share/fonts/truetype/nanum/NanumGothicBold.ttf"]
-BRAND, BRAND_DARK, ACCENT, PAPER = (11, 93, 107), (8, 70, 82), (255, 179, 122), (251, 250, 247)
+BRAND, BRAND_DARK, ACCENT, PAPER = (19, 19, 19), (38, 40, 32), (200, 241, 53), (250, 250, 246)
 
 
 def _font(size):
@@ -58,7 +58,7 @@ def og_card(key, title, label, site_name, tagline):
         return None
     from PIL import Image, ImageDraw
     out = ROOT / "images" / "og" / f"{key}.png"
-    if _stale(out, "v2|" + title + "|" + label + "|" + site_name + "|" + tagline):
+    if _stale(out, "v3|" + title + "|" + label + "|" + site_name + "|" + tagline):
         im = Image.new("RGB", (1200, 630), BRAND)
         d = ImageDraw.Draw(im)
         d.rectangle([0, 0, 1200, 14], fill=ACCENT)
@@ -85,7 +85,7 @@ def og_card(key, title, label, site_name, tagline):
         d.ellipse([x + 12, 528, x + 22, 538], fill=ACCENT)
         d.text((x + 62, 518), site_name, font=_font(34), fill=PAPER)
         fs = _font(26)
-        d.text((x + 62 + d.textlength(site_name, font=_font(34)) + 20, 526), "· " + tagline, font=fs, fill=(196, 226, 231))
+        d.text((x + 62 + d.textlength(site_name, font=_font(34)) + 20, 526), "· " + tagline, font=fs, fill=(207, 207, 200))
         out.parent.mkdir(parents=True, exist_ok=True)
         im.save(out, "PNG", optimize=True)
     return f"/images/og/{out.name}"
@@ -98,7 +98,7 @@ def badge_thumb(key, badge):
         return None
     from PIL import Image, ImageDraw
     out = ROOT / "images" / "thumb" / f"badge-{key}.png"
-    if _stale(out, "v2|" + badge):
+    if _stale(out, "v3|" + badge):
         im = Image.new("RGB", (480, 270), BRAND)
         d = ImageDraw.Draw(im)
         d.ellipse([300, 120, 600, 420], fill=BRAND_DARK)

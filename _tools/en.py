@@ -89,7 +89,7 @@ def _page(b, path, title, desc, body, graph, og_image, og_type="website"):
 <meta property="og:image" content="{og_image}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#0b5d6b">
+<meta name="theme-color" content="#131313">
 <meta name="robots" content="max-image-preview:large">
 <link rel="stylesheet" href="/style.css?v={b.CSS_VER}">
 <link rel="stylesheet" href="/en/en.css?v={CSS_VER}">
