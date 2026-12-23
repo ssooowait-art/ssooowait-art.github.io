@@ -19,6 +19,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import mosaic
 import og  # noqa: E402
 import en  # noqa: E402  (English section, /en/)
 
@@ -27,7 +28,7 @@ CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
 SITE = CFG["site"]
 URL = SITE["url"]
 NAME = SITE["name"]
-CSS_VER = "17"
+CSS_VER = "18"
 TODAY = datetime.date.today().isoformat()
 GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 NAVER_VERIFY = ('<meta name="naver-site-verification" content="6a9e6e4375dc405a54ae610f2441c76fa3ed1915" />\n'
@@ -105,7 +106,7 @@ def header_html():
     return (
         '<a class="skip" href="#main">본문으로 건너뛰기</a><header class="site"><div class="wrap">'
         f'<a class="brand" href="/">{esc(NAME)}</a>'
-        f'<nav aria-label="주요 메뉴">{links}<a href="/about/">소개</a></nav>'
+        f'<nav aria-label="주요 메뉴"><a href="/latest/">최신 글</a>{links}<a href="/about/">소개</a></nav>'
         + SEARCH_FORM.format(cls="hsearch", ph="호텔·지역 검색")
         + '<a class="search-icon" href="/search/" aria-label="검색">' + SEARCH_SVG + "</a>"
         "</div></header>"
@@ -481,43 +482,86 @@ def group_pages(g, metas):
 
 def region_sections(region, metas, level=2, limit=None):
     out = []
-    for g in region["groups"]:
+    for gi, g in enumerate(region["groups"], 1):
+        gid = f' id="g{gi}"' if level == 2 else ""
         if g.get("list"):  # long groups (one page per hotel): plain links, hub page only
             if level == 2:
                 lis = "".join(f'<li><a href="/{s}/">{esc(metas[s]["card"])}</a></li>' for s in g["pages"])
-                out.append(f'<h{level}>{esc(g["name"])}</h{level}><p>호텔 한 곳씩 객실 크기, 침대 폭, 대욕장, 조식, '
+                out.append(f'<h{level}{gid}>{esc(g["name"])}</h{level}><p>호텔 한 곳씩 객실 크기, 침대 폭, 대욕장, 조식, '
                            f'체크인·체크아웃을 정리한 글입니다.</p><ul style="columns:17em;column-gap:28px">{lis}</ul>')
             continue
         cards = "".join(card_html(metas[s]) for s in group_pages(g, metas)[:limit])
-        out.append(f'<h{level}>{esc(g["name"])}</h{level}><div class="cards">{cards}</div>')
+        out.append(f'<h{level}{gid}>{esc(g["name"])}</h{level}><div class="cards">{cards}</div>')
     return "\n".join(out)
+
+
+def _md(d):
+    return f"{int(d[5:7])}월 {int(d[8:10])}일"
+
+
+# The HTML holds plain dates; this turns them into 오늘/어제 by the reader's day (Korea time),
+# so the labels stay right on days without a build.
+WHEN_JS = """<script>(function(){var k=function(o){return new Date(Date.now()+324e5-o*864e5).toISOString().slice(0,10)},t=k(0),y=k(1);
+document.querySelectorAll(".ltlist time").forEach(function(e){var d=e.getAttribute("datetime");if(d===t){e.textContent="오늘";e.className="today"}else if(d===y)e.textContent="어제"});
+var l=document.querySelector(".live");if(l&&l.dataset.day===t)l.hidden=false})()</script>"""
+
+
+def latest_row(meta):
+    label = KIND_LABEL.get(meta.get("kind"), "")
+    return (f'<li><a href="/{meta["slug"]}/"><time datetime="{meta["published"]}">{_md(meta["published"])}</time>'
+            f'<span class="lt-body"><span class="lt-title">{esc(meta["card"])}</span>'
+            f'<span class="lt-sub">{esc(label)}{" · " if label else ""}{esc(meta["blurb"])}</span></span></a></li>')
+
+
+def newest(metas):
+    return sorted(all_slugs(), key=lambda s: (metas[s]["published"], metas[s]["modified"], s), reverse=True)
+
+
+def region_tile(r, metas):
+    n = len({s for g in r["groups"] for s in g["pages"]})
+    subs = "".join(f'<li><a href="/{r["id"]}/#g{gi}">{esc(g["name"])}<span class="n">{len(g["pages"])}</span></a></li>'
+                   for gi, g in enumerate(r["groups"], 1))
+    lead = r["lead"].split(". ")[0].rstrip(".") + "."
+    return (f'<section class="tile" id="{r["id"]}"><h3><a href="/{r["id"]}/">{esc(r["name"])}</a><span class="n">{n}개 글</span></h3>'
+            f'<p>{esc(lead)}</p><ul>{subs}</ul>'
+            f'<p class="more"><a href="/{r["id"]}/">{esc(r["name"])} 전체 보기 →</a></p></section>')
 
 
 def build_home(metas):
     slugs = all_slugs()
-    latest = sorted((s for s in slugs if CFG["pages"][s].get("kind") != "hotel"), key=lambda s: (metas[s]["published"], metas[s]["modified"]), reverse=True)[:4]
-    body = [f"""<section class="hero">
-<h1>후쿠오카 야르한 호텔 추천!</h1>
-<p>하카타역·텐진·나카스를 중심으로, 유후인과 오사카까지 지역별로 호텔을 골라 추천합니다. 객실 크기, 침대 폭, 역까지 걷는 시간은 글마다 표로 정리해 두었습니다.</p>
+    latest = newest(metas)[:8]
+    chips = "".join(f'<a href="{region_href(r)}">{esc(r["name"])}</a>' for r in CFG["regions"])
+    last_day = max(metas[s]["published"] for s in slugs)
+    n_last = sum(1 for s in slugs if metas[s]["published"] == last_day)
+    live = f'<span class="live" data-day="{last_day}" hidden><i aria-hidden="true"></i>오늘 새 글 {n_last}개</span>'
+    body = [f"""<section class="hero yarr">
+<p class="kicker">하카타 · 텐진 · 나카스 · 유후인 · 오사카</p>
+<h1>후쿠오카 <span class="hl">야르한</span> 호텔 추천!</h1>
+<p>하카타역·텐진·나카스를 중심으로 유후인·규슈 근교·오사카 호텔과 교통을 공식 자료로 확인해 정리합니다.</p>
 """ + SEARCH_FORM.format(cls="psearch home-search", ph="호텔 이름·지역으로 찾기 (예: 도미인, 텐진)") + f"""
+<nav class="catnav" aria-label="카테고리"><a href="/latest/">최신 글</a>{chips}</nav>
+</section>
+{mosaic.html()}
+<section class="latest" aria-labelledby="h-latest">
+<h2 id="h-latest">최신 글 {live}</h2>
+<ol class="ltlist">{"".join(latest_row(metas[s]) for s in latest)}</ol>
+{WHEN_JS}
+<p class="more"><a href="/latest/">전체 {len(slugs)}개 글 최신순으로 보기 →</a></p>
+</section>
+<section class="cats" aria-labelledby="h-cats">
+<h2 id="h-cats">카테고리별로 보기</h2>
+<div class="tiles">{"".join(region_tile(r, metas) for r in CFG["regions"])}</div>
 </section>
 <section class="start">
 <h2>처음이라면 여기부터</h2>
 <div class="cards">{card_html(metas["fukuoka-where-to-stay"])}{card_html(metas["fukuoka-hotel-finder"])}{card_html(metas["fukuoka-airport-to-hakata-tenjin"])}</div>
 </section>"""]
-    for r in CFG["regions"]:
-        more = f'<p class="more"><a href="/{r["id"]}/">{esc(r["name"])} 가이드 전체 보기 →</a></p>' if r.get("hub") else ""
-        body.append(f'<section class="region" id="{r["id"]}"><h2>{esc(r["name"])}</h2><p class="lead">{esc(r["lead"])}</p>'
-                    + region_sections(r, metas, 3, r.get("home_limit")) + more
-                    + (USIMSA_HTML if r["id"] == "tips" else "") + "</section>")
-    body.append('<section class="latest"><h2>최근에 쓴 글</h2><div class="cards">'
-                + "".join(card_html(metas[s]) for s in latest) + "</div></section>")
+    body.append(USIMSA_HTML)
     body.append("""<section class="principles">
 <h2>이렇게 씁니다</h2>
 <ul>
-<li><strong>공식 자료 우선:</strong> 객실 크기, 침대 폭, 요금, 운영 시간은 호텔·교통사 공식 홈페이지에서 확인하고, 확인한 페이지를 글 끝에 적습니다.</li>
+<li><strong>공식 자료 우선:</strong> 객실 크기, 침대 폭, 요금, 운영 시간은 호텔·교통사 공식 홈페이지에서 확인하고, 확인한 페이지와 날짜를 글 끝에 적습니다.</li>
 <li><strong>확인 못 한 것은 그렇게 적습니다:</strong> 공식 정보가 없어 예약 사이트 등 다른 자료를 쓴 항목은 따로 표시합니다.</li>
-<li><strong>직접 묵은 후기가 아닙니다:</strong> 자료를 비교해 정리한 글이라는 점을 글마다 밝힙니다.</li>
 <li><strong>제휴 링크 고지:</strong> 예약 링크로 수수료를 받을 수 있지만, 추천 순서는 수수료와 관계없이 정합니다.</li>
 </ul>
 <p class="more"><a href="/about/">소개·작성 원칙 자세히 보기 →</a></p>
@@ -539,13 +583,47 @@ def build_home(metas):
         "utf-8", newline="\n")
 
 
+def build_latest(metas):
+    order = newest(metas)
+    items = [("홈", URL + "/"), ("최신 글", URL + "/latest/")]
+    parts, cur = [], None
+    for s in order:
+        ym = metas[s]["published"][:7]
+        if ym != cur:
+            if cur:
+                parts.append("</ol>")
+            n = sum(1 for x in order if metas[x]["published"][:7] == ym)
+            parts.append(f'<h2>{int(ym[:4])}년 {int(ym[5:])}월 <small>{n}개</small></h2><ol class="ltlist">')
+            cur = ym
+        parts.append(latest_row(metas[s]))
+    parts.append("</ol>")
+    body = (crumbs_html(items) + f'\n<h1>최신 글</h1>\n<p class="summary">호텔 야르의 글 {len(order)}개를 쓴 날짜 순서로 모았습니다. '
+            '지역별로 보려면 <a href="/#h-cats">카테고리</a>를 이용하세요.</p>\n'
+            + "".join(parts) + "\n" + WHEN_JS)
+    graph = [{"@type": "CollectionPage", "name": f"최신 글 · {NAME}", "url": URL + "/latest/", "inLanguage": "ko",
+              "dateModified": TODAY, "isPartOf": {"@type": "WebSite", "name": NAME, "url": URL + "/"}},
+             {"@type": "ItemList", "itemListElement": [
+                 {"@type": "ListItem", "position": i + 1, "name": metas[s]["card"], "url": f"{URL}/{s}/"}
+                 for i, s in enumerate(order[:50])]},
+             crumbs_ld(items), ORG]
+    out = ROOT / "latest"
+    out.mkdir(exist_ok=True)
+    (out / "index.html").write_text(
+        page(f"최신 글 · {NAME}", "호텔 야르에 올린 일본 호텔·교통·뉴스 글을 최신순으로 모았습니다.", URL + "/latest/", body, graph),
+        "utf-8", newline="\n")
+
+
 def build_hub(region, metas):
     slugs = [s for g in region["groups"] for s in group_pages(g, metas)]
     items = [("홈", URL + "/"), (region["name"], f'{URL}/{region["id"]}/')]
     body = (crumbs_html(items)
             + f'\n<h1>{esc(region["title"].split(":")[0])}</h1>\n<p class="summary">{esc(region["lead"])}</p>\n'
+            + '<nav class="catnav sub" aria-label="이 카테고리 안 목록">'
+            + "".join(f'<a href="#g{gi}">{esc(g["name"])} <span class="n">{len(g["pages"])}</span></a>'
+                      for gi, g in enumerate(region["groups"], 1)) + "</nav>\n"
             + region.get("body", "")
-            + region_sections(region, metas, 2))
+            + region_sections(region, metas, 2)
+            + (USIMSA_HTML if region["id"] == "tips" else ""))
     faq = region.get("faq", [])
     if faq:
         body += '<h2 id="faq">자주 묻는 질문</h2>' + "".join(
@@ -722,7 +800,7 @@ def ensure_analytics(slug):
 
 def build_sitemap(metas, statics, en_rows=()):
     rows = [(URL + "/", TODAY)]
-    rows += [(f'{URL}/{r["id"]}/', TODAY) for r in CFG["regions"] if r.get("hub")]
+    rows += [(f'{URL}/{r["id"]}/', TODAY) for r in CFG["regions"] if r.get("hub")] + [(URL + "/latest/", TODAY)]
     rows += [(f"{URL}/{s}/", metas[s]["modified"]) for s in all_slugs()]
     rows += [(f"{URL}/{s}/", d) for s, d in statics.items()]
     rows += en_rows
@@ -784,6 +862,7 @@ def main():
     for s in KEEP_ANALYTICS:
         ensure_analytics(s)
     build_home(metas)
+    build_latest(metas)
     for r in CFG["regions"]:
         if r.get("hub"):
             build_hub(r, metas)
