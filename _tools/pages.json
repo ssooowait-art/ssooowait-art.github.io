@@ -24,6 +24,7 @@
             "fukuoka-3-days-itinerary-where-to-stay",
             "fukuoka-yatai-guide",
             "fukuoka-shopping-guide",
+            "fukuoka-shopping-8-spots",
             "fukuoka-sakura-2027"
           ]
         },
@@ -1375,6 +1376,11 @@
     "yufuin-new-year-opening-hours": {
       "card": "유후인 1월 1일 휴무·영업 정리",
       "blurb": "짐 보관·로커 휴무, 연말연시 버스 시간표, 문 여는 미술관·식당·가게",
+      "kind": "guide"
+    },
+    "fukuoka-shopping-8-spots": {
+      "card": "돈키호테 말고 후쿠오카 쇼핑 8곳",
+      "blurb": "원빌·야나기바시 시장·라라포트·도스 아울렛 등 사러 가는 것별 8곳, 마리노아시티 폐관",
       "kind": "guide"
     }
   },
