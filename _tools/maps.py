@@ -531,6 +531,9 @@ PAGES = {
     "yufuin-new-year-opening-hours": ([(lambda: [("y-sansuikan", "유후인 산스이칸", 1), ("y-shuhokan", "호텔 슈호칸", 2), ("y-kamenoi", "가메노이 벳소", 3)],
         dict(region="yufuin", frame=("yufuin",), lead="유후인역에서 긴린코 호수까지의 마을 지도입니다. 관광안내소는 유후인역 바로 옆이고, 번호는 아래 숙소 순서입니다."))],
         "일정과 숙소 <small>1월 1일을 어떻게 보낼까</small></h2>\n"),
+    "dormy-inn-osaka": ([(lambda: [("o-dormy-premium-namba", "도미인 프리미엄 난바", 1), ("o-dormy-annex", "난바 아넥스", 2), ("o-nono-namba", "온야도 노노 난바", 3)],
+        dict(region="namba", frame=("nipponbashi", "metro", "shinsaibashi"), lead="난바 쪽 도미인 3곳과 일본바시역·난바역·신사이바시역 위치입니다. 타니마치는 이 지도에서 북동쪽으로 벗어난 곳에 있습니다."))],
+        "위치와 가는 법 <small>난바역보다 일본바시역이 가깝습니다</small></h2>\n"),
 }
 
 
