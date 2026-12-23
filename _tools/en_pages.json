@@ -332,6 +332,36 @@
    "name": "Kensington Hotel Yeouido",
    "url": "https://www.kensington.co.kr/hyd",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=988663&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-yeouido"
+  },
+  "bizsm": {
+   "name": "Busan Business Hotel",
+   "url": "http://www.busanbusinesshotel.com/_en/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1800916&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seomyeon"
+  },
+  "sotasm": {
+   "name": "SOTA SUITE Busan Seomyeon",
+   "url": "https://www.sota-suite.com/seomyeon/main",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=126900751&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seomyeon"
+  },
+  "parkhyattbs": {
+   "name": "Park Hyatt Busan",
+   "url": "https://www.hyatt.com/park-hyatt/en-US/busph-park-hyatt-busan",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=992200&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-marinecity"
+  },
+  "hanwhabs": {
+   "name": "Hanwha Resort Haeundae",
+   "url": "https://www.hanwharesort.co.kr/irsweb/resort3/resort/rs_intro.do?bp_cd=0801",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=689015&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-marinecity"
+  },
+  "centumbs": {
+   "name": "Haeundae Centum Hotel",
+   "url": "https://www.ecentumhotel.com/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=711069&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-centum"
+  },
+  "cpremier": {
+   "name": "Centum Premier Hotel",
+   "url": "https://www.centumpremier.net/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=113424268&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-centum"
   }
  },
  "pages": {
@@ -542,6 +572,32 @@
    "image": "en-ydl-card.jpg",
    "published": "2026-12-22",
    "modified": "2026-12-22"
+  },
+  "seomyeon-budget-hotels": {
+   "hub": "busan",
+   "place": "Seomyeon, Busan",
+   "tag": "Busan",
+   "card": "Budget hotels in Seomyeon",
+   "blurb": "Four hotels from KRW 81,000 with breakfast, compared on the same Wednesday and Saturday from their official booking pages.",
+   "title": "4 Budget Hotels in Seomyeon, Busan (2026)",
+   "h1": "Budget hotels in Seomyeon, Busan",
+   "desc": "Four Seomyeon hotels compared on official rates for a Wednesday and a Saturday: from KRW 81,000 with breakfast, room sizes, windows, laundry, and one closure to know about.",
+   "image": "en-sb-card.jpg",
+   "published": "2026-12-23",
+   "modified": "2026-12-23"
+  },
+  "marine-city-centum-city-luxury-hotels": {
+   "hub": "busan",
+   "place": "Marine City and Centum City, Busan",
+   "tag": "Busan",
+   "card": "Luxury hotels in Marine City and Centum City",
+   "blurb": "Park Hyatt prices by view, the Westin Josun, and big suites near BEXCO, with official rates and pool closures.",
+   "title": "Luxury Hotels in Marine City & Centum City, Busan (2026)",
+   "h1": "Luxury hotels in Marine City and Centum City, Busan",
+   "desc": "Park Hyatt Busan rates by view, the Westin Josun, Hanwha Resort and two suite hotels near BEXCO, compared from official pages: prices, room sizes, pools and subway walks.",
+   "image": "en-mc-card.jpg",
+   "published": "2026-12-23",
+   "modified": "2026-12-23"
   }
  }
 }

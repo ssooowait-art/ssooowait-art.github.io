@@ -790,11 +790,11 @@
    "wj": {
     "label": "The Westin Josun Busan",
     "ko": "The Westin Josun Busan",
-    "lat": 35.1559,
-    "lon": 129.1522
+    "lat": 35.15597,
+    "lon": 129.154197
    }
   },
-  "caption": "The numbers match the list. Haeundae, Jung and Dongbaek stations are on Line 2. The Westin pin is approximate.",
+  "caption": "The numbers match the list. Haeundae, Jung and Dongbaek stations are on Line 2.",
   "minspan": 1300
  },
  "hgbudget": {
@@ -893,5 +893,115 @@
   },
   "caption": "The numbers match the list. Yeouido Station is on Lines 5 and 9, Yeouinaru on Line 5 and National Assembly on Line 9. The Han River is at the top right.",
   "minspan": 1300
+ },
+ "sbudget": {
+  "region": {
+   "base": "seomyeon",
+   "stations": {
+    "sm": {
+     "ko": "Seomyeon Station",
+     "lat": 35.15817,
+     "lon": 129.05953
+    },
+    "bn": {
+     "ko": "Beomnaegol Station",
+     "lat": 35.1474,
+     "lon": 129.0592
+    }
+   },
+   "refs": [
+    "sm"
+   ],
+   "core": [
+    "sm",
+    "bn"
+   ]
+  },
+  "hotels": {
+   "tysb": {
+    "label": "Toyoko Inn Seomyeon",
+    "ko": "Toyoko Inn Seomyeon",
+    "lat": 35.158078,
+    "lon": 129.063975
+   },
+   "arbb": {
+    "label": "Arban Hotel",
+    "ko": "Arban Hotel",
+    "lat": 35.1546,
+    "lon": 129.0578
+   },
+   "bizb": {
+    "label": "Busan Business Hotel",
+    "ko": "Busan Business Hotel",
+    "lat": 35.1557,
+    "lon": 129.0548
+   },
+   "sotb": {
+    "label": "SOTA SUITE Seomyeon",
+    "ko": "SOTA SUITE Seomyeon",
+    "lat": 35.151022,
+    "lon": 129.059639
+   }
+  },
+  "caption": "The numbers match the list. Seomyeon is on Lines 1 and 2, Beomnaegol on Line 1. The Arban and Busan Business Hotel pins are approximate.",
+  "minspan": 1300
+ },
+ "mcluxury": {
+  "region": {
+   "base": "marinecity",
+   "stations": {
+    "cc": {
+     "ko": "Centum City Station",
+     "lat": 35.1689,
+     "lon": 129.1318
+    },
+    "db": {
+     "ko": "Dongbaek Station",
+     "lat": 35.1616,
+     "lon": 129.1476
+    }
+   },
+   "refs": [
+    "db"
+   ],
+   "core": [
+    "cc",
+    "db"
+   ]
+  },
+  "hotels": {
+   "phb": {
+    "label": "Park Hyatt Busan",
+    "ko": "Park Hyatt Busan",
+    "lat": 35.156522,
+    "lon": 129.141852
+   },
+   "wjb": {
+    "label": "The Westin Josun Busan",
+    "ko": "The Westin Josun Busan",
+    "lat": 35.15597,
+    "lon": 129.154197
+   },
+   "hwb": {
+    "label": "Hanwha Resort Haeundae",
+    "ko": "Hanwha Resort Haeundae",
+    "lat": 35.154331,
+    "lon": 129.144943
+   },
+   "hcb": {
+    "label": "Haeundae Centum Hotel",
+    "ko": "Haeundae Centum Hotel",
+    "lat": 35.16789,
+    "lon": 129.13274
+   },
+   "cpb": {
+    "label": "Centum Premier Hotel",
+    "ko": "Centum Premier Hotel",
+    "lat": 35.1669,
+    "lon": 129.1312
+   }
+  },
+  "caption": "The numbers match the list. Both stations are on Line 2. The sea is the blue area at the bottom and the Suyeong River is on the left. The Centum Premier pin is approximate.",
+  "minspan": 1800
  }
 }
