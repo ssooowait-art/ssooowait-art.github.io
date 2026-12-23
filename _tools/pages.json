@@ -41,7 +41,8 @@
             "fukuoka-rainy-day-route",
             "fukuoka-shopping-route",
             "fukuoka-winter-3-days-route",
-            "fukuoka-kurokawa-route"
+            "fukuoka-kurokawa-route",
+            "fukuoka-nagasaki-route"
           ]
         },
         {
@@ -1039,6 +1040,13 @@
       "ogcard": true,
       "badge": "온천 2박3일"
     },
+    "fukuoka-nagasaki-route": {
+      "card": "후쿠오카+나가사키 2박3일 루트",
+      "blurb": "신칸센 카모메로 나가사키 1박, 이나사야마 야경·글로버 정원, 마지막 밤은 하카타",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "야경 2박3일"
+    },
     "fukuoka-shopping-route": {
       "card": "후쿠오카 1박2일 쇼핑 루트",
       "blurb": "첫날 텐진 백화점·지하상가, 둘째 날 직행버스 50분 도스 아울렛과 하카타역, 교통비 2,730엔",
@@ -1456,6 +1464,7 @@
     "fukuoka-shopping-route",
     "fukuoka-winter-3-days-route",
     "fukuoka-kurokawa-route",
+    "fukuoka-nagasaki-route",
     "fukuoka-shopping-guide",
     "hakata-to-yanagawa",
     "fukuoka-sakura-2027",
