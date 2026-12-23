@@ -524,6 +524,9 @@ PAGES = {
     "osaka-toka-ebisu-2027": ([(lambda: [("o-imamiya-ebisu", "이마미야 에비스 신사"), ("o-keihan-namba", "호텔 게이한 난바 그란데")],
         dict(region="namba", frame=("nankai", "metro"), lead="이마미야 에비스 신사와 난바역 주변 지도입니다. 신사는 난카이 난바역 남쪽, 호텔 게이한 난바 그란데보다 더 남쪽에 있습니다."))],
         "가는 법 <small>난카이 이마미야에비스역에서 바로</small></h2>\n"),
+    "toyoko-inn-hakata": ([(lambda: [("f-toyoko-gion", "에키마에 기온", 1), ("f-toyoko-hakataguchi", "하카타구치 에키마에", 2), ("f-toyoko-bt", "버스터미널 마에", 3), ("f-toyoko-minami", "에키 미나미", 4), ("f-toyoko-nishinakasu", "니시 나카스", 5), ("f-toyoko-tenjin", "후쿠오카 텐진", 6)],
+        dict(frame=("hakata", "gion", "nakasu", "tenjin"), show=["hakata", "gion", "nakasu", "tenjin", "tenjinminami", "kushida"], lead="토요코인 하카타·텐진 지점 6곳의 위치입니다. 2번과 3번은 하카타 버스터미널 옆에 나란히 있습니다."))],
+        "위치 <small>어느 역을 많이 쓰나</small></h2>\n"),
 }
 
 

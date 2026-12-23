@@ -65,6 +65,7 @@
             "hotel-forza-hakata-chikushiguchi-2",
             "koko-hotel-hakata-shinkansenguchi",
             "hakata-green-hotel",
+            "toyoko-inn-hakata",
             "sutton-hotel-hakata-city",
             "with-the-style-fukuoka"
           ]
@@ -1364,6 +1365,11 @@
       "kind": "news",
       "ogcard": true,
       "badge": "1월 유류할증료 인하"
+    },
+    "toyoko-inn-hakata": {
+      "card": "토요코인 하카타 6곳 비교",
+      "blurb": "기온·하카타구치·미나미 등 역 거리, 객실 10~13㎡, 무료 조식 종류, 공항 셔틀",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [

@@ -1136,6 +1136,61 @@
    "lat": 33.58554,
    "lon": 130.41947,
    "src": "withthestyle.com 공식 지도"
+  },
+  "f-toyoko-gion": {
+   "lat": 33.593647,
+   "lon": 130.414642,
+   "src": "official address, GSI address search"
+  },
+  "f-toyoko-hakataguchi": {
+   "lat": 33.591892,
+   "lon": 130.418777,
+   "src": "official address, GSI address search"
+  },
+  "f-toyoko-bt": {
+   "lat": 33.592243,
+   "lon": 130.419067,
+   "src": "official address, GSI address search"
+  },
+  "f-toyoko-minami": {
+   "lat": 33.581764,
+   "lon": 130.422058,
+   "src": "official address, GSI address search"
+  },
+  "f-toyoko-nishinakasu": {
+   "lat": 33.589947,
+   "lon": 130.405396,
+   "src": "official address, GSI address search"
+  },
+  "f-toyoko-tenjin": {
+   "lat": 33.5869933,
+   "lon": 130.4034242,
+   "src": "OpenStreetMap"
+  },
+  "f-resol": {
+   "lat": 33.592838,
+   "lon": 130.405853,
+   "src": "official address, GSI address search"
+  },
+  "o-dormy-premium-namba": {
+   "lat": 34.6709473,
+   "lon": 135.5064474,
+   "src": "OpenStreetMap"
+  },
+  "o-dormy-annex": {
+   "lat": 34.671329,
+   "lon": 135.506104,
+   "src": "official address, GSI address search"
+  },
+  "o-nono-namba": {
+   "lat": 34.668041,
+   "lon": 135.506256,
+   "src": "official address, GSI address search"
+  },
+  "o-dormy-tanimachi": {
+   "lat": 34.6836915,
+   "lon": 135.5137771,
+   "src": "OpenStreetMap"
   }
  }
 }
