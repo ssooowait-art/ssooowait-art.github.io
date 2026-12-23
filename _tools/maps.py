@@ -527,6 +527,9 @@ PAGES = {
     "toyoko-inn-hakata": ([(lambda: [("f-toyoko-gion", "에키마에 기온", 1), ("f-toyoko-hakataguchi", "하카타구치 에키마에", 2), ("f-toyoko-bt", "버스터미널 마에", 3), ("f-toyoko-minami", "에키 미나미", 4), ("f-toyoko-nishinakasu", "니시 나카스", 5), ("f-toyoko-tenjin", "후쿠오카 텐진", 6)],
         dict(frame=("hakata", "gion", "nakasu", "tenjin"), show=["hakata", "gion", "nakasu", "tenjin", "tenjinminami", "kushida"], lead="토요코인 하카타·텐진 지점 6곳의 위치입니다. 2번과 3번은 하카타 버스터미널 옆에 나란히 있습니다."))],
         "위치 <small>어느 역을 많이 쓰나</small></h2>\n"),
+    "yufuin-new-year-opening-hours": ([(lambda: [("y-sansuikan", "유후인 산스이칸", 1), ("y-shuhokan", "호텔 슈호칸", 2), ("y-kamenoi", "가메노이 벳소", 3)],
+        dict(region="yufuin", frame=("yufuin",), lead="유후인역에서 긴린코 호수까지의 마을 지도입니다. 관광안내소는 유후인역 바로 옆이고, 번호는 아래 숙소 순서입니다."))],
+        "일정과 숙소 <small>1월 1일을 어떻게 보낼까</small></h2>\n"),
 }
 
 

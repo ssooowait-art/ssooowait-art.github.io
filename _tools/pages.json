@@ -191,7 +191,8 @@
             "yufuin-ryokan",
             "hakata-to-yufuin",
             "yufuin-sansuikan",
-            "yufuin-winter-weather"
+            "yufuin-winter-weather",
+            "yufuin-new-year-opening-hours"
           ]
         }
       ]
@@ -1370,6 +1371,11 @@
       "card": "토요코인 하카타 6곳 비교",
       "blurb": "기온·하카타구치·미나미 등 역 거리, 객실 10~13㎡, 무료 조식 종류, 공항 셔틀",
       "kind": "hotels"
+    },
+    "yufuin-new-year-opening-hours": {
+      "card": "유후인 1월 1일 휴무·영업 정리",
+      "blurb": "짐 보관·로커 휴무, 연말연시 버스 시간표, 문 여는 미술관·식당·가게",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
