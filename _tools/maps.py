@@ -534,6 +534,9 @@ PAGES = {
     "dormy-inn-osaka": ([(lambda: [("o-dormy-premium-namba", "도미인 프리미엄 난바", 1), ("o-dormy-annex", "난바 아넥스", 2), ("o-nono-namba", "온야도 노노 난바", 3)],
         dict(region="namba", frame=("nipponbashi", "metro", "shinsaibashi"), lead="난바 쪽 도미인 3곳과 닛폰바시역·난바역·신사이바시역 위치입니다. 타니마치는 이 지도에서 북동쪽으로 벗어난 곳에 있습니다."))],
         "위치와 가는 법 <small>난바역보다 닛폰바시역이 가깝습니다</small></h2>\n"),
+    "hotel-resol-trinity-hakata": ([(lambda: [("f-resol", "호텔 레솔 트리니티 하카타"), ("mitsui-garden-hotel-fukuoka-nakasu", "미쓰이 가든 나카스"), ("dormy-inn-premium-hakata-canal-city", "도미인 PREMIUM 캐널시티마에"), ("f-il-palazzo", "호텔 일 팔라조")],
+        dict(frame=("nakasu", "tenjin", "kushida"), lead="호텔 레솔 트리니티 하카타와 나카스 주변 지도입니다. 08번에서 비교한 호텔 세 곳도 함께 표시했습니다."))],
+        "위치와 가는 법 <small>하카타역이 아니라 나카스입니다</small></h2>\n"),
 }
 
 

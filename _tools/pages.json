@@ -81,7 +81,8 @@
             "daiwa-roynet-hakata-gion",
             "dormy-inn-hakata-gion",
             "hotel-new-otani-hakata",
-            "hotel-il-palazzo-fukuoka"
+            "hotel-il-palazzo-fukuoka",
+            "hotel-resol-trinity-hakata"
           ]
         },
         {
@@ -1398,6 +1399,11 @@
     "dormy-inn-osaka": {
       "card": "오사카 도미인 4곳 비교",
       "blurb": "난바·아넥스·노노·타니마치 온천 층, 조식 2,000~2,500엔, 객실 크기, 공사 소음 공지",
+      "kind": "hotels"
+    },
+    "hotel-resol-trinity-hakata": {
+      "card": "호텔 레솔 트리니티 하카타 (나카스)",
+      "blurb": "나카스카와바타역 1분, 14층 대욕장 새벽 2시까지, 조식 2,300엔, 3월 2일 정전",
       "kind": "hotels"
     }
   },
