@@ -83,7 +83,8 @@
             "dormy-inn-hakata-gion",
             "hotel-new-otani-hakata",
             "hotel-il-palazzo-fukuoka",
-            "hotel-resol-trinity-hakata"
+            "hotel-resol-trinity-hakata",
+            "nishitetsu-inn-fukuoka-tenjin"
           ]
         },
         {
@@ -1434,6 +1435,11 @@
       "kind": "news",
       "ogcard": true,
       "badge": "1가족 하루 700엔"
+    },
+    "nishitetsu-inn-fukuoka-tenjin": {
+      "card": "니시테츠 인 후쿠오카 vs 텐진 비교",
+      "blurb": "트리플·13층 뷔페는 후쿠오카, 방으로 오는 도시락은 텐진. 2027년 1~2월 휴관일",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [

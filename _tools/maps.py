@@ -540,6 +540,9 @@ PAGES = {
     "hotel-resol-trinity-hakata": ([(lambda: [("f-resol", "호텔 레솔 트리니티 하카타"), ("mitsui-garden-hotel-fukuoka-nakasu", "미쓰이 가든 나카스"), ("dormy-inn-premium-hakata-canal-city", "도미인 PREMIUM 캐널시티마에"), ("f-il-palazzo", "호텔 일 팔라조")],
         dict(frame=("nakasu", "tenjin", "kushida"), lead="호텔 레솔 트리니티 하카타와 나카스 주변 지도입니다. 08번에서 비교한 호텔 세 곳도 함께 표시했습니다."))],
         "위치와 가는 법 <small>하카타역이 아니라 나카스입니다</small></h2>\n"),
+    "nishitetsu-inn-fukuoka-tenjin": ([(lambda: [("f-nnr-inn-fukuoka", "니시테츠 인 후쿠오카", 1), ("f-nnr-inn-tenjin", "니시테츠 인 텐진", 2)],
+        dict(frame=("nakasu", "tenjin", "tenjinminami"), show=["nakasu", "tenjin", "tenjinminami", "nishitetsu", "watanabe"], lead="두 호텔과 텐진·나카스 주변 역 위치입니다. 1번은 텐진과 나카스 사이, 2번은 텐진 남쪽입니다."))],
+        "위치와 가는 법 <small>텐진역이냐 텐진미나미역이냐</small></h2>\n"),
 }
 
 

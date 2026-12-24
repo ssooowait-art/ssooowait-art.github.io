@@ -1191,6 +1191,16 @@
    "lat": 34.6836915,
    "lon": 135.5137771,
    "src": "OpenStreetMap"
+  },
+  "f-nnr-inn-fukuoka": {
+   "lat": 33.592346,
+   "lon": 130.402725,
+   "src": "official address, GSI address search"
+  },
+  "f-nnr-inn-tenjin": {
+   "lat": 33.585686,
+   "lon": 130.401733,
+   "src": "official address, GSI address search"
   }
  }
 }
