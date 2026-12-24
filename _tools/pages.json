@@ -374,6 +374,7 @@
           "name": "최신 뉴스",
           "sort": "newest",
           "pages": [
+            "news-jr-west-fare-rise-2028",
             "news-fukuoka-subway-family-ticket",
             "news-jejuair-fuel-surcharge-jan",
             "news-aerok-power-bank-2027",
@@ -1464,6 +1465,13 @@
       "card": "교토 1월 1일 휴무·영업 정리 2027",
       "blurb": "교토역 식당 11시부터, 백화점 1~2일 휴업, 박물관 휴관일, 밤새 다니는 게이한",
       "kind": "guide"
+    },
+    "news-jr-west-fare-rise-2028": {
+      "card": "JR 서일본 운임 인상 신청 (28년 3월)",
+      "blurb": "평균 10.4%, 근거리 150→180엔·신오사카–하카타 노조미 17,850엔, 재래선 특급 요금은 그대로",
+      "kind": "news",
+      "ogcard": true,
+      "badge": "JR 서일본 운임 인상"
     }
   },
   "usimsa_pages": [
