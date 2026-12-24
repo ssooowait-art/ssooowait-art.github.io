@@ -1003,5 +1003,147 @@
   },
   "caption": "The numbers match the list. Both stations are on Line 2. The sea is the blue area at the bottom and the Suyeong River is on the left. The Centum Premier pin is approximate.",
   "minspan": 1800
+ },
+ "gbudget": {
+  "region": {
+   "base": "gangnam",
+   "stations": {
+    "gn": {
+     "ko": "Gangnam Station",
+     "lat": 37.4975,
+     "lon": 127.028
+    },
+    "ys": {
+     "ko": "Yeoksam Station",
+     "lat": 37.500822,
+     "lon": 127.03696
+    },
+    "sn": {
+     "ko": "Sinnonhyeon Station",
+     "lat": 37.504548,
+     "lon": 127.02473
+    },
+    "yj": {
+     "ko": "Yangjae Station",
+     "lat": 37.484563,
+     "lon": 127.034459
+    }
+   },
+   "refs": [
+    "gn",
+    "yj"
+   ],
+   "core": [
+    "gn",
+    "ys",
+    "sn",
+    "yj"
+   ]
+  },
+  "hotels": {
+   "grg": {
+    "label": "Hotel Grammos",
+    "ko": "Hotel Grammos",
+    "lat": 37.5029,
+    "lon": 127.0391
+   },
+   "tyg": {
+    "label": "Toyoko Inn Gangnam",
+    "ko": "Toyoko Inn Gangnam",
+    "lat": 37.491908,
+    "lon": 127.030075
+   },
+   "dmg": {
+    "label": "Dormy Inn Gangnam",
+    "ko": "Dormy Inn Gangnam",
+    "lat": 37.505678,
+    "lon": 127.02952
+   },
+   "syg": {
+    "label": "Shilla Stay Yeoksam",
+    "ko": "Shilla Stay Yeoksam",
+    "lat": 37.504857,
+    "lon": 127.041333
+   },
+   "ssg": {
+    "label": "Shilla Stay Seocho",
+    "ko": "Shilla Stay Seocho",
+    "lat": 37.489468,
+    "lon": 127.030183
+   }
+  },
+  "caption": "The numbers match the list. Gangnam and Yeoksam are on Line 2, Sinnonhyeon on Line 9 and Yangjae on Line 3. The Shinbundang Line links Sinnonhyeon, Gangnam and Yangjae. The Hotel Grammos pin is approximate.",
+  "minspan": 2200
+ },
+ "gluxury": {
+  "region": {
+   "base": "gangnam",
+   "stations": {
+    "ss": {
+     "ko": "Samseong Station",
+     "lat": 37.50884,
+     "lon": 127.063143
+    },
+    "be": {
+     "ko": "Bongeunsa Station",
+     "lat": 37.514187,
+     "lon": 127.060241
+    },
+    "ap": {
+     "ko": "Apgujeong Station",
+     "lat": 37.526185,
+     "lon": 127.028499
+    },
+    "yl": {
+     "ko": "Yeoksam Station",
+     "lat": 37.500822,
+     "lon": 127.03696
+    }
+   },
+   "refs": [
+    "ss",
+    "ap"
+   ],
+   "core": [
+    "ss",
+    "be",
+    "ap",
+    "yl"
+   ]
+  },
+  "hotels": {
+   "jpl": {
+    "label": "Josun Palace",
+    "ko": "Josun Palace",
+    "lat": 37.503382,
+    "lon": 127.0416
+   },
+   "gil": {
+    "label": "Grand InterContinental",
+    "ko": "Grand InterContinental",
+    "lat": 37.509131,
+    "lon": 127.06069
+   },
+   "phl": {
+    "label": "Park Hyatt Seoul",
+    "ko": "Park Hyatt Seoul",
+    "lat": 37.50863,
+    "lon": 127.064168
+   },
+   "wsl": {
+    "label": "The Westin Seoul Parnas",
+    "ko": "The Westin Seoul Parnas",
+    "lat": 37.512822,
+    "lon": 127.057255
+   },
+   "azl": {
+    "label": "Andaz Seoul Gangnam",
+    "ko": "Andaz Seoul Gangnam",
+    "lat": 37.525497,
+    "lon": 127.028931
+   }
+  },
+  "caption": "The numbers match the list. Samseong and Yeoksam are on Line 2, Bongeunsa on Line 9 and Apgujeong on Line 3.",
+  "minspan": 3000
  }
 }

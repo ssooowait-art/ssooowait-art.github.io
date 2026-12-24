@@ -362,6 +362,56 @@
    "name": "Centum Premier Hotel",
    "url": "https://www.centumpremier.net/",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=113424268&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-centum"
+  },
+  "grammos": {
+   "name": "Hotel Grammos",
+   "url": "https://www.hotelgrammos.com/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=687571&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gangnam"
+  },
+  "toyokogn": {
+   "name": "Toyoko Inn Seoul Gangnam",
+   "url": "https://www.toyoko-inn.com/eng/search/detail/00282/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=22222837&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gangnam"
+  },
+  "dormygn": {
+   "name": "Dormy Inn Seoul Gangnam",
+   "url": "https://dormy-hotels.com/dormyinn/hotels/gangnam/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=6293324&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gangnam"
+  },
+  "shillayk": {
+   "name": "Shilla Stay Yeoksam",
+   "url": "https://www.shillahotels.com/en/shillastay/yeoksam/index.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1355454&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gangnam"
+  },
+  "shillasc": {
+   "name": "Shilla Stay Seocho",
+   "url": "https://www.shillahotels.com/en/shillastay/seocho/index.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=6635514&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gangnam"
+  },
+  "josunpalace": {
+   "name": "Josun Palace",
+   "url": "https://jpg.josunhotel.com/main.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=76113894&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gangnam"
+  },
+  "gicparnas": {
+   "name": "Grand InterContinental Seoul Parnas",
+   "url": "https://seoul.intercontinental.com/en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1517243&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gangnam"
+  },
+  "parkhyattsel": {
+   "name": "Park Hyatt Seoul",
+   "url": "https://www.hyatt.com/park-hyatt/en-US/selph-park-hyatt-seoul",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=991995&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gangnam"
+  },
+  "westinparnas": {
+   "name": "The Westin Seoul Parnas",
+   "url": "https://www.thewestinseoulparnas.com/eng",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=929173&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gangnam"
+  },
+  "andazsel": {
+   "name": "Andaz Seoul Gangnam",
+   "url": "https://www.hyatt.com/andaz/en-US/selaz-andaz-seoul-gangnam",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=44995054&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gangnam"
   }
  },
  "pages": {
@@ -598,6 +648,32 @@
    "image": "en-mc-card.jpg",
    "published": "2026-12-23",
    "modified": "2026-12-23"
+  },
+  "gangnam-budget-hotels": {
+   "hub": "seoul",
+   "place": "Gangnam, Seoul",
+   "tag": "Seoul",
+   "card": "Budget hotels in Gangnam",
+   "blurb": "Five hotels around KRW 150,000 or less, priced for the same Wednesday and Saturday: a rooftop pool, a public bath and free breakfast.",
+   "title": "5 Budget Hotels in Gangnam, Seoul (2026)",
+   "h1": "Budget hotels in Gangnam, Seoul",
+   "desc": "Five Gangnam hotels compared on official rates for a Wednesday and a Saturday: from KRW 109,000 with breakfast, a rooftop pool, a public bath, station walks and airport buses.",
+   "image": "en-gb-card.jpg",
+   "published": "2026-12-24",
+   "modified": "2026-12-24"
+  },
+  "gangnam-luxury-hotels": {
+   "hub": "seoul",
+   "place": "Gangnam, Seoul",
+   "tag": "Seoul",
+   "card": "Luxury hotels in Gangnam",
+   "blurb": "Josun Palace, Park Hyatt, Andaz and the two Parnas hotels by COEX, with official rates and the pool rules for children.",
+   "title": "5 Luxury Hotels in Gangnam, Seoul (2026)",
+   "h1": "Luxury hotels in Gangnam, Seoul",
+   "desc": "Josun Palace, Grand InterContinental, Park Hyatt, The Westin and Andaz compared from official pages: rates, room sizes, subway exits, pool height limits and sauna fees.",
+   "image": "en-gl-card.jpg",
+   "published": "2026-12-24",
+   "modified": "2026-12-24"
   }
  }
 }
