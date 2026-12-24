@@ -549,6 +549,9 @@ PAGES = {
     "super-hotel-hakata": ([(lambda: [("f-super-premier", "슈퍼호텔 프리미어 하카타역", 1), ("f-super-inn", "슈퍼호텔 Inn 하카타", 2)],
         dict(frame=("hakata", "gion", "nakasu"), show=["hakata", "gion", "nakasu", "kushida"], lead="하카타역과 슈퍼호텔 2곳의 위치입니다. 1번은 하카타역 남쪽, 2번은 나카스카와바타역 북동쪽 고후쿠마치에 있습니다."))],
         "위치와 가는 법 <small>하카타역이냐 고후쿠마치역이냐</small></h2>\n"),
+    "yufuin-day-onsen": ([(lambda: [("y-musoen", "무소엔", 1), ("y-yasuha", "야스하", 2), ("y-tsukanoma", "쓰카노마", 3), ("y-sansuikan", "산스이칸", 4), ("y-otomaru", "오토마루 온천관", 5), ("y-yunotsubo-onsen", "유노쓰보 온천", 6), ("y-yufudake-onsen", "유후다케 온천", 7)],
+        dict(region="yufuin", frame=("yufuin",), lead="유후인역과 당일 온천 7곳의 위치입니다. 산스이칸·오토마루·유노쓰보는 역 쪽 마을 안에 있고, 무소엔은 남쪽, 야스하와 쓰카노마는 북쪽 언덕에 있습니다."))],
+        "8곳 한눈에 비교 <small>요금과 접수 시간</small></h2>\n"),
 }
 
 

@@ -198,7 +198,8 @@
             "hakata-to-yufuin",
             "yufuin-sansuikan",
             "yufuin-winter-weather",
-            "yufuin-new-year-opening-hours"
+            "yufuin-new-year-opening-hours",
+            "yufuin-day-onsen"
           ]
         }
       ],
@@ -1452,6 +1453,11 @@
       "card": "슈퍼호텔 하카타 2곳 비교",
       "blurb": "온천은 하카타역 8분 프리미어, 무료 조식은 고후쿠마치역 3분 Inn 하카타",
       "kind": "hotels"
+    },
+    "yufuin-day-onsen": {
+      "card": "유후인 당일온천 8곳 (가족탕·무소엔)",
+      "blurb": "무소엔 1,000엔·가족탕 예약 없음, 야스하 50분 2,300엔부터, 공동탕 200엔",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [

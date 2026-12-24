@@ -1216,6 +1216,36 @@
    "lat": 33.598118,
    "lon": 130.411621,
    "src": "official address, GSI address search"
+  },
+  "y-musoen": {
+   "lat": 33.2530845,
+   "lon": 131.3549385,
+   "src": "OpenStreetMap"
+  },
+  "y-yasuha": {
+   "lat": 33.278679,
+   "lon": 131.362,
+   "src": "official address, GSI address search"
+  },
+  "y-tsukanoma": {
+   "lat": 33.274052,
+   "lon": 131.365753,
+   "src": "official address, GSI address search"
+  },
+  "y-otomaru": {
+   "lat": 33.263229,
+   "lon": 131.358139,
+   "src": "official address, GSI address search"
+  },
+  "y-yunotsubo-onsen": {
+   "lat": 33.2660923,
+   "lon": 131.3632115,
+   "src": "OpenStreetMap"
+  },
+  "y-yufudake-onsen": {
+   "lat": 33.259785,
+   "lon": 131.365845,
+   "src": "official address, GSI address search"
   }
  }
 }
