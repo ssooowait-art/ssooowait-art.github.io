@@ -1,0 +1,165 @@
+{
+ "en-hb-card.jpg": {
+  "title": "Haeundae value hotels: lowest rate we saw",
+  "sub": "Official websites, checked December 21, 2026. KRW per room per night.",
+  "rows": [
+   ["Toyoko Inn Busan Haeundae No.2", "Economy Double 13 m², breakfast, Jan 13, 2027", "82,000", 82000],
+   ["L7 Haeundae", "Room only, Standard 23-27 m², ~400 m to station", "from 143,220", 143220],
+   ["Shilla Stay Haeundae", "Package, Standard 28 m², ~420 m to station", "from 147,840", 147840],
+   ["Felix by STX", "Studio 25-32 m² with kitchen, above the station", "to be confirmed", null]
+  ],
+  "foot": "Distances are straight lines to the middle of Haeundae Station (Line 2). Rates change daily; compare the final total."
+ },
+ "en-hgb-card.jpg": {
+  "title": "Hongdae hotels: lowest official rate we saw",
+  "sub": "Official websites, checked December 22, 2026. KRW per room per night.",
+  "rows": [
+   ["Shilla Stay Mapo", "Package, Standard 21.7 m², Gongdeok Station Exit 1", "from 139,590", 139590],
+   ["Holiday Inn Express Hongdae", "Breakfast included, about 180 m to the station", "to be confirmed", null],
+   ["Mercure Ambassador Hongdae", "Superior Twin, Jan 13, 2027, non-refundable", "203,280", 203280],
+   ["Amanti Hotel Seoul", "Standard, Dec 22, 2026, room only", "209,000", 209000],
+   ["L7 Hongdae", "Early Bird rate, book 50 days ahead", "from 215,050", 215050]
+  ],
+  "foot": "Budget line for this guide: KRW 150,000 (about US$110). Rates change daily; compare the final total."
+ },
+ "en-hl-card.jpg": {
+  "title": "Haeundae luxury hotels: lowest from-price we saw",
+  "sub": "Official websites, checked December 21, 2026. KRW per room per night.",
+  "rows": [
+   ["Grand Josun Busan", "Package, stays to Dec 30, 2026; Superior 27.6 m²", "from 245,000", 245000],
+   ["SIGNIEL BUSAN", "Time sale, stays Jan 2 - Apr 1, 2027", "from 298,265", 298265],
+   ["The Westin Josun Busan", "Winter package, stays to Feb 28, 2027", "from 338,800", 338800],
+   ["Paradise Hotel Busan", "List price Deluxe City 33 m²: 786,500", "to be confirmed", null]
+  ],
+  "foot": "From-prices are the lowest the hotels showed for some date. Paradise showed no from-price on its package pages that day."
+ },
+ "en-mc-card-views.jpg": {
+  "title": "Park Hyatt Busan: what each view costs",
+  "sub": "Advance Purchase rate, taxes included, checked Dec 23, 2026. KRW per room.",
+  "head": ["Room", "Wed Jan 13", "Sat Jan 16"],
+  "rows": [
+   ["King, city view", "42-47 m², floors 6-29", "305,800", "413,600"],
+   ["King Deluxe, marina view", "49 m², floors 6-29", "341,000", "457,600"],
+   ["King, ocean and bridge view", "41 m², floors 6-16", "445,500", "554,400"],
+   ["King, ocean view, high floor", "41 m², floors 17-26", "463,100", "598,400"]
+  ],
+  "foot": "Check the cancellation terms of Advance Purchase. World of Hyatt members saw rates 2% lower."
+ },
+ "en-mc-card.jpg": {
+  "title": "Marine City and Centum City: rates seen",
+  "sub": "Official websites, checked December 23, 2026. KRW per room per night, for two.",
+  "rows": [
+   ["The Westin Josun Busan", "Winter package, lowest date to Feb 28, 2027", "from 338,800", 338800],
+   ["Park Hyatt Busan", "King, city view, Wed Jan 13, 2027", "305,800", 305800],
+   ["Haeundae Centum Hotel", "Suite, Wed Jan 13, 2027", "from 187,000", 187000],
+   ["Centum Premier Hotel", "Premier Suite 80.8 m², Wed Jan 13", "184,300", 184300],
+   ["Hanwha Resort Haeundae", "No rate shown on the pages we opened", "to be confirmed", null]
+  ],
+  "foot": "Different rooms and conditions, so use this as a rough guide and compare the final total for your dates."
+ },
+ "en-mdb-card.jpg": {
+  "title": "Myeongdong value hotels: lowest rate we saw",
+  "sub": "Official websites, checked December 20, 2026. KRW per room per night.",
+  "rows": [
+   ["ibis Styles Ambassador Myeongdong", "Package price, 16 m², ~250 m to Myeongdong", "from 124,300", 124300],
+   ["Sejong Hotel", "Room only, Jan 13, 2027, ~150 m to Myeongdong", "130,000", 130000],
+   ["Lotte City Hotel Myeongdong", "Standard 22 m², ~350 m to Euljiro 3-ga", "to be confirmed", null],
+   ["Nine Tree Myeongdong II", "Double 26.5 m², ~250 m to Euljiro 3-ga", "to be confirmed", null]
+  ],
+  "foot": "Distances are straight lines to the middle of the station. Rates change daily; compare the final total."
+ },
+ "en-mdl-card.jpg": {
+  "title": "City Hall and Myeongdong luxury hotels: from-prices",
+  "sub": "Official websites, checked December 20, 2026. KRW per room per night, as listed.",
+  "rows": [
+   ["L'Escape (Luxury Collection)", "Anniversary offer, Classic 27 m², Hoehyeon Exit 7", "from 264,000", 264000],
+   ["The Grand Lotte Seoul", "Room only, booked 30 days ahead, Euljiro 1-ga Exit 8", "from 372,680", 372680],
+   ["The Grand Lotte, with breakfast", "Bed & Breakfast offer for one or two", "from 511,104", 511104],
+   ["The Westin Josun Seoul", "Bed & Breakfast: In-Room Dining, City Hall Stn", "from 568,700", 568700]
+  ],
+  "foot": "From-prices of the hotels' own offers; the rate for your date can be higher. Westin and L'Escape book through Marriott."
+ },
+ "en-sb-card-sat.jpg": {
+  "title": "Seomyeon: the same hotels on a Saturday",
+  "sub": "Lowest double or twin for two, official booking pages, checked Dec 23, 2026. KRW.",
+  "head": ["Hotel", "Wed Jan 13", "Sat Jan 16"],
+  "rows": [
+   ["Toyoko Inn Seomyeon", "Saturday: twin, members only left", "81,000", "98,800"],
+   ["Arban Hotel", "Superior Double, both nights", "100,000", "!240,000"],
+   ["Busan Business Hotel", "Saturday: Standard, no parking", "113,000", "144,000"],
+   ["SOTA SUITE Seomyeon", "Saturday: Standard Queen 20 m²", "124,000", "!200,000"]
+  ],
+  "foot": "Red = above the KRW 150,000 budget line. Cheaper rooms had sold out at some hotels on Saturday."
+ },
+ "en-sb-card.jpg": {
+  "title": "Seomyeon hotels: weeknight rate for two",
+  "sub": "Official booking pages, checked Dec 23, 2026, for Wed Jan 13, 2027. KRW per room.",
+  "rows": [
+   ["Toyoko Inn Busan Seomyeon", "Mini Double 13 m², breakfast included", "81,000", 81000],
+   ["Arban Hotel", "Superior Double 28 m², window without a view", "100,000", 100000],
+   ["Busan Business Hotel", "Business Double, room rate", "113,000", 113000],
+   ["SOTA SUITE Busan Seomyeon", "Deluxe Queen 26 m², sold as room only", "124,000", 124000]
+  ],
+  "foot": "Budget line for this guide: KRW 150,000 (about US$110). Rates change daily; compare the final total."
+ },
+ "en-ydl-card.jpg": {
+  "title": "Yeouido upscale hotels: lowest official rate we saw",
+  "sub": "Official websites, checked December 22, 2026. KRW per room per night.",
+  "rows": [
+   ["Kensington Hotel Yeouido", "Package, room 25 m², near the Han River park", "from 139,900", 139900],
+   ["Conrad Seoul", "Deluxe, Jan 13, 2027, taxes and fees included", "445,588", 445588],
+   ["Fairmont Ambassador Seoul", "Fairmont Room 41 m², Jan 13, 2027, room only", "550,000", 550000]
+  ],
+  "foot": "Distances and room sizes are from each hotel's website. Rates change daily; compare the final total."
+ },
+ "en-gb-card.jpg": {
+  "title": "Gangnam budget hotels: a weeknight for two",
+  "sub": "Lowest public rate for Wed Jan 13, 2027, seen December 24, 2026. KRW per room.",
+  "rows": [
+   ["Toyoko Inn Seoul Gangnam", "Double, breakfast included. Jan 13 sold out: Wed Feb 24", "109,000", 109000],
+   ["Hotel Grammos", "Room only, no parking", "110,000", 110000],
+   ["Dormy Inn Seoul Gangnam", "Standard plan, no breakfast", "152,910", 152910],
+   ["Shilla Stay Yeoksam", "Early Bird, coffee for two (members 139,920)", "155,760", 155760],
+   ["Shilla Stay Seocho", "Early Bird, coffee for two (members 158,400)", "174,900", 174900]
+  ],
+  "foot": "Source: each hotel's official booking page. Rates change daily."
+ },
+ "en-gb-card-sat.jpg": {
+  "title": "Same hotel, Wednesday or Saturday",
+  "sub": "Lowest public rate for two, seen December 24, 2026. KRW per room. Red = above 150,000.",
+  "head": ["Hotel", "Wed Jan 13", "Sat Jan 16"],
+  "rows": [
+   ["Hotel Grammos", "Room only, no parking", "110,000", "148,000"],
+   ["Dormy Inn Seoul Gangnam", "Standard plan, no breakfast", "!152,910", "!224,910"],
+   ["Shilla Stay Yeoksam", "Early Bird, coffee for two", "!155,760", "!240,130"],
+   ["Shilla Stay Seocho", "Early Bird, coffee for two", "!174,900", "!244,860"],
+   ["Toyoko Inn Seoul Gangnam", "Standard plan, breakfast included", "!sold out", "!sold out"]
+  ],
+  "foot": "Shilla Rewards members saw less: 139,920 / 215,710 in Yeoksam, 158,400 / 221,760 in Seocho."
+ },
+ "en-gl-card.jpg": {
+  "title": "Gangnam luxury hotels: rates seen",
+  "sub": "Official websites, checked December 24, 2026. KRW per room per night, for two.",
+  "rows": [
+   ["Josun Palace", "Winter package, stays to Jan 18, 2027", "from 720,500", 720500],
+   ["Grand InterContinental Parnas", "Morning Retreat, breakfast for two", "from 525,547", 525547],
+   ["Park Hyatt Seoul", "King, Advance Purchase, Wed Jan 13", "484,000", 484000],
+   ["Andaz Seoul Gangnam", "Two twin beds, 15% off rate, Wed Jan 13", "411,400", 411400],
+   ["The Westin Seoul Parnas", "Guest Room King, booked 7+ days ahead", "from 381,150", 381150]
+  ],
+  "foot": "Packages and dated rates are not like for like. Compare the final total for your own dates."
+ },
+ "en-gl-card-pool.jpg": {
+  "title": "Pool and sauna: who gets in",
+  "sub": "House rules on the hotels' official websites, checked December 24, 2026.",
+  "head": ["Hotel", "Children in the pool", "Sauna, standard room"],
+  "rows": [
+   ["Josun Palace", "26th floor, 25 m", "Any age*", "!Not included"],
+   ["Park Hyatt Seoul", "Infinity-style pool", "With an adult", "!KRW 44,000"],
+   ["Grand InterContinental", "3rd floor, 25 m", "!150 cm or taller", "!KRW 60,000"],
+   ["The Westin Seoul Parnas", "3rd floor, 25 m lanes", "110 cm or taller", "!KRW 60,000"],
+   ["Andaz Seoul Gangnam", "The Summer House", "!To be confirmed", "!Suites only"]
+  ],
+  "foot": "* Children under 7 need an adult. Andaz sauna rule is from its winter package page."
+ }
+}

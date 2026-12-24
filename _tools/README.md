@@ -8,6 +8,8 @@ Static site for hotelyarr.com (GitHub Pages, repo root = site root).
   hub pages, `404.html`, `sitemap.xml`, `feed.xml`, `llms.txt`, thumbnails and share cards.
 - `hotels_fukuoka.json` + `derived.py`: comparison pages (finder, baths, bed width, breakfast).
   Update the JSON when a hotel fact changes, then run `derived.py` and `build.py`.
+- `infocards.json` + `infocard.py`: comparison cards inside articles. Add an entry, run `build.py`.
+  Colour rules for articles are in `DESIGN.md` ("Articles").
 - `indexnow.py`: after a push is live, tells Bing and Naver which URLs changed.
   In Git Bash use `MSYS_NO_PATHCONV=1 py -I _tools/indexnow.py /slug/`.
 

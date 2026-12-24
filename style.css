@@ -338,7 +338,7 @@ main>h2 small{font-size:.7em;color:var(--muted);font-weight:700;margin-left:6px}
 .tile{position:relative;transition:transform .16s cubic-bezier(.2,.8,.2,1),box-shadow .16s ease,border-color .16s ease}
 .tile::before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:4px;border-radius:0 4px 4px 0;background:var(--brand)}
 .tile:first-child::before{background:var(--lime)}
-.tile:hover{transform:translateY(-3px);border-color:var(--brand);box-shadow:0 12px 28px rgba(20,40,45,.12)}
+.tile:hover{transform:translateY(-3px);border-color:var(--brand);box-shadow:0 12px 28px rgba(20,22,14,.12)}
 .catnav a,.tile ul a,.cta,.card{transition:transform .12s ease,background-color .15s ease,color .15s ease,border-color .15s ease}
 .catnav a:active,.tile ul a:active,.card:active{transform:scale(.96)}
 .more a{transition:letter-spacing .15s ease}

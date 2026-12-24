@@ -91,6 +91,7 @@ Leave the disclosure paragraph out only if the article has no `3ha.in` link at a
   booking site the number came from. Never invent or estimate a number.
 - Note anything a traveler must know before booking: closures, renovation, price rises with dates,
   reservation-only trains, last departures.
+- No colours in the article (no hex, no `<style>`); `style.css` does it. See "Articles" in `DESIGN.md`.
 - No photos, no `<img>`, no `<figure>`. No copied text from other sites.
 - Start with the answer. Each `<h2>` section should make sense on its own.
 - Plain Korean in 합니다체, short sentences, concrete numbers, no hype words (최고의, 완벽한, 꿀팁).

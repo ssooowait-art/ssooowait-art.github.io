@@ -39,6 +39,18 @@ Read this before changing the home page, hub pages or style.css.
   sub-group menu at the top; group headings have ids (#g1, #g2...).
 - Article pages are not changed by this.
 
+## Articles (기사): same black + lime, checked 2026-12-24
+- Never write a colour in an article: no inline hex, no <style>, no colour in style="". Use the classes
+  (.summary, .disclosure, .cta, table, .strip, .ptag); style.css gives them light and dark colours.
+- theme-color is reset to #131313 by build.py on every page, whatever the article was copied from.
+- Comparison cards (images/en-*-card.jpg): never draw them by hand. Add an entry to _tools/infocards.json and
+  run build.py; infocard.py draws black bars with lime text, or a table with a black header.
+- Hand-drawn SVG charts (images/*.svg): white card, text #131313, notes #5c5c57, grid #e2e2da,
+  first series #131313, second #3f5c00 with #c8f135 fill, one reference line #c2410c.
+- On light backgrounds lime is a fill, never text or a thin line. Numbers in tables: #3f5c00.
+- Orange #c2410c only for map pins, reference lines and "above budget" numbers that the note calls red.
+- Photos and official-site captures keep their own colours.
+
 ## Motion ("야르한" look, user asked 2026-12-23 for livelier colour and motion)
 - Home hero: black card with a lime circle and a lime highlight under "야르한".
 - On load only: hero lines, latest rows and tiles slide up 10px and fade in (0.38s, 40ms stagger);

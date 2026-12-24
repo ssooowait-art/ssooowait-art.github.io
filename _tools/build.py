@@ -19,6 +19,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import infocard
 import mosaic
 import og  # noqa: E402
 import en  # noqa: E402  (English section, /en/)
@@ -28,7 +29,7 @@ CFG = json.loads((ROOT / "_tools" / "pages.json").read_text("utf-8"))
 SITE = CFG["site"]
 URL = SITE["url"]
 NAME = SITE["name"]
-CSS_VER = "20"
+CSS_VER = "21"
 TODAY = datetime.date.today().isoformat()
 GOAT = '<script data-goatcounter="https://hakata-note.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 NAVER_VERIFY = ('<meta name="naver-site-verification" content="6a9e6e4375dc405a54ae610f2441c76fa3ed1915" />\n'
@@ -134,6 +135,8 @@ HEAD_EXTRAS = [
 def fix_head(text):
     text = re.sub(r'<link rel="stylesheet" href="[^"]*style\.css[^"]*">',
                   f'<link rel="stylesheet" href="/style.css?v={CSS_VER}">', text)
+    # articles copied from an older page keep its colour, so always reset it
+    text = re.sub(r'<meta name="theme-color" content="[^"]*">', '<meta name="theme-color" content="#131313">', text)
     for needle, tag in HEAD_EXTRAS:
         if needle not in text.split("</head>")[0]:
             text = text.replace("</head>", tag + "\n</head>", 1)
@@ -848,6 +851,7 @@ def build_llms(metas, en_lines=()):
 
 
 def main():
+    infocard.draw_all()
     slugs = all_slugs()
     missing = [s for s in slugs if not (ROOT / s / "index.html").exists()]
     if missing:
