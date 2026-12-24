@@ -42,7 +42,8 @@
             "fukuoka-shopping-route",
             "fukuoka-winter-3-days-route",
             "fukuoka-kurokawa-route",
-            "fukuoka-nagasaki-route"
+            "fukuoka-nagasaki-route",
+            "fukuoka-kumamoto-route"
           ]
         },
         {
@@ -1053,6 +1054,13 @@
       "ogcard": true,
       "badge": "야경 2박3일"
     },
+    "fukuoka-kumamoto-route": {
+      "card": "후쿠오카+구마모토 2박3일 루트",
+      "blurb": "신칸센 35분, 구마모토성·아소 구사센리, 구마모토 1박·하카타 1박, 레일패스 계산",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "성·아소 2박3일"
+    },
     "fukuoka-shopping-route": {
       "card": "후쿠오카 1박2일 쇼핑 루트",
       "blurb": "첫날 텐진 백화점·지하상가, 둘째 날 직행버스 50분 도스 아울렛과 하카타역, 교통비 2,730엔",
@@ -1503,6 +1511,7 @@
     "fukuoka-winter-3-days-route",
     "fukuoka-kurokawa-route",
     "fukuoka-nagasaki-route",
+    "fukuoka-kumamoto-route",
     "fukuoka-shopping-guide",
     "hakata-to-yanagawa",
     "fukuoka-sakura-2027",
