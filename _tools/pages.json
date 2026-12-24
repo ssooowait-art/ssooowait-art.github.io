@@ -337,7 +337,8 @@
         {
           "name": "날짜·연휴",
           "pages": [
-            "japan-holidays-2027"
+            "japan-holidays-2027",
+            "kyoto-new-year-opening-hours"
           ]
         },
         {
@@ -1457,6 +1458,11 @@
     "yufuin-day-onsen": {
       "card": "유후인 당일온천 8곳 (가족탕·무소엔)",
       "blurb": "무소엔 1,000엔·가족탕 예약 없음, 야스하 50분 2,300엔부터, 공동탕 200엔",
+      "kind": "guide"
+    },
+    "kyoto-new-year-opening-hours": {
+      "card": "교토 1월 1일 휴무·영업 정리 2027",
+      "blurb": "교토역 식당 11시부터, 백화점 1~2일 휴업, 박물관 휴관일, 밤새 다니는 게이한",
       "kind": "guide"
     }
   },
