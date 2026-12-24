@@ -543,6 +543,9 @@ PAGES = {
     "nishitetsu-inn-fukuoka-tenjin": ([(lambda: [("f-nnr-inn-fukuoka", "니시테츠 인 후쿠오카", 1), ("f-nnr-inn-tenjin", "니시테츠 인 텐진", 2)],
         dict(frame=("nakasu", "tenjin", "tenjinminami"), show=["nakasu", "tenjin", "tenjinminami", "nishitetsu", "watanabe"], lead="두 호텔과 텐진·나카스 주변 역 위치입니다. 1번은 텐진과 나카스 사이, 2번은 텐진 남쪽입니다."))],
         "위치와 가는 법 <small>텐진역이냐 텐진미나미역이냐</small></h2>\n"),
+    "royal-park-canvas-fukuoka-nakasu": ([(lambda: [("f-royalpark-canvas", "더 로얄 파크 캔버스"), ("mitsui-garden-hotel-fukuoka-nakasu", "미쓰이 가든 나카스"), ("f-resol", "호텔 레솔 트리니티 하카타"), ("dormy-inn-premium-hakata-canal-city", "도미인 PREMIUM 캐널시티마에")],
+        dict(frame=("nakasu", "tenjin", "kushida"), lead="더 로얄 파크 캔버스 후쿠오카 나카스와 나카스 주변 지도입니다. 글 끝에서 비교한 호텔 세 곳도 함께 표시했습니다."))],
+        "위치와 가는 법 <small>공항에서 갈아타지 않고 9분</small></h2>\n"),
 }
 
 

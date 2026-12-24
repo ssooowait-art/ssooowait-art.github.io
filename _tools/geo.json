@@ -1201,6 +1201,11 @@
    "lat": 33.585686,
    "lon": 130.401733,
    "src": "official address, GSI address search"
+  },
+  "f-royalpark-canvas": {
+   "lat": 33.5947026,
+   "lon": 130.4043339,
+   "src": "OpenStreetMap"
   }
  }
 }

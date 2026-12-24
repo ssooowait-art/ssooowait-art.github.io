@@ -84,7 +84,8 @@
             "hotel-new-otani-hakata",
             "hotel-il-palazzo-fukuoka",
             "hotel-resol-trinity-hakata",
-            "nishitetsu-inn-fukuoka-tenjin"
+            "nishitetsu-inn-fukuoka-tenjin",
+            "royal-park-canvas-fukuoka-nakasu"
           ]
         },
         {
@@ -1439,6 +1440,11 @@
     "nishitetsu-inn-fukuoka-tenjin": {
       "card": "니시테츠 인 후쿠오카 vs 텐진 비교",
       "blurb": "트리플·13층 뷔페는 후쿠오카, 방으로 오는 도시락은 텐진. 2027년 1~2월 휴관일",
+      "kind": "hotels"
+    },
+    "royal-park-canvas-fukuoka-nakasu": {
+      "card": "더 로얄 파크 캔버스 후쿠오카 나카스",
+      "blurb": "나카스카와바타역 2분, 대욕장 새벽 1시까지, 조식 3종 2,800엔, 1월 11일 휴관",
       "kind": "hotels"
     }
   },
