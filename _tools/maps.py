@@ -546,6 +546,9 @@ PAGES = {
     "royal-park-canvas-fukuoka-nakasu": ([(lambda: [("f-royalpark-canvas", "더 로얄 파크 캔버스"), ("mitsui-garden-hotel-fukuoka-nakasu", "미쓰이 가든 나카스"), ("f-resol", "호텔 레솔 트리니티 하카타"), ("dormy-inn-premium-hakata-canal-city", "도미인 PREMIUM 캐널시티마에")],
         dict(frame=("nakasu", "tenjin", "kushida"), lead="더 로얄 파크 캔버스 후쿠오카 나카스와 나카스 주변 지도입니다. 글 끝에서 비교한 호텔 세 곳도 함께 표시했습니다."))],
         "위치와 가는 법 <small>공항에서 갈아타지 않고 9분</small></h2>\n"),
+    "super-hotel-hakata": ([(lambda: [("f-super-premier", "슈퍼호텔 프리미어 하카타역", 1), ("f-super-inn", "슈퍼호텔 Inn 하카타", 2)],
+        dict(frame=("hakata", "gion", "nakasu"), show=["hakata", "gion", "nakasu", "kushida"], lead="하카타역과 슈퍼호텔 2곳의 위치입니다. 1번은 하카타역 남쪽, 2번은 나카스카와바타역 북동쪽 고후쿠마치에 있습니다."))],
+        "위치와 가는 법 <small>하카타역이냐 고후쿠마치역이냐</small></h2>\n"),
 }
 
 

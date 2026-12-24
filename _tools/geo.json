@@ -1206,6 +1206,16 @@
    "lat": 33.5947026,
    "lon": 130.4043339,
    "src": "OpenStreetMap"
+  },
+  "f-super-premier": {
+   "lat": 33.585861,
+   "lon": 130.424515,
+   "src": "official address, GSI address search"
+  },
+  "f-super-inn": {
+   "lat": 33.598118,
+   "lon": 130.411621,
+   "src": "official address, GSI address search"
   }
  }
 }

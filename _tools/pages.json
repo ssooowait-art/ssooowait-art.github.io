@@ -68,6 +68,7 @@
             "koko-hotel-hakata-shinkansenguchi",
             "hakata-green-hotel",
             "toyoko-inn-hakata",
+            "super-hotel-hakata",
             "sutton-hotel-hakata-city",
             "with-the-style-fukuoka"
           ]
@@ -1445,6 +1446,11 @@
     "royal-park-canvas-fukuoka-nakasu": {
       "card": "더 로얄 파크 캔버스 후쿠오카 나카스",
       "blurb": "나카스카와바타역 2분, 대욕장 새벽 1시까지, 조식 3종 2,800엔, 1월 11일 휴관",
+      "kind": "hotels"
+    },
+    "super-hotel-hakata": {
+      "card": "슈퍼호텔 하카타 2곳 비교",
+      "blurb": "온천은 하카타역 8분 프리미어, 무료 조식은 고후쿠마치역 3분 Inn 하카타",
       "kind": "hotels"
     }
   },
