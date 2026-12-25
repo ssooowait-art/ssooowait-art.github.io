@@ -339,7 +339,8 @@
           "name": "날짜·연휴",
           "pages": [
             "japan-holidays-2027",
-            "kyoto-new-year-opening-hours"
+            "kyoto-new-year-opening-hours",
+            "kyoto-station-hotels"
           ]
         },
         {
@@ -1480,6 +1481,11 @@
       "kind": "news",
       "ogcard": true,
       "badge": "JR 서일본 운임 인상"
+    },
+    "kyoto-station-hotels": {
+      "card": "교토역 호텔 3곳 비교",
+      "blurb": "역 직결 그란비아, 하치조 2분 미야코, 천연온천 도미인. 방 크기·조식 비교",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
