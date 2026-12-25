@@ -88,7 +88,8 @@
             "hotel-resol-trinity-hakata",
             "nishitetsu-inn-fukuoka-tenjin",
             "royal-park-canvas-fukuoka-nakasu",
-            "vessel-inn-hakata-nakasu"
+            "vessel-inn-hakata-nakasu",
+            "hakata-nakasu-washington-plaza"
           ]
         },
         {
@@ -1503,6 +1504,11 @@
     "vessel-inn-hakata-nakasu": {
       "card": "베셀 인 하카타 나카스",
       "blurb": "나카스카와바타역 1분, 싱글 11㎡·트윈 14㎡, 조식 1,600엔, 무료 라운지",
+      "kind": "hotels"
+    },
+    "hakata-nakasu-washington-plaza": {
+      "card": "하카타 나카스 워싱턴 호텔 플라자",
+      "blurb": "구시다진자마에역 2분, 조식 1,600엔, 주차 1,500엔, 체크아웃 10:00",
       "kind": "hotels"
     }
   },
