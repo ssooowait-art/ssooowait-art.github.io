@@ -1145,5 +1145,104 @@
   },
   "caption": "The numbers match the list. Samseong and Yeoksam are on Line 2, Bongeunsa on Line 9 and Apgujeong on Line 3.",
   "minspan": 3000
+ },
+ "nbudget": {
+  "region": {
+   "base": "nampo",
+   "stations": {
+    "jg": {
+     "ko": "Jagalchi Station",
+     "lat": 35.097345,
+     "lon": 129.026767
+    },
+    "np": {
+     "ko": "Nampo Station",
+     "lat": 35.097924,
+     "lon": 129.034947
+    },
+    "ja": {
+     "ko": "Jungang Station",
+     "lat": 35.103843,
+     "lon": 129.036327
+    },
+    "bs": {
+     "ko": "Busan Station",
+     "lat": 35.115553,
+     "lon": 129.0399
+    }
+   },
+   "refs": [
+    "np",
+    "bs"
+   ],
+   "core": [
+    "jg",
+    "np",
+    "ja",
+    "bs"
+   ]
+  },
+  "hotels": {
+   "tyj": {
+    "label": "Toyoko Inn Jungang Station",
+    "ko": "Toyoko Inn Jungang Station",
+    "lat": 35.109,
+    "lon": 129.036697
+   },
+   "cmd": {
+    "label": "Commodore Hotel",
+    "ko": "Commodore Hotel",
+    "lat": 35.110181,
+    "lon": 129.034919
+   },
+   "tyb": {
+    "label": "Toyoko Inn Busan Station No.1",
+    "ko": "Toyoko Inn Busan Station No.1",
+    "lat": 35.114159,
+    "lon": 129.040798
+   }
+  },
+  "caption": "Jagalchi, Nampo, Jungang and Busan Station are on Subway Line 1; KTX trains stop at Busan Station.",
+  "minspan": 1800
+ },
+ "gjluxury": {
+  "region": {
+   "base": "gijang",
+   "stations": {
+    "os": {
+     "ko": "Osiria Station",
+     "lat": 35.196284,
+     "lon": 129.208316
+    }
+   },
+   "refs": [
+    "os"
+   ],
+   "core": [
+    "os"
+   ]
+  },
+  "hotels": {
+   "anc": {
+    "label": "Ananti at Busan Cove",
+    "ko": "Ananti at Busan Cove",
+    "lat": 35.1978336,
+    "lon": 129.2283188
+   },
+   "anv": {
+    "label": "Ananti at Busan Village",
+    "ko": "Ananti at Busan Village",
+    "lat": 35.1992,
+    "lon": 129.2215
+   },
+   "mto": {
+    "label": "Matie Osiria",
+    "ko": "Matie Osiria",
+    "lat": 35.189211,
+    "lon": 129.2142286
+   }
+  },
+  "caption": "Osiria Station is on the Donghae Line. Banyan Tree Busan Haeundae is about 3.6 km by road from the station, north of this map.",
+  "minspan": 2400
  }
 }

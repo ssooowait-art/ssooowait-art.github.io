@@ -412,6 +412,35 @@
    "name": "Andaz Seoul Gangnam",
    "url": "https://www.hyatt.com/andaz/en-US/selaz-andaz-seoul-gangnam",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=44995054&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gangnam"
+  },
+  "toyokojg": {
+   "name": "Toyoko Inn Busan Jungang Station",
+   "url": "https://www.toyoko-inn.com/eng/search/detail/00178/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1465421&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-nampo"
+  },
+  "commodorebs": {
+   "name": "Commodore Hotel Busan",
+   "url": "https://www.commodore.co.kr/eng/html/main/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1245961&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-nampo"
+  },
+  "anancove": {
+   "name": "Ananti at Busan Cove",
+   "url": "https://ananti.kr/en/busan/cabin-s",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=8810122&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gijang"
+  },
+  "ananvillage": {
+   "name": "Ananti at Busan Village",
+   "url": "https://ananti.kr/en/atbusan/cabin-S",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=113752161&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gijang"
+  },
+  "matieos": {
+   "name": "Matie Osiria",
+   "url": "https://www.hanwharesort.co.kr/irsweb/resort3/resort/rs_intro.do?bp_cd=2601",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=101120931&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gijang"
+  },
+  "banyanbs": {
+   "name": "Banyan Tree Busan Haeundae",
+   "url": "https://www.banyantree.com/south-korea/busan"
   }
  },
  "pages": {
@@ -674,6 +703,32 @@
    "image": "en-gl-card.jpg",
    "published": "2026-12-24",
    "modified": "2026-12-24"
+  },
+  "nampo-jagalchi-budget-hotels": {
+   "hub": "busan",
+   "place": "Nampo-dong, Busan",
+   "tag": "Busan",
+   "card": "Budget hotels near Nampo-dong",
+   "blurb": "Three hotels one or two Line 1 stops from Jagalchi, from KRW 76,000 with breakfast, priced for the same Wednesday and Saturday.",
+   "title": "3 Budget Hotels Near Nampo-dong and Jagalchi, Busan (2026)",
+   "h1": "Budget hotels near Nampo-dong and Jagalchi, Busan",
+   "desc": "Three hotels near Busan's old downtown compared on official rates for a Wednesday and a Saturday: from KRW 76,000 with breakfast, an indoor pool, free parking and a KTX option.",
+   "image": "en-nb-card.jpg",
+   "published": "2026-12-25",
+   "modified": "2026-12-25"
+  },
+  "gijang-osiria-luxury-resorts": {
+   "hub": "busan",
+   "place": "Gijang and Osiria, Busan",
+   "tag": "Busan",
+   "card": "Luxury resorts in Gijang and Osiria",
+   "blurb": "Two Ananti resorts, the new Banyan Tree and Matie Osiria, with official rates and which pools stay open in winter.",
+   "title": "4 Luxury Resorts in Gijang and Osiria, Busan (2026)",
+   "h1": "Luxury resorts in Gijang and Osiria, Busan",
+   "desc": "Ananti at Busan Cove, Ananti at Busan Village, Banyan Tree Busan Haeundae and Matie Osiria compared from official pages: rates, room sizes, check-in options and winter pools.",
+   "image": "en-gj-card.jpg",
+   "published": "2026-12-25",
+   "modified": "2026-12-25"
   }
  }
 }
