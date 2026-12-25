@@ -295,6 +295,7 @@
             "apa-hotel-namba-ekimae-tower",
             "dormy-inn-osaka",
             "hotel-keihan-namba-grande",
+            "monterey-grasmere-osaka",
             "fraser-residence-nankai-osaka",
             "hotel-royal-classic-osaka"
           ]
@@ -1492,6 +1493,11 @@
       "card": "벳푸 당일온천 5곳 비교",
       "blurb": "효탄온천 가족탕 2,400엔, 다케가와라 300엔, 무시유 연말연시 시간",
       "kind": "guide"
+    },
+    "monterey-grasmere-osaka": {
+      "card": "몬테레이 그라스미어 오사카",
+      "blurb": "공항버스 OCAT·JR 난바 약 1분, 객실 19~59㎡, 조식 4,500엔",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
