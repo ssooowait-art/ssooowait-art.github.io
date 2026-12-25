@@ -43,7 +43,8 @@
             "fukuoka-winter-3-days-route",
             "fukuoka-kurokawa-route",
             "fukuoka-nagasaki-route",
-            "fukuoka-kumamoto-route"
+            "fukuoka-kumamoto-route",
+            "dazaifu-yanagawa-day-route"
           ]
         },
         {
@@ -1060,6 +1061,13 @@
       "ogcard": true,
       "badge": "야경 2박3일"
     },
+    "dazaifu-yanagawa-day-route": {
+      "card": "다자이후+야나가와 당일 루트",
+      "blurb": "오전 야나가와 뱃놀이·장어, 오후 다자이후 텐만구, 관광 티켓 3,620엔 하루 시간표",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "당일치기 1일"
+    },
     "fukuoka-kumamoto-route": {
       "card": "후쿠오카+구마모토 2박3일 루트",
       "blurb": "신칸센 35분, 구마모토성·아소 구사센리, 구마모토 1박·하카타 1박, 레일패스 계산",
@@ -1550,6 +1558,7 @@
     "fukuoka-kurokawa-route",
     "fukuoka-nagasaki-route",
     "fukuoka-kumamoto-route",
+    "dazaifu-yanagawa-day-route",
     "fukuoka-shopping-guide",
     "hakata-to-yanagawa",
     "fukuoka-sakura-2027",
