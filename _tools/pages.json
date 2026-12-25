@@ -380,6 +380,7 @@
           "name": "최신 뉴스",
           "sort": "newest",
           "pages": [
+            "news-jr-kyushu-new-year-trains",
             "news-jr-west-fare-rise-2028",
             "news-fukuoka-subway-family-ticket",
             "news-jejuair-fuel-surcharge-jan",
@@ -1510,6 +1511,13 @@
       "card": "하카타 나카스 워싱턴 호텔 플라자",
       "blurb": "구시다진자마에역 2분, 조식 1,600엔, 주차 1,500엔, 체크아웃 10:00",
       "kind": "hotels"
+    },
+    "news-jr-kyushu-new-year-trains": {
+      "card": "JR 규슈 1월 2~3일 임시 신칸센·특급",
+      "blurb": "가고시마→하카타 미즈호 622호·오이타↔고쿠라 니치린 3편, 지정석 12월 26일 9시 발매",
+      "kind": "news",
+      "ogcard": true,
+      "badge": "1월 2~3일 임시 열차"
     }
   },
   "usimsa_pages": [
