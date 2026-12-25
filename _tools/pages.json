@@ -87,7 +87,8 @@
             "hotel-il-palazzo-fukuoka",
             "hotel-resol-trinity-hakata",
             "nishitetsu-inn-fukuoka-tenjin",
-            "royal-park-canvas-fukuoka-nakasu"
+            "royal-park-canvas-fukuoka-nakasu",
+            "vessel-inn-hakata-nakasu"
           ]
         },
         {
@@ -1497,6 +1498,11 @@
     "monterey-grasmere-osaka": {
       "card": "몬테레이 그라스미어 오사카",
       "blurb": "공항버스 OCAT·JR 난바 약 1분, 객실 19~59㎡, 조식 4,500엔",
+      "kind": "hotels"
+    },
+    "vessel-inn-hakata-nakasu": {
+      "card": "베셀 인 하카타 나카스",
+      "blurb": "나카스카와바타역 1분, 싱글 11㎡·트윈 14㎡, 조식 1,600엔, 무료 라운지",
       "kind": "hotels"
     }
   },
