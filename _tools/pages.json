@@ -203,7 +203,8 @@
             "yufuin-sansuikan",
             "yufuin-winter-weather",
             "yufuin-new-year-opening-hours",
-            "yufuin-day-onsen"
+            "yufuin-day-onsen",
+            "yufuin-yasuha"
           ]
         }
       ],
@@ -1531,6 +1532,11 @@
     "hotel-keihan-universal-tower": {
       "card": "호텔 케이한 유니버셜 타워",
       "blurb": "31층 온천 1박 2,000엔, 조식 3,300엔(2027.4~3,600엔), 객실 21~74㎡",
+      "kind": "hotels"
+    },
+    "yufuin-yasuha": {
+      "card": "유후인 야스하 료칸",
+      "blurb": "무료 픽업 15~17시, 대욕장 15~25시, 노천탕 별관, 당일온천 900엔",
       "kind": "hotels"
     }
   },

@@ -561,6 +561,9 @@ PAGES = {
     "hotel-keihan-universal-tower": ([(lambda: [("o-keihan-tower", "호텔 케이한 유니버셜 타워"), ("o-park-front", "더 파크 프런트 호텔"), ("o-liber", "리베르 호텔 오사카")],
         dict(region="usj", frame=("city", "sakurajima"), lead="호텔 케이한 유니버셜 타워와 유니버설시티역 위치입니다. 글에서 함께 소개한 호텔 두 곳도 표시했습니다."))],
         "가는 법 <small>역에서 로손 모퉁이, 프런트는 4층</small></h2>\n"),
+    "yufuin-yasuha": ([(lambda: [("y-yasuha", "유후인 야스하")],
+        dict(region="yufuin", frame=("yufuin",), lead="JR 유후인역과 야스하 위치입니다. 료칸은 역 북쪽 언덕 위 가와카미 지역에 있습니다."))],
+        "가는 법과 무료 픽업 <small>전날까지 신청</small></h2>\n"),
 }
 
 
