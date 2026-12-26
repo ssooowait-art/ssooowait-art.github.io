@@ -558,6 +558,9 @@ PAGES = {
     "yufuin-day-onsen": ([(lambda: [("y-musoen", "무소엔", 1), ("y-yasuha", "야스하", 2), ("y-tsukanoma", "쓰카노마", 3), ("y-sansuikan", "산스이칸", 4), ("y-otomaru", "오토마루 온천관", 5), ("y-yunotsubo-onsen", "유노쓰보 온천", 6), ("y-yufudake-onsen", "유후다케 온천", 7)],
         dict(region="yufuin", frame=("yufuin",), lead="유후인역과 당일 온천 7곳의 위치입니다. 산스이칸·오토마루·유노쓰보는 역 쪽 마을 안에 있고, 무소엔은 남쪽, 야스하와 쓰카노마는 북쪽 언덕에 있습니다."))],
         "8곳 한눈에 비교 <small>요금과 접수 시간</small></h2>\n"),
+    "hotel-keihan-universal-tower": ([(lambda: [("o-keihan-tower", "호텔 케이한 유니버셜 타워"), ("o-park-front", "더 파크 프런트 호텔"), ("o-liber", "리베르 호텔 오사카")],
+        dict(region="usj", frame=("city", "sakurajima"), lead="호텔 케이한 유니버셜 타워와 유니버설시티역 위치입니다. 글에서 함께 소개한 호텔 두 곳도 표시했습니다."))],
+        "가는 법 <small>역에서 로손 모퉁이, 프런트는 4층</small></h2>\n"),
 }
 
 

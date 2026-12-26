@@ -326,6 +326,7 @@
             "hotel-vischio-osaka",
             "hotel-liber-osaka",
             "the-park-front-hotel-usj",
+            "hotel-keihan-universal-tower",
             "universal-port-vs-vita"
           ]
         }
@@ -1526,6 +1527,11 @@
       "kind": "news",
       "ogcard": true,
       "badge": "1월 2~3일 임시 열차"
+    },
+    "hotel-keihan-universal-tower": {
+      "card": "호텔 케이한 유니버셜 타워",
+      "blurb": "31층 온천 1박 2,000엔, 조식 3,300엔(2027.4~3,600엔), 객실 21~74㎡",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
