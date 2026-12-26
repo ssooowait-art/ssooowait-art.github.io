@@ -224,6 +224,7 @@
             "jr-kyushu-rail-pass-worth-it",
             "hakata-to-beppu",
             "hakata-to-kumamoto",
+            "candeo-hotels-kumamoto-shinshigai",
             "hakata-to-nagasaki",
             "nagasaki-winter-lantern-2027",
             "hakata-to-hiroshima",
@@ -1537,6 +1538,11 @@
     "yufuin-yasuha": {
       "card": "유후인 야스하 료칸",
       "blurb": "무료 픽업 15~17시, 대욕장 15~25시, 노천탕 별관, 당일온천 900엔",
+      "kind": "hotels"
+    },
+    "candeo-hotels-kumamoto-shinshigai": {
+      "card": "칸데오 호텔스 구마모토 신시가이",
+      "blurb": "노면전차 3분, 노천탕·사우나 15~11시, 조식 2,530엔, 3~4인실",
       "kind": "hotels"
     }
   },
