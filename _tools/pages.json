@@ -243,6 +243,7 @@
             "ana-intercontinental-beppu",
             "beppu-jigoku-meguri",
             "beppu-day-onsen",
+            "beppu-new-year-opening-hours",
             "hotel-shiragiku-beppu",
             "amanek-beppu-yulare",
             "sanso-kannawaen-beppu",
@@ -1544,6 +1545,11 @@
       "card": "칸데오 호텔스 구마모토 신시가이",
       "blurb": "노면전차 3분, 노천탕·사우나 15~11시, 조식 2,530엔, 3~4인실",
       "kind": "hotels"
+    },
+    "beppu-new-year-opening-hours": {
+      "card": "벳푸 1월 1일 영업 (연말연시)",
+      "blurb": "지옥 순례 무휴, 시영 온천 평소대로, 무시유 18시까지, 버스 특별 시간표",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
