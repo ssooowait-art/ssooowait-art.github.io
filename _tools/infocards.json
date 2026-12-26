@@ -604,5 +604,121 @@
    ]
   ],
   "foot": "Ananti Village's Spring Palace also has indoor pools. Its outdoor infinity pool is not heated."
+ },
+ "en-jl-card.jpg": {
+  "title": "Jamsil luxury hotels: rates seen",
+  "sub": "Official websites, checked December 26, 2026. KRW per room per night, for two.",
+  "rows": [
+   [
+    "Sofitel Ambassador Seoul",
+    "Luxury King, room only, Wed Jan 13, 2027",
+    "495,000",
+    495000
+   ],
+   [
+    "SIGNIEL SEOUL",
+    "Flexible rate, room only, from",
+    "from 484,000",
+    484000
+   ],
+   [
+    "LOTTE HOTEL WORLD",
+    "Bed & Breakfast package, from",
+    "from 439,230",
+    439230
+   ]
+  ],
+  "foot": "A dated rate and two 'from' prices are not like for like. Compare the final total for your dates."
+ },
+ "en-jl-card-pool.jpg": {
+  "title": "Pools at the three hotels",
+  "sub": "Official facility pages, checked December 26, 2026.",
+  "head": [
+   "Hotel",
+   "Hours",
+   "Closed"
+  ],
+  "rows": [
+   [
+    "SIGNIEL SEOUL",
+    "Indoor, 85th floor",
+    "06:00-22:00",
+    "!Last Wednesday"
+   ],
+   [
+    "LOTTE HOTEL WORLD",
+    "20 m pool + kids' pool, 5th floor",
+    "06:00-22:00",
+    "!Last Monday"
+   ],
+   [
+    "Sofitel Ambassador Seoul",
+    "25 m pool, 16th floor",
+    "06:00-21:40",
+    "Not stated"
+   ]
+  ],
+  "foot": "SIGNIEL notes that guests with tattoos may be refused entry to the pool and sauna."
+ },
+ "en-gwb-card.jpg": {
+  "title": "Gwangalli Beach: lowest rates seen",
+  "sub": "Official booking pages, checked December 26, 2026. KRW per room, for two, Wed Jan 13, 2027.",
+  "rows": [
+   [
+    "Hotel 1",
+    "Romantic Mountain Catch, 8.6 m²",
+    "69,000",
+    69000
+   ],
+   [
+    "Hotel Aqua Palace",
+    "Family Twin, no view",
+    "95,000",
+    95000
+   ],
+   [
+    "Kent Hotel Gwangalli",
+    "Lowest package on offer page",
+    "from 129,900",
+    129900
+   ],
+   [
+    "Homers Hotel",
+    "Deluxe Ocean Double",
+    "152,000",
+    152000
+   ]
+  ],
+  "foot": "VAT included. Kent's figure is a package 'from' price, not a dated rate."
+ },
+ "en-gwb-card-sat.jpg": {
+  "title": "Sea-view rooms: Wednesday or Saturday",
+  "sub": "Same room, two adults, official booking pages, checked December 26, 2026. KRW.",
+  "head": [
+   "Hotel",
+   "Wed Jan 13",
+   "Sat Jan 16"
+  ],
+  "rows": [
+   [
+    "Hotel Aqua Palace",
+    "Ocean Bridge Double",
+    "120,000",
+    "!330,000"
+   ],
+   [
+    "Hotel 1",
+    "Romantic Ocean Touch",
+    "105,000",
+    "!179,000"
+   ],
+   [
+    "Homers Hotel",
+    "Deluxe Ocean Double",
+    "152,000",
+    "!285,000"
+   ]
+  ],
+  "foot": "Red: over KRW 150,000. Weekday stays save the most at Gwangalli."
  }
 }

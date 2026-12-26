@@ -1244,5 +1244,114 @@
   },
   "caption": "Osiria Station is on the Donghae Line. Banyan Tree Busan Haeundae is about 3.6 km by road from the station, north of this map.",
   "minspan": 2400
+ },
+ "jluxury": {
+  "region": {
+   "base": "jamsil",
+   "stations": {
+    "js": {
+     "ko": "Jamsil Station",
+     "lat": 37.5133,
+     "lon": 127.1
+    },
+    "jsn": {
+     "ko": "Jamsilsaenae Station",
+     "lat": 37.5116,
+     "lon": 127.0862
+    },
+    "sc": {
+     "ko": "Seokchon Station",
+     "lat": 37.5053,
+     "lon": 127.1071
+    },
+    "spn": {
+     "ko": "Songpa Naru Station",
+     "lat": 37.5103,
+     "lon": 127.1122
+    }
+   },
+   "refs": [
+    "js"
+   ],
+   "core": [
+    "js",
+    "jsn",
+    "sc",
+    "spn"
+   ]
+  },
+  "hotels": {
+   "sg": {
+    "label": "SIGNIEL SEOUL",
+    "ko": "SIGNIEL SEOUL",
+    "lat": 37.512574,
+    "lon": 127.102817
+   },
+   "lw": {
+    "label": "LOTTE HOTEL WORLD",
+    "ko": "LOTTE HOTEL WORLD",
+    "lat": 37.511394,
+    "lon": 127.099833
+   },
+   "sf": {
+    "label": "Sofitel Ambassador Seoul",
+    "ko": "Sofitel Ambassador Seoul",
+    "lat": 37.51378,
+    "lon": 127.106215
+   }
+  },
+  "caption": "The numbers match the list. Jamsil Station is on Lines 2 and 8; Seokchon and Songpa Naru are on Line 9.",
+  "minspan": 1600
+ },
+ "gwbudget": {
+  "region": {
+   "base": "gwangalli",
+   "stations": {
+    "ga": {
+     "ko": "Gwangan Station",
+     "lat": 35.15928,
+     "lon": 129.11346
+    },
+    "gn": {
+     "ko": "Geumnyeonsan Station",
+     "lat": 35.15192,
+     "lon": 129.11148
+    }
+   },
+   "refs": [
+    "ga"
+   ],
+   "core": [
+    "ga",
+    "gn"
+   ]
+  },
+  "hotels": {
+   "h1": {
+    "label": "Hotel 1",
+    "ko": "Hotel 1",
+    "lat": 35.153,
+    "lon": 129.11775
+   },
+   "aq": {
+    "label": "Hotel Aqua Palace",
+    "ko": "Hotel Aqua Palace",
+    "lat": 35.15406,
+    "lon": 129.11885
+   },
+   "kt": {
+    "label": "Kent Hotel Gwangalli",
+    "ko": "Kent Hotel Gwangalli",
+    "lat": 35.1543,
+    "lon": 129.11912
+   },
+   "hm": {
+    "label": "Homers Hotel",
+    "ko": "Homers Hotel",
+    "lat": 35.15365,
+    "lon": 129.11842
+   }
+  },
+  "caption": "The numbers match the list. The four hotels stand side by side on the beach road, so the points are approximate. Gwangan Station is on Line 2."
  }
 }

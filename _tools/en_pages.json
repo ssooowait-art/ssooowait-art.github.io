@@ -441,6 +441,21 @@
   "banyanbs": {
    "name": "Banyan Tree Busan Haeundae",
    "url": "https://www.banyantree.com/south-korea/busan"
+  },
+  "signielsel": {
+   "name": "SIGNIEL SEOUL",
+   "url": "https://www.lottehotel.com/seoul-signiel/en.html",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=19624480&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-jamsil"
+  },
+  "lotteworld": {
+   "name": "LOTTE HOTEL WORLD",
+   "url": "https://www.lottehotel.com/world-hotel/en.html",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988393&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-jamsil"
+  },
+  "sofitelsel": {
+   "name": "Sofitel Ambassador Seoul Hotel & Serviced Residences",
+   "url": "https://www.ambatel.com/sofitel/seoul/en/main.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=73711899&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-jamsil"
   }
  },
  "pages": {
@@ -729,6 +744,32 @@
    "image": "en-gj-card.jpg",
    "published": "2026-12-25",
    "modified": "2026-12-25"
+  },
+  "jamsil-lotte-world-tower-luxury-hotels": {
+   "hub": "seoul",
+   "place": "Jamsil, Seoul",
+   "tag": "Seoul",
+   "card": "Luxury hotels in Jamsil",
+   "blurb": "SIGNIEL SEOUL, LOTTE HOTEL WORLD and Sofitel Ambassador Seoul compared: official rates, pools, the Wonder Door and the airport bus.",
+   "title": "3 Luxury Hotels in Jamsil Near Lotte World Tower, Seoul (2026)",
+   "h1": "Luxury hotels in Jamsil, around Lotte World Tower",
+   "desc": "SIGNIEL SEOUL, LOTTE HOTEL WORLD and Sofitel Ambassador Seoul compared from official pages: starting rates, room sizes, pools and hours, theme-park access and the 6705A airport bus.",
+   "image": "en-jl-card.jpg",
+   "published": "2026-12-26",
+   "modified": "2026-12-26"
+  },
+  "gwangalli-budget-hotels": {
+   "hub": "busan",
+   "place": "Gwangalli, Busan",
+   "tag": "Busan",
+   "card": "Budget hotels on Gwangalli Beach",
+   "blurb": "Four beach-road hotels priced for the same Wednesday and Saturday: from KRW 69,000, and a bridge-view double for KRW 120,000 mid-week.",
+   "title": "4 Budget Hotels on Gwangalli Beach, Busan (2026)",
+   "h1": "Budget hotels on Gwangalli Beach, Busan",
+   "desc": "Hotel 1, Hotel Aqua Palace, Kent Hotel and Homers compared on official rates for a Wednesday and a Saturday: from KRW 69,000, bridge-view rooms under KRW 150,000 mid-week.",
+   "image": "en-gwb-card.jpg",
+   "published": "2026-12-26",
+   "modified": "2026-12-26"
   }
  }
 }
