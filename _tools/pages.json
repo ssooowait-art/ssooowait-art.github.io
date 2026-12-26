@@ -44,7 +44,8 @@
             "fukuoka-kurokawa-route",
             "fukuoka-nagasaki-route",
             "fukuoka-kumamoto-route",
-            "dazaifu-yanagawa-day-route"
+            "dazaifu-yanagawa-day-route",
+            "fukuoka-yufuin-kids-route"
           ]
         },
         {
@@ -1067,6 +1068,13 @@
       "ogcard": true,
       "badge": "야경 2박3일"
     },
+    "fukuoka-yufuin-kids-route": {
+      "card": "아이와 후쿠오카+유후인 3박4일",
+      "blurb": "유후인노모리로 가족실 료칸 1박, 큰 짐 배송 2,500엔, 캐널시티 분수와 호빵맨 박물관",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "아이와 3박4일"
+    },
     "dazaifu-yanagawa-day-route": {
       "card": "다자이후+야나가와 당일 루트",
       "blurb": "오전 야나가와 뱃놀이·장어, 오후 다자이후 텐만구, 관광 티켓 3,620엔 하루 시간표",
@@ -1597,6 +1605,7 @@
     "fukuoka-nagasaki-route",
     "fukuoka-kumamoto-route",
     "dazaifu-yanagawa-day-route",
+    "fukuoka-yufuin-kids-route",
     "fukuoka-shopping-guide",
     "hakata-to-yanagawa",
     "fukuoka-sakura-2027",
