@@ -225,6 +225,7 @@
             "hakata-to-beppu",
             "hakata-to-kumamoto",
             "candeo-hotels-kumamoto-shinshigai",
+            "kumamoto-hotel-castle",
             "hakata-to-nagasaki",
             "nagasaki-winter-lantern-2027",
             "hakata-to-hiroshima",
@@ -1550,6 +1551,11 @@
       "card": "벳푸 1월 1일 영업 (연말연시)",
       "blurb": "지옥 순례 무휴, 시영 온천 평소대로, 무시유 18시까지, 버스 특별 시간표",
       "kind": "guide"
+    },
+    "kumamoto-hotel-castle": {
+      "card": "구마모토 호텔 캐슬",
+      "blurb": "주차 1박 1,500엔, 조식 뷔페 4,000엔, 대욕장 없음, 2027.2.1~3 휴관",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
