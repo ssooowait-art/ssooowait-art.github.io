@@ -51,46 +51,6 @@ def _stale(out, signature):
     return True
 
 
-def og_card(key, title, label, site_name, tagline):
-    """Draw images/og/<key>.png and return its site path, or None."""
-    big = _font(64)
-    if big is None:
-        return None
-    from PIL import Image, ImageDraw
-    out = ROOT / "images" / "og" / f"{key}.png"
-    if _stale(out, "v3|" + title + "|" + label + "|" + site_name + "|" + tagline):
-        im = Image.new("RGB", (1200, 630), BRAND)
-        d = ImageDraw.Draw(im)
-        d.rectangle([0, 0, 1200, 14], fill=ACCENT)
-        d.ellipse([880, 330, 1420, 870], fill=BRAND_DARK)
-        d.ellipse([1010, -160, 1330, 160], fill=BRAND_DARK)
-        x, y = 80, 96
-        if label:
-            f = _font(30)
-            w = d.textlength(label, font=f)
-            d.rounded_rectangle([x, y, x + w + 44, y + 54], radius=27, fill=ACCENT)
-            d.text((x + 22, y + 8), label, font=f, fill=BRAND_DARK)
-            y += 96
-        size = 64
-        lines = _wrap(d, title, big, 1040)
-        while len(lines) > 4 and size > 44:
-            size -= 6
-            big = _font(size)
-            lines = _wrap(d, title, big, 1040)
-        for line in lines[:4]:
-            d.text((x, y), line, font=big, fill=PAPER)
-            y += int(size * 1.32)
-        d.rounded_rectangle([x, 520, x + 46, 566], radius=11, fill=PAPER)
-        d.rounded_rectangle([x + 10, 536, x + 36, 552], radius=4, fill=BRAND)
-        d.ellipse([x + 12, 528, x + 22, 538], fill=ACCENT)
-        d.text((x + 62, 518), site_name, font=_font(34), fill=PAPER)
-        fs = _font(26)
-        d.text((x + 62 + d.textlength(site_name, font=_font(34)) + 20, 526), "· " + tagline, font=fs, fill=(207, 207, 200))
-        out.parent.mkdir(parents=True, exist_ok=True)
-        im.save(out, "PNG", optimize=True)
-    return f"/images/og/{out.name}"
-
-
 def _black(size):
     """Heaviest Korean weight for display type (Noto Sans KR, OFL), else the bold font."""
     from PIL import ImageFont
@@ -135,7 +95,7 @@ def home_card(key, line1, mark, rest, strip, site_name):
         im = Image.new("RGB", (1200 * k, 630 * k), BRAND)
         d = ImageDraw.Draw(im)
         x, track = 56 * k, -.05
-        big, small = _black(220 * k), _black(42 * k)
+        big = _black(220 * k)
         _tight(d, x - 8 * k, 228 * k, line1, big, PAPER, track)
         w = _tight(d, 0, -999, mark, big, PAPER, track)
         slab, ink = Image.new("L", im.size, 0), Image.new("L", im.size, 0)
@@ -144,14 +104,64 @@ def home_card(key, line1, mark, rest, strip, site_name):
         for mask, col in ((slab, ACCENT), (ink, BRAND)):  # the slab leans a little
             im.paste(col, (0, 0), mask.rotate(1.5, Image.BICUBIC, center=(x + w / 2, 399 * k)))
         _tight(d, x + w + 48 * k, 482 * k, rest, big, PAPER, track)
-        d.rectangle([0, 546 * k, 1200 * k, 630 * k], fill=ACCENT)
-        _tight(d, x, 603 * k, strip, small, BRAND, -.02)
-        bx = 1144 * k - _tight(d, 0, -999, site_name, small, BRAND, -.02)
-        _tight(d, bx, 603 * k, site_name, small, BRAND, -.02)
-        _bed(d, bx - 68 * k, 570 * k, 1.3 * k, BRAND, PAPER)
+        _strip(d, k, strip, site_name)
         out.parent.mkdir(parents=True, exist_ok=True)
         im.resize((1200, 630), Image.LANCZOS).save(out, "PNG", optimize=True)
     return f"/images/og/{out.name}"
+
+
+def _strip(d, k, text, site_name):
+    """Lime band along the bottom: text on the left, the site name with its bed on the right."""
+    small = _black(42 * k)
+    d.rectangle([0, 546 * k, 1200 * k, 630 * k], fill=ACCENT)
+    _tight(d, 56 * k, 603 * k, text, small, BRAND, -.02)
+    x = 1144 * k - _tight(d, 0, -999, site_name, small, BRAND, -.02)
+    _tight(d, x, 603 * k, site_name, small, BRAND, -.02)
+    _bed(d, x - 68 * k, 570 * k, 1.3 * k, BRAND, PAPER)
+
+
+def _fit(d, title, width, height, track):
+    """Best line breaks for a title: the largest type, avoiding a short last line. Returns (lines, size)."""
+    import itertools
+    import re
+    # keep "3월 13일" and one-letter words ("더 리츠칼튼") together
+    title = re.sub(r"(\d월) (?=\d+(~\d+)?일)|(?<!\S)([가-힣+]) ", lambda m: m.group(0)[:-1] + "\u00a0", title)
+    words, ref, best = title.split(" "), _black(100), None
+    for n in range(1, min(4, len(words)) + 1):
+        for cuts in itertools.combinations(range(1, len(words)), n - 1):
+            ends = [0, *cuts, len(words)]
+            lines = [" ".join(words[i:j]).replace("\u00a0", " ") for i, j in zip(ends, ends[1:])]
+            w = [_tight(d, 0, -999, t, ref, PAPER, track) for t in lines]
+            size = min(150, 100 * width / max(w), height / (n * 1.18))
+            score = size * (.75 if n > 1 and w[-1] < .4 * max(w) else 1) - (max(w) - min(w)) / max(w)
+            if best is None or score > best[0]:
+                best = (score, lines, int(size))
+    return best[1:]
+
+
+def og_card(key, title, strip, site_name):
+    """Draw images/og/<key>.png (title as large as fits, last line lime) and return its site path, or None.
+
+    The path ends in ?v=N so that link previews fetch the picture again after a redesign.
+    """
+    if _font(10) is None:
+        return None
+    from PIL import Image, ImageDraw
+    out = ROOT / "images" / "og" / f"{key}.png"
+    if _stale(out, "v4b|" + title + "|" + strip + "|" + site_name):
+        k, track = 2, -.04
+        im = Image.new("RGB", (1200 * k, 630 * k), BRAND)
+        d = ImageDraw.Draw(im)
+        lines, size = _fit(d, title, 1088, 440, track)
+        big, step = _black(size * k), size * 1.18
+        top = (546 - len(lines) * step) / 2
+        for i, line in enumerate(lines):
+            last = len(lines) > 1 and i == len(lines) - 1
+            _tight(d, 56 * k, (top + (i + .88) * step) * k, line, big, ACCENT if last else PAPER, track)
+        _strip(d, k, strip, site_name)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        im.resize((1200, 630), Image.LANCZOS).save(out, "PNG", optimize=True)
+    return f"/images/og/{out.name}?v=4"
 
 
 def badge_thumb(key, badge):

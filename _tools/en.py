@@ -247,7 +247,7 @@ def _hub(b, hub):
     graph = [{"@type": "CollectionPage", "name": hub["title"], "description": hub["desc"], "url": _abs(b, path),
               "inLanguage": "en", "about": {"@type": "Place", "name": hub["name"]},
               "isPartOf": {"@type": "WebSite", "name": NAME, "url": b.URL + "/en/"}}, _list_ld(b, slugs), cl, _org(b)]
-    card = b.og.og_card(f'en-{hub["id"]}', hub["h1"], hub["name"], NAME, CFG["tagline"])
+    card = b.og.og_card(f'en-{hub["id"]}', hub["h1"], hub["name"], NAME)
     _write(path, _page(b, path, hub["title"], hub["desc"], body, graph, b.URL + card if card else _img(b, CFG["pages"][slugs[0]])))
 
 
@@ -262,7 +262,7 @@ def _home(b):
             f'<section class="principles" id="how">\n{c["how"]}\n</section>')
     graph = [{"@type": "WebSite", "@id": b.URL + "/en/#website", "name": NAME, "url": b.URL + "/en/", "description": c["desc"],
               "inLanguage": "en", "publisher": {"@id": b.URL + "/#org"}}, _org(b), _list_ld(b, newest)]
-    card = b.og.og_card("en-home", c["h1"], "Seoul · Busan", NAME, CFG["tagline"])
+    card = b.og.og_card("en-home", c["h1"], "Seoul · Busan", NAME)
     _write("/en/", _page(b, "/en/", c["title"], c["desc"], body, graph, b.URL + card if card else _img(b, CFG["pages"][newest[0]])))
 
 

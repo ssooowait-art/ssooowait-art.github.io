@@ -84,7 +84,7 @@ def read_meta(slug):
     image = first(r'<meta property="og:image" content="(.*?)"', text)
     thumb = None
     if conf.get("ogcard"):
-        card = og.og_card(slug, conf["card"], KIND_LABEL.get(conf.get("kind"), ""), NAME, SITE["tagline"])
+        card = og.og_card(slug, conf["card"], conf.get("badge") or KIND_LABEL.get(conf.get("kind"), ""), NAME)
         if card:
             image = URL + card
         thumb = og.badge_thumb(slug, conf.get("badge") or conf["card"])
@@ -646,7 +646,7 @@ def build_hub(region, metas):
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
     out = ROOT / region["id"]
     out.mkdir(exist_ok=True)
-    card = og.og_card(region["id"], region["title"].split(":")[0], region.get("label", "지역 가이드"), NAME, SITE["tagline"])
+    card = og.og_card(region["id"], region["title"].split(":")[0], region.get("label", "지역 가이드"), NAME)
     img = URL + card if card else next((metas[s]["image"] for s in slugs if metas[s]["image"]), None)
     (out / "index.html").write_text(
         page(region["title"], region["desc"], f'{URL}/{region["id"]}/', body, graph, og_image=img),

@@ -61,3 +61,5 @@ Read this before changing the home page, hub pages or style.css.
 
 ## Checks
 - Widths 1440, 1024, 768, 390 (390 via device emulation); no sideways scroll; tap targets >= 44px.
+- Share images (images/og/*.png, og.py): drawn by build.py from "card" (huge title, last line lime) and "badge" (lime strip).
+  Never draw them by hand. After a redesign raise ?v=N in og_card, or the file name for home, so previews refetch.
