@@ -720,5 +720,139 @@
    ]
   ],
   "foot": "Red: over KRW 150,000. Weekday stays save the most at Gwangalli."
+ },
+ "en-jb-card.jpg": {
+  "title": "Jongno and Insadong: lowest rates seen",
+  "sub": "Official booking pages, checked December 27, 2026. KRW per room, two adults, Wed Jan 13, 2027.",
+  "rows": [
+   [
+    "Somerset Palace Seoul",
+    "Studio, breakfast for 2, before taxes",
+    "140,000",
+    140000
+   ],
+   [
+    "ibis Ambassador Seoul Insadong",
+    "Superior, room only, VAT included",
+    "154,000",
+    154000
+   ],
+   [
+    "Shilla Stay Gwanghwamun",
+    "Standard Double, members' rate",
+    "165,880",
+    165880
+   ],
+   [
+    "Hotel Sunbee",
+    "Standard Double, room only",
+    "170,000",
+    170000
+   ]
+  ],
+  "foot": "Somerset's price is before taxes and fees. Non-members pay KRW 181,830 at Shilla Stay."
+ },
+ "en-jb-card-sat.jpg": {
+  "title": "Wednesday or Saturday",
+  "sub": "Same room, two adults, official booking pages, checked December 27, 2026. KRW.",
+  "head": [
+   "Hotel",
+   "Wed Jan 13",
+   "Sat Jan 16"
+  ],
+  "rows": [
+   [
+    "Somerset Palace Seoul",
+    "Studio Executive, before taxes",
+    "140,000",
+    "!210,000"
+   ],
+   [
+    "ibis Ambassador Seoul Insadong",
+    "Superior, 1 double bed",
+    "!154,000",
+    "!198,000"
+   ],
+   [
+    "Shilla Stay Gwanghwamun",
+    "Standard Double, non-member",
+    "!181,830",
+    "!263,340"
+   ],
+   [
+    "Hotel Sunbee",
+    "Standard Double",
+    "!170,000",
+    "!250,000"
+   ]
+  ],
+  "foot": "Red: over KRW 150,000. Weekday stays save KRW 44,000 to 81,510 a night."
+ },
+ "en-ghl-card.jpg": {
+  "title": "Around Gwanghwamun: rates seen",
+  "sub": "Official websites, checked December 27, 2026. KRW per room per night, for two.",
+  "rows": [
+   [
+    "Four Seasons Hotel Seoul",
+    "Premier Room, Wed Jan 13, 2027, before taxes",
+    "855,000",
+    855000
+   ],
+   [
+    "The Westin Josun Seoul",
+    "Bed & Breakfast: In-Room Dining, from",
+    "from 568,700",
+    568700
+   ],
+   [
+    "The Grand Lotte Seoul",
+    "30 Days in Advance, room only, from",
+    "from 372,680",
+    372680
+   ],
+   [
+    "Fraser Place Central Seoul",
+    "Studio Deluxe, Wed Jan 13, 2027, before taxes",
+    "178,000",
+    178000
+   ]
+  ],
+  "foot": "Dated rates and 'from' prices are not like for like. Compare the final total for your dates."
+ },
+ "en-ghl-card-pool.jpg": {
+  "title": "Pools at the four hotels",
+  "sub": "Official facility pages, checked December 27, 2026.",
+  "head": [
+   "Hotel",
+   "Hours",
+   "For guests"
+  ],
+  "rows": [
+   [
+    "Four Seasons Hotel Seoul",
+    "Lap pool, vitality pool, kids' pool",
+    "Not stated",
+    "Free"
+   ],
+   [
+    "The Grand Lotte Seoul",
+    "Heated indoor pool, Main Tower 4F",
+    "06:00-22:00",
+    "!Closed last Monday"
+   ],
+   [
+    "The Westin Josun Seoul",
+    "Pool and sauna",
+    "Not checked",
+    "Not checked"
+   ],
+   [
+    "Fraser Place Central Seoul",
+    "Indoor pool + children's wading pool",
+    "Not stated",
+    "!In winter package"
+   ]
+  ],
+  "foot": "Four Seasons says all three pools are complimentary for guests, with a Korean sauna."
  }
 }

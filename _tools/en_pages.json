@@ -456,6 +456,31 @@
    "name": "Sofitel Ambassador Seoul Hotel & Serviced Residences",
    "url": "https://www.ambatel.com/sofitel/seoul/en/main.do",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=73711899&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-jamsil"
+  },
+  "fsseoul": {
+   "name": "Four Seasons Hotel Seoul",
+   "url": "https://www.fourseasons.com/seoul/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=3644044&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gwanghwamun"
+  },
+  "fraserpc": {
+   "name": "Fraser Place Central Seoul",
+   "url": "https://www.frasershospitality.com/en/south-korea/seoul/fraser-place-central-seoul/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988494&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-gwanghwamun"
+  },
+  "somersetpal": {
+   "name": "Somerset Palace Seoul",
+   "url": "https://www.discoverasr.com/en/somerset-serviced-residence/korea-south/somerset-palace-seoul",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1980746&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-jongno"
+  },
+  "ibisinsadong": {
+   "name": "ibis Ambassador Seoul Insadong",
+   "url": "https://www.ambatel.com/ibis/insadong/en/main.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=927838&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-jongno"
+  },
+  "sunbee": {
+   "name": "Hotel Sunbee",
+   "url": "https://www.hotelsunbee.com/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1005102&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-jongno"
   }
  },
  "pages": {
@@ -770,6 +795,32 @@
    "image": "en-gwb-card.jpg",
    "published": "2026-12-26",
    "modified": "2026-12-26"
+  },
+  "jongno-insadong-budget-hotels": {
+   "hub": "seoul",
+   "place": "Jongno and Insadong, Seoul",
+   "tag": "Seoul",
+   "card": "Budget hotels in Jongno and Insadong",
+   "blurb": "What about KRW 150,000 gets you near Insadong: four official weekday rates from KRW 140,000, and what the same rooms cost on a Saturday.",
+   "title": "4 Budget Hotels in Jongno and Insadong, Seoul (2026)",
+   "h1": "Budget hotels in Jongno and Insadong, Seoul",
+   "desc": "Somerset Palace, ibis Ambassador Insadong, Shilla Stay Gwanghwamun and Hotel Sunbee compared on official rates for a Wednesday and a Saturday: from KRW 140,000, stations, room sizes and baths.",
+   "image": "en-jb-card.jpg",
+   "published": "2026-12-27",
+   "modified": "2026-12-27"
+  },
+  "gwanghwamun-luxury-hotels": {
+   "hub": "seoul",
+   "place": "Gwanghwamun, Seoul",
+   "tag": "Seoul",
+   "card": "Luxury hotels around Gwanghwamun",
+   "blurb": "Four Seasons Hotel Seoul on the square, the Grand Lotte and the Westin Josun by City Hall, and Fraser Place Central: official rates and pools.",
+   "title": "Luxury Hotels in Gwanghwamun, Seoul: Four Seasons and More (2026)",
+   "h1": "Luxury hotels around Gwanghwamun, Seoul",
+   "desc": "Four Seasons Hotel Seoul, The Grand Lotte Seoul, The Westin Josun Seoul and Fraser Place Central compared from official pages: dated rates, room sizes, pools, stations and the 6002 airport bus.",
+   "image": "en-ghl-card.jpg",
+   "published": "2026-12-27",
+   "modified": "2026-12-27"
   }
  }
 }

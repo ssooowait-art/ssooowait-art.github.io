@@ -1353,5 +1353,133 @@
    }
   },
   "caption": "The numbers match the list. The four hotels stand side by side on the beach road, so the points are approximate. Gwangan Station is on Line 2."
+ },
+ "jnbudget": {
+  "region": {
+   "base": "jongno",
+   "stations": {
+    "ag": {
+     "ko": "Anguk Station",
+     "lat": 37.5765,
+     "lon": 126.9854
+    },
+    "jg": {
+     "ko": "Jonggak Station",
+     "lat": 37.5702,
+     "lon": 126.9831
+    },
+    "j3": {
+     "ko": "Jongno 3-ga Station",
+     "lat": 37.5716,
+     "lon": 126.9918
+    },
+    "gh": {
+     "ko": "Gwanghwamun Station",
+     "lat": 37.5716,
+     "lon": 126.9768
+    }
+   },
+   "refs": [
+    "ag"
+   ],
+   "core": [
+    "ag",
+    "jg",
+    "j3",
+    "gh"
+   ]
+  },
+  "hotels": {
+   "so": {
+    "label": "Somerset Palace Seoul",
+    "ko": "Somerset Palace Seoul",
+    "lat": 37.57497,
+    "lon": 126.98121
+   },
+   "ib": {
+    "label": "ibis Ambassador Seoul Insadong",
+    "ko": "ibis Ambassador Seoul Insadong",
+    "lat": 37.57429,
+    "lon": 126.98897
+   },
+   "ss": {
+    "label": "Shilla Stay Gwanghwamun",
+    "ko": "Shilla Stay Gwanghwamun",
+    "lat": 37.57272,
+    "lon": 126.9811
+   },
+   "sb": {
+    "label": "Hotel Sunbee",
+    "ko": "Hotel Sunbee",
+    "lat": 37.57302,
+    "lon": 126.98473
+   }
+  },
+  "caption": "The numbers match the list. Anguk is on Line 3, Jonggak on Line 1, Gwanghwamun on Line 5 and Jongno 3-ga on Lines 1, 3 and 5.",
+  "minspan": 1900
+ },
+ "ghluxury": {
+  "region": {
+   "base": "jongno",
+   "stations": {
+    "gh": {
+     "ko": "Gwanghwamun Station",
+     "lat": 37.5716,
+     "lon": 126.9768
+    },
+    "ch": {
+     "ko": "City Hall Station",
+     "lat": 37.5651,
+     "lon": 126.9772
+    },
+    "sd": {
+     "ko": "Seodaemun Station",
+     "lat": 37.5658,
+     "lon": 126.9666
+    },
+    "e1": {
+     "ko": "Euljiro 1-ga Station",
+     "lat": 37.566,
+     "lon": 126.9826
+    }
+   },
+   "refs": [
+    "gh"
+   ],
+   "core": [
+    "gh",
+    "ch",
+    "sd",
+    "e1"
+   ]
+  },
+  "hotels": {
+   "fs": {
+    "label": "Four Seasons Hotel Seoul",
+    "ko": "Four Seasons Hotel Seoul",
+    "lat": 37.57067,
+    "lon": 126.97536
+   },
+   "gl": {
+    "label": "The Grand Lotte Seoul",
+    "ko": "The Grand Lotte Seoul",
+    "lat": 37.56523,
+    "lon": 126.98063
+   },
+   "wj": {
+    "label": "The Westin Josun Seoul",
+    "ko": "The Westin Josun Seoul",
+    "lat": 37.56441,
+    "lon": 126.97996
+   },
+   "fp": {
+    "label": "Fraser Place Central Seoul",
+    "ko": "Fraser Place Central Seoul",
+    "lat": 37.56242,
+    "lon": 126.96972
+   }
+  },
+  "caption": "The numbers match the list. Gwanghwamun and Seodaemun are on Line 5, City Hall on Lines 1 and 2, Euljiro 1-ga on Line 2.",
+  "minspan": 1500
  }
 }
