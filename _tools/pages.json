@@ -228,6 +228,7 @@
             "hakata-to-kumamoto",
             "candeo-hotels-kumamoto-shinshigai",
             "kumamoto-hotel-castle",
+            "kumamoto-new-year-opening-hours",
             "hakata-to-nagasaki",
             "nagasaki-winter-lantern-2027",
             "hakata-to-hiroshima",
@@ -1578,6 +1579,11 @@
       "card": "유후인 호텔 슈호칸",
       "blurb": "역 도보 12분, 4층 노천탕 15~24시, 가이세키 석식 플랜, 화양실 5인",
       "kind": "hotels"
+    },
+    "kumamoto-new-year-opening-hours": {
+      "card": "구마모토 1월 1일 영업 (연말연시)",
+      "blurb": "구마모토성 1/1 무료, 사쿠라마치 무휴, 아뮤플라자 1/1 휴관, 전차 특별 시간표",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
