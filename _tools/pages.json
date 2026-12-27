@@ -334,6 +334,7 @@
             "hotel-liber-osaka",
             "the-park-front-hotel-usj",
             "hotel-keihan-universal-tower",
+            "singulari-hotel-usj",
             "universal-port-vs-vita"
           ]
         }
@@ -1584,6 +1585,11 @@
       "card": "구마모토 1월 1일 영업 (연말연시)",
       "blurb": "구마모토성 1/1 무료, 사쿠라마치 무휴, 아뮤플라자 1/1 휴관, 전차 특별 시간표",
       "kind": "guide"
+    },
+    "singulari-hotel-usj": {
+      "card": "더 싱귤러리 호텔 & 스카이스파",
+      "blurb": "역 직결, 전망 노천탕 15~11시, 조식 2,750엔, 트윈 110cm×2",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [

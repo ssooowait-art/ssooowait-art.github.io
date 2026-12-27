@@ -572,6 +572,9 @@ PAGES = {
     "yufuin-shuhokan": ([(lambda: [("y-shuhokan", "유후인 호텔 슈호칸")],
         dict(region="yufuin", frame=("yufuin",), lead="JR 유후인역과 슈호칸 위치입니다. 호텔은 역 북쪽 가와카미 지역에 있고, 공식 안내로 걸어서 12분입니다."))],
         "가는 법 <small>역에서 걸어서 12분, 송영 없음</small></h2>\n"),
+    "singulari-hotel-usj": ([(lambda: [("o-singulari", "더 싱귤러리 호텔"), ("o-keihan-tower", "호텔 케이한 유니버셜 타워")],
+        dict(region="usj", frame=("city", "sakurajima"), lead="더 싱귤러리 호텔과 유니버설시티역 위치입니다. 06번에서 함께 소개한 호텔 케이한 유니버셜 타워도 표시했습니다."))],
+        "위치와 가는 법 <small>유니버설시티역 직결</small></h2>\n"),
 }
 
 
