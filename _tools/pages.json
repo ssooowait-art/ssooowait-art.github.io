@@ -85,6 +85,7 @@
             "mitsui-garden-hotel-fukuoka-gion",
             "daiwa-roynet-hakata-gion",
             "dormy-inn-hakata-gion",
+            "torifito-hakata-gion",
             "hotel-new-otani-hakata",
             "hotel-il-palazzo-fukuoka",
             "hotel-resol-trinity-hakata",
@@ -1589,6 +1590,11 @@
     "singulari-hotel-usj": {
       "card": "더 싱귤러리 호텔 & 스카이스파",
       "blurb": "역 직결, 전망 노천탕 15~11시, 조식 2,750엔, 트윈 110cm×2",
+      "kind": "hotels"
+    },
+    "torifito-hakata-gion": {
+      "card": "토리피토 하카타 기온: 대욕장·조식",
+      "blurb": "기온역 5분, 대욕장 15~25시, 조식 1,980엔, 트윈 23㎡ 3명",
       "kind": "hotels"
     }
   },

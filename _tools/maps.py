@@ -575,6 +575,9 @@ PAGES = {
     "singulari-hotel-usj": ([(lambda: [("o-singulari", "더 싱귤러리 호텔"), ("o-keihan-tower", "호텔 케이한 유니버셜 타워")],
         dict(region="usj", frame=("city", "sakurajima"), lead="더 싱귤러리 호텔과 유니버설시티역 위치입니다. 06번에서 함께 소개한 호텔 케이한 유니버셜 타워도 표시했습니다."))],
         "위치와 가는 법 <small>유니버설시티역 직결</small></h2>\n"),
+    "torifito-hakata-gion": ([(lambda: [("torifito", "토리피토 하카타 기온")],
+        dict(frame=("gion", "kushida", "hakata", "nakasu"), lead="토리피토 하카타 기온과 기온역·구시다진자마에역·하카타역 위치입니다. 호텔 안내로 기온역 2번 출구에서 걸어서 약 5분입니다."))],
+        "위치와 가는 법 <small>기온역 2번 출구에서 5분</small></h2>\n"),
 }
 
 
