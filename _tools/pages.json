@@ -205,7 +205,8 @@
             "yufuin-winter-weather",
             "yufuin-new-year-opening-hours",
             "yufuin-day-onsen",
-            "yufuin-yasuha"
+            "yufuin-yasuha",
+            "yufuin-shuhokan"
           ]
         }
       ],
@@ -1572,6 +1573,11 @@
       "kind": "news",
       "ogcard": true,
       "badge": "1월 3일 임시 미즈호"
+    },
+    "yufuin-shuhokan": {
+      "card": "유후인 호텔 슈호칸",
+      "blurb": "역 도보 12분, 4층 노천탕 15~24시, 가이세키 석식 플랜, 화양실 5인",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [

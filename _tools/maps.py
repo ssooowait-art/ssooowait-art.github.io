@@ -569,6 +569,9 @@ PAGES = {
     "yufuin-yasuha": ([(lambda: [("y-yasuha", "유후인 야스하")],
         dict(region="yufuin", frame=("yufuin",), lead="JR 유후인역과 야스하 위치입니다. 료칸은 역 북쪽 언덕 위 가와카미 지역에 있습니다."))],
         "가는 법과 무료 픽업 <small>전날까지 신청</small></h2>\n"),
+    "yufuin-shuhokan": ([(lambda: [("y-shuhokan", "유후인 호텔 슈호칸")],
+        dict(region="yufuin", frame=("yufuin",), lead="JR 유후인역과 슈호칸 위치입니다. 호텔은 역 북쪽 가와카미 지역에 있고, 공식 안내로 걸어서 12분입니다."))],
+        "가는 법 <small>역에서 걸어서 12분, 송영 없음</small></h2>\n"),
 }
 
 
