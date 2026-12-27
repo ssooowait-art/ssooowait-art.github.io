@@ -578,6 +578,9 @@ PAGES = {
     "torifito-hakata-gion": ([(lambda: [("torifito", "토리피토 하카타 기온")],
         dict(frame=("gion", "kushida", "hakata", "nakasu"), lead="토리피토 하카타 기온과 기온역·구시다진자마에역·하카타역 위치입니다. 호텔 안내로 기온역 2번 출구에서 걸어서 약 5분입니다."))],
         "위치와 가는 법 <small>기온역 2번 출구에서 5분</small></h2>\n"),
+    "band-hotel-hakata": ([(lambda: [("band", "밴드호텔 하카타"), ("mitsui-garden-hotel-fukuoka-nakasu", "미쓰이 가든 나카스")],
+        dict(frame=("nakasu", "kushida", "tenjin"), lead="밴드호텔 하카타와 주변 역 위치입니다. 06번에서 소개한 미쓰이 가든 호텔 나카스도 함께 표시했습니다. 거리는 직선거리입니다."))],
+        "위치 <small>하루요시, 나카스 남쪽 강 건너편</small></h2>\n"),
 }
 
 

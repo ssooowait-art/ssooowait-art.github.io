@@ -86,6 +86,7 @@
             "daiwa-roynet-hakata-gion",
             "dormy-inn-hakata-gion",
             "torifito-hakata-gion",
+            "band-hotel-hakata",
             "hotel-new-otani-hakata",
             "hotel-il-palazzo-fukuoka",
             "hotel-resol-trinity-hakata",
@@ -1595,6 +1596,11 @@
     "torifito-hakata-gion": {
       "card": "토리피토 하카타 기온: 대욕장·조식",
       "blurb": "기온역 5분, 대욕장 15~25시, 조식 1,980엔, 트윈 23㎡ 3명",
+      "kind": "hotels"
+    },
+    "band-hotel-hakata": {
+      "card": "밴드호텔 하카타: 3~4인실·숙박세",
+      "blurb": "트리플 28.8㎡~, 5세 이하 무료, 체크아웃 10시, 조식·주차 없음",
       "kind": "hotels"
     }
   },
