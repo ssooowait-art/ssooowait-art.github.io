@@ -45,7 +45,8 @@
             "fukuoka-nagasaki-route",
             "fukuoka-kumamoto-route",
             "dazaifu-yanagawa-day-route",
-            "fukuoka-yufuin-kids-route"
+            "fukuoka-yufuin-kids-route",
+            "yufuin-couple-1-night-route"
           ]
         },
         {
@@ -1073,6 +1074,13 @@
       "ogcard": true,
       "badge": "야경 2박3일"
     },
+    "yufuin-couple-1-night-route": {
+      "card": "커플 유후인 1박2일 료칸 루트",
+      "blurb": "유후인노모리로 가서 객실 온천 료칸 1박, 아침 안개와 마차, 공항 직행 버스 3,250엔",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "커플 1박2일"
+    },
     "fukuoka-yufuin-kids-route": {
       "card": "아이와 후쿠오카+유후인 3박4일",
       "blurb": "유후인노모리로 가족실 료칸 1박, 큰 짐 배송 2,500엔, 캐널시티 분수와 호빵맨 박물관",
@@ -1645,6 +1653,7 @@
     "kitakyushu-day-trip",
     "kansai-airport-to-umeda",
     "yufuin-to-beppu",
-    "beppu-jigoku-meguri"
+    "beppu-jigoku-meguri",
+    "yufuin-couple-1-night-route"
   ]
 }
