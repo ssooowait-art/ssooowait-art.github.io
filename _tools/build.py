@@ -579,7 +579,7 @@ def build_home(metas):
             for i, s in enumerate(slugs)]},
     ]
     title = f"{NAME} · 후쿠오카 야르한 호텔 추천"
-    card = og.og_card("home", "후쿠오카 야르한 호텔 추천!", "하카타역 · 텐진 · 나카스", NAME, SITE["tagline"])
+    card = og.home_card("home-yarr", "후쿠오카", "야르한", "호텔", "하카타 · 텐진 · 나카스 · 유후인 · 오사카", NAME)
     (ROOT / "index.html").write_text(
         page(title, SITE["desc"], URL + "/", "\n".join(body), graph, extra_head=NAVER_VERIFY + "\n",
              og_image=URL + card if card else None),

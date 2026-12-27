@@ -91,6 +91,69 @@ def og_card(key, title, label, site_name, tagline):
     return f"/images/og/{out.name}"
 
 
+def _black(size):
+    """Heaviest Korean weight for display type (Noto Sans KR, OFL), else the bold font."""
+    from PIL import ImageFont
+    f = pathlib.Path(r"C:\Windows\Fonts\NotoSansKR-VF.ttf")
+    if f.exists():
+        font = ImageFont.truetype(str(f), size)
+        font.set_variation_by_axes([900])
+        return font
+    return _font(size)
+
+
+def _tight(draw, x, base, text, font, fill, track):
+    """Draw text on a baseline with letter spacing track (em); return the end x."""
+    for ch in text:
+        draw.text((x, base), ch, font=font, fill=fill, anchor="ls")
+        x += draw.textlength(ch, font=font) + track * font.size
+    return x - track * font.size
+
+
+def _bed(d, x, y, s, frame, dot):
+    """The logo's bed, s px per favicon unit; (x, y) is the head post's top left."""
+    r = lambda a, b, c, e, k, col: d.rounded_rectangle([x + a * s, y + b * s, x + c * s, y + e * s], radius=k * s, fill=col)
+    r(0, 0, 8, 28, 3, frame)
+    r(0, 12, 40, 23, 0, frame)
+    r(24, 12, 40, 28, 5, frame)
+    r(32, 20, 40, 28, 0, frame)
+    r(0, 20, 8, 28, 0, frame)
+    d.ellipse([x + 11 * s, y, x + 21 * s, y + 10 * s], fill=dot)
+
+
+def home_card(key, line1, mark, rest, strip, site_name):
+    """Share image of the home page: huge two-line title, one word on a lime slab, lime strip below.
+
+    The top right stays empty: Threads puts its close button there.
+    """
+    if _font(10) is None:
+        return None
+    from PIL import Image, ImageDraw
+    out = ROOT / "images" / "og" / f"{key}.png"
+    if _stale(out, "|".join(["home1", line1, mark, rest, strip, site_name])):
+        k = 2  # drawn at double size, then reduced for smooth edges
+        im = Image.new("RGB", (1200 * k, 630 * k), BRAND)
+        d = ImageDraw.Draw(im)
+        x, track = 56 * k, -.05
+        big, small = _black(220 * k), _black(42 * k)
+        _tight(d, x - 8 * k, 228 * k, line1, big, PAPER, track)
+        w = _tight(d, 0, -999, mark, big, PAPER, track)
+        slab, ink = Image.new("L", im.size, 0), Image.new("L", im.size, 0)
+        ImageDraw.Draw(slab).rounded_rectangle([x - 12 * k, 281 * k, x + w + 28 * k, 517 * k], radius=26 * k, fill=255)
+        _tight(ImageDraw.Draw(ink), x + 8 * k, 482 * k, mark, big, 255, track)
+        for mask, col in ((slab, ACCENT), (ink, BRAND)):  # the slab leans a little
+            im.paste(col, (0, 0), mask.rotate(1.5, Image.BICUBIC, center=(x + w / 2, 399 * k)))
+        _tight(d, x + w + 48 * k, 482 * k, rest, big, PAPER, track)
+        d.rectangle([0, 546 * k, 1200 * k, 630 * k], fill=ACCENT)
+        _tight(d, x, 603 * k, strip, small, BRAND, -.02)
+        bx = 1144 * k - _tight(d, 0, -999, site_name, small, BRAND, -.02)
+        _tight(d, bx, 603 * k, site_name, small, BRAND, -.02)
+        _bed(d, bx - 68 * k, 570 * k, 1.3 * k, BRAND, PAPER)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        im.resize((1200, 630), Image.LANCZOS).save(out, "PNG", optimize=True)
+    return f"/images/og/{out.name}"
+
+
 def badge_thumb(key, badge):
     """Draw images/thumb/badge-<key>.png (480x270) and return (path, w, h), or None."""
     f = _font(46)
