@@ -1481,5 +1481,129 @@
   },
   "caption": "The numbers match the list. Gwanghwamun and Seodaemun are on Line 5, City Hall on Lines 1 and 2, Euljiro 1-ga on Line 2.",
   "minspan": 1500
+ },
+ "bpluxury": {
+  "region": {
+   "base": "haeundae",
+   "stations": {
+    "hs": {
+     "ko": "Haeundae Station",
+     "lat": 35.1636,
+     "lon": 129.1588
+    },
+    "jd": {
+     "ko": "Jung Station",
+     "lat": 35.1665,
+     "lon": 129.1676
+    }
+   },
+   "refs": [
+    "hs"
+   ],
+   "core": [
+    "hs",
+    "jd"
+   ]
+  },
+  "hotels": {
+   "pd": {
+    "label": "Paradise Hotel Busan",
+    "ko": "Paradise Hotel Busan",
+    "lat": 35.1602041,
+    "lon": 129.1652071
+   },
+   "sg": {
+    "label": "SIGNIEL BUSAN",
+    "ko": "SIGNIEL BUSAN",
+    "lat": 35.1598007,
+    "lon": 129.169609
+   },
+   "gj": {
+    "label": "Grand Josun Busan",
+    "ko": "Grand Josun Busan",
+    "lat": 35.1601506,
+    "lon": 129.1632158
+   }
+  },
+  "caption": "1 Paradise, 2 SIGNIEL, 3 Grand Josun, all on Haeundae Beach. LOTTE HOTEL BUSAN (Seomyeon) and Ananti at Busan Cove (Gijang) are off this map. Haeundae and Jung stations are on Line 2.",
+  "minspan": 1300
+ },
+ "ygbudget": {
+  "region": {
+   "base": "guro",
+   "stations": {
+    "ydp": {
+     "ko": "Yeongdeungpo Station",
+     "lat": 37.515363,
+     "lon": 126.906935
+    },
+    "sg": {
+     "ko": "Singil Station",
+     "lat": 37.516649,
+     "lon": 126.918744
+    },
+    "gdc": {
+     "ko": "Guro Digital Complex Station",
+     "lat": 37.485276,
+     "lon": 126.901592,
+     "lab": [
+      -8,
+      -8,
+      "end"
+     ]
+    },
+    "sdb": {
+     "ko": "Sindaebang Station",
+     "lat": 37.487595,
+     "lon": 126.913392,
+     "lab": [
+      8,
+      4,
+      "start"
+     ]
+    }
+   },
+   "refs": [],
+   "core": [
+    "ydp",
+    "sg",
+    "gdc",
+    "sdb"
+   ]
+  },
+  "hotels": {
+   "ty": {
+    "label": "Toyoko Inn Seoul Yeongdeungpo",
+    "ko": "Toyoko Inn Seoul Yeongdeungpo",
+    "lat": 37.517736,
+    "lon": 126.911984
+   },
+   "ff": {
+    "label": "Fairfield by Marriott Seoul",
+    "ko": "Fairfield by Marriott Seoul",
+    "lat": 37.517099,
+    "lon": 126.909324
+   },
+   "ss": {
+    "label": "Shilla Stay Guro",
+    "ko": "Shilla Stay Guro",
+    "lat": 37.485637,
+    "lon": 126.904217
+   },
+   "fp": {
+    "label": "Four Points by Sheraton Seoul, Guro",
+    "ko": "Four Points by Sheraton Seoul, Guro",
+    "lat": 37.48375,
+    "lon": 126.899
+   },
+   "an": {
+    "label": "Anook Signature Seoul Guro",
+    "ko": "Anook Signature Seoul Guro",
+    "lat": 37.48118,
+    "lon": 126.91279
+   }
+  },
+  "caption": "The numbers match the list. Yeongdeungpo is on Line 1, Singil on Lines 1 and 5, Guro Digital Complex and Sindaebang on Line 2. The Four Points and Anook pins are approximate, from their street addresses.",
+  "minspan": 4200
  }
 }

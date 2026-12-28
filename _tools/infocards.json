@@ -854,5 +854,163 @@
    ]
   ],
   "foot": "Four Seasons says all three pools are complimentary for guests, with a Korean sauna."
+ },
+ "en-bp-card.jpg": {
+  "title": "Busan luxury hotels with pools: rates seen",
+  "sub": "Official websites, checked December 28, 2026. KRW per room per night, taxes included.",
+  "rows": [
+   [
+    "SIGNIEL BUSAN",
+    "Bed & Breakfast offer, from",
+    "from 422,048",
+    422048
+   ],
+   [
+    "Paradise Hotel Busan",
+    "Room Only, Wed Jan 13, pools included",
+    "290,400",
+    290400
+   ],
+   [
+    "Ananti at Busan Cove",
+    "Cabin S Forest View, Wed Jan 13",
+    "276,000",
+    276000
+   ],
+   [
+    "Grand Josun Busan",
+    "City Breaks, members, room only, from",
+    "from 232,320",
+    232320
+   ],
+   [
+    "LOTTE HOTEL BUSAN",
+    "Homepage Rate, room only, from",
+    "from 213,807",
+    213807
+   ]
+  ],
+  "foot": "Dated rates and 'from' prices are not like for like. Saturdays cost far more (Paradise 508,200, Ananti 441,000 on Jan 16)."
+ },
+ "en-bp-card-pool.jpg": {
+  "title": "Winter pools and what guests pay",
+  "sub": "Official pool pages, checked December 28, 2026.",
+  "head": [
+   "Hotel",
+   "Winter hours",
+   "Guest fee"
+  ],
+  "rows": [
+   [
+    "Paradise Hotel Busan",
+    "Outdoor ocean spa pool + Cimer",
+    "4 sessions, 08:00-21:50",
+    "!KRW 44,000 adult"
+   ],
+   [
+    "SIGNIEL BUSAN",
+    "Heated outdoor infinity pool",
+    "09:00-22:00",
+    "None listed"
+   ],
+   [
+    "Grand Josun Busan",
+    "Outdoor pool, warm all year",
+    "09:00-21:00",
+    "None listed"
+   ],
+   [
+    "LOTTE HOTEL BUSAN",
+    "Aqua Haven, heated rooftop pool",
+    "09:00-22:00",
+    "!KRW 30,000 adult"
+   ],
+   [
+    "Ananti at Busan Cove",
+    "Water House mini infinity, ~35°C",
+    "09:00-20:00",
+    "Free (facility page)"
+   ]
+  ],
+  "foot": "Paradise's fee is waived on its own packages; Lotte's for Premier rooms and up."
+ },
+ "en-yg-card.jpg": {
+  "title": "Yeongdeungpo and Guro: rates seen",
+  "sub": "Official booking pages, checked December 28, 2026. KRW per room, two adults, Wed Jan 13, 2027.",
+  "rows": [
+   [
+    "Four Points by Sheraton Seoul, Guro",
+    "Superior, 1 king, flexible",
+    "137,500",
+    137500
+   ],
+   [
+    "Shilla Stay Guro",
+    "Standard, room only, non-member",
+    "117,810",
+    117810
+   ],
+   [
+    "Fairfield by Marriott Seoul",
+    "Premier Room, flexible",
+    "110,000",
+    110000
+   ],
+   [
+    "Toyoko Inn Seoul Yeongdeungpo",
+    "Economy Double, breakfast included",
+    "92,000",
+    92000
+   ],
+   [
+    "Anook Signature Seoul Guro",
+    "Standard, 2 twin, flexible",
+    "88,000",
+    88000
+   ]
+  ],
+  "foot": "Members pay less at all five. All under KRW 150,000 (about US$110) on this weekday."
+ },
+ "en-yg-card-station.jpg": {
+  "title": "Stations and check-out times",
+  "sub": "From the hotels' official pages, checked December 28, 2026.",
+  "head": [
+   "Hotel",
+   "Nearest station",
+   "Check-out"
+  ],
+  "rows": [
+   [
+    "Toyoko Inn Seoul Yeongdeungpo",
+    "Lines 1 and 5",
+    "Singil Exit 3, 5 min",
+    "!10:00"
+   ],
+   [
+    "Fairfield by Marriott Seoul",
+    "Line 1",
+    "Yeongdeungpo, ~290 m",
+    "12:00"
+   ],
+   [
+    "Shilla Stay Guro",
+    "Line 2, Guro Digital Complex",
+    "Exit 6, 5 min",
+    "12:00"
+   ],
+   [
+    "Four Points by Sheraton, Guro",
+    "Line 2, Guro Digital Complex",
+    "3 min walk",
+    "12:00"
+   ],
+   [
+    "Anook Signature Seoul Guro",
+    "Line 2",
+    "Sindaebang, ~700 m",
+    "11:00"
+   ]
+  ],
+  "foot": "Walking times are the hotels' own; metre distances are straight lines on our map."
  }
 }

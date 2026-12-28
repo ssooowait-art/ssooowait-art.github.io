@@ -481,6 +481,26 @@
    "name": "Hotel Sunbee",
    "url": "https://www.hotelsunbee.com/",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=1005102&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-jongno"
+  },
+  "toyokoydp": {
+   "name": "Toyoko Inn Seoul Yeongdeungpo",
+   "url": "https://www.toyoko-inn.com/search/detail/00311?lcl_id=en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=52186158&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-yeongdeungpo"
+  },
+  "fairfieldsel": {
+   "name": "Fairfield by Marriott Seoul",
+   "url": "https://www.marriott.com/en-us/hotels/selfi-fairfield-seoul/overview/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=17312071&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-yeongdeungpo"
+  },
+  "shillaguro": {
+   "name": "Shilla Stay Guro",
+   "url": "https://www.shillahotels.com/en/shillastay/guro/index.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=4439376&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-guro"
+  },
+  "fpguro": {
+   "name": "Four Points by Sheraton Seoul, Guro",
+   "url": "https://www.marriott.com/en-us/hotels/selfu-four-points-seoul-guro/overview/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988639&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-guro"
   }
  },
  "pages": {
@@ -821,6 +841,32 @@
    "image": "en-ghl-card.jpg",
    "published": "2026-12-27",
    "modified": "2026-12-27"
+  },
+  "busan-luxury-hotels-with-pools": {
+   "hub": "busan",
+   "place": "Busan",
+   "tag": "Busan",
+   "card": "Busan luxury hotels with heated pools",
+   "blurb": "Five Busan luxury hotels whose pools stay warm in winter: hours, what guests pay, and official rates from KRW 213,807.",
+   "title": "5 Busan Luxury Hotels with Heated Pools for Winter (2026)",
+   "h1": "Busan luxury hotels with heated pools",
+   "desc": "Paradise, Signiel, Grand Josun, Lotte Hotel Busan and Ananti Cove compared on their pools: winter hours, guest fees, swim-cap and child rules, and official room rates checked December 28, 2026.",
+   "image": "en-bp-card.jpg",
+   "published": "2026-12-28",
+   "modified": "2026-12-28"
+  },
+  "yeongdeungpo-guro-budget-hotels": {
+   "hub": "seoul",
+   "place": "Yeongdeungpo and Guro, Seoul",
+   "tag": "Seoul",
+   "card": "Budget hotels in Yeongdeungpo and Guro",
+   "blurb": "Five branded hotels under KRW 150,000 in south-west Seoul, from KRW 88,000, by Yeongdeungpo, Singil and Guro Digital Complex stations.",
+   "title": "5 Budget Hotels in Yeongdeungpo and Guro, Seoul (2026)",
+   "h1": "Budget hotels in Yeongdeungpo and Guro, Seoul",
+   "desc": "Toyoko Inn, Fairfield by Marriott, Shilla Stay Guro, Four Points Guro and Anook Signature compared on official weekday rates from KRW 88,000, stations, rooms, breakfast and check-out times.",
+   "image": "en-yg-card.jpg",
+   "published": "2026-12-28",
+   "modified": "2026-12-28"
   }
  }
 }
