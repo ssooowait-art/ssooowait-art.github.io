@@ -87,6 +87,7 @@
             "daiwa-roynet-hakata-gion",
             "dormy-inn-hakata-gion",
             "torifito-hakata-gion",
+            "bouncee-by-rihga-hakata",
             "band-hotel-hakata",
             "hotel-new-otani-hakata",
             "hotel-il-palazzo-fukuoka",
@@ -1616,6 +1617,11 @@
       "card": "후쿠오카 버스 요금 2/27부터 현금 30엔 인상",
       "blurb": "텐진~하카타역 현금 180엔, IC·카드는 150엔 그대로. 공항버스는 카드 +20엔",
       "kind": "transit"
+    },
+    "bouncee-by-rihga-hakata": {
+      "card": "바운시 바이 리가 하카타: 대욕장·조식",
+      "blurb": "2026년 9월 개업, 쿠시다진자마에역 1분, 사우나 대욕장, 조식 투숙객 3,000엔",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [

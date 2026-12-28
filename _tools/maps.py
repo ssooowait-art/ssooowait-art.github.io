@@ -587,6 +587,9 @@ PAGES = {
     "fukuoka-bus-fare-2027": ([(lambda: [("solaria-nishitetsu-hotel-fukuoka", "솔라리아 니시테츠 (텐진 버스센터 위)"), ("nishitetsu-hotel-croom-hakata", "크룸 하카타")],
         dict(frame=("airport", "hakata", "tenjin"), show=["airport", "higashihie", "hakata", "gion", "nakasu", "tenjin"], lead="텐진~하카타역(150엔 구간)과 공항 국제선 버스가 오가는 시내 중심부입니다. 06번에서 소개한 버스터미널 근처 호텔 두 곳도 표시했습니다. 거리는 직선거리입니다."))],
         "공항버스·다자이후 버스 <small>현금 +30엔, 캐시리스 +20엔</small></h2>\n"),
+    "bouncee-by-rihga-hakata": ([(lambda: [("bouncee", "BOUNCEE by RIHGA"), ("torifito", "토리피토 하카타 기온")],
+        dict(frame=("gion", "kushida", "hakata", "nakasu"), lead="BOUNCEE by RIHGA와 쿠시다진자마에역·기온역·하카타역 위치입니다. 06번에서 소개한 토리피토 하카타 기온도 함께 표시했습니다. 거리는 직선거리입니다."))],
+        "위치와 가는 법 <small>쿠시다진자마에역 5번 출구 1분</small></h2>\n"),
 }
 
 
