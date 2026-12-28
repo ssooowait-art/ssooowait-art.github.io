@@ -211,6 +211,7 @@
             "yufuin-new-year-opening-hours",
             "yufuin-day-onsen",
             "yufuin-yasuha",
+            "yufuin-musoen",
             "yufuin-shuhokan"
           ]
         }
@@ -1627,6 +1628,11 @@
     "onyado-nono-namba": {
       "card": "온야도 노노 난바: 조식·온천·4인실",
       "blurb": "닛폰바시역 1분, 천연온천 15:00~10:00, 조식 2,500엔, 야식 라멘 무료",
+      "kind": "hotels"
+    },
+    "yufuin-musoen": {
+      "card": "유후인 무소엔: 가족탕·가이세키·객실",
+      "blurb": "유후다케 보이는 150다다미 노천탕, 예약 없는 가족탕, 당일 온천 1,000엔, 송영 없음",
       "kind": "hotels"
     }
   },
