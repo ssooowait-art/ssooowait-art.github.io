@@ -212,6 +212,7 @@
             "yufuin-day-onsen",
             "yufuin-yasuha",
             "yufuin-musoen",
+            "sansou-murata-yufuin",
             "yufuin-shuhokan"
           ]
         }
@@ -1633,6 +1634,11 @@
     "yufuin-musoen": {
       "card": "유후인 무소엔: 가족탕·가이세키·객실",
       "blurb": "유후다케 보이는 150다다미 노천탕, 예약 없는 가족탕, 당일 온천 1,000엔, 송영 없음",
+      "kind": "hotels"
+    },
+    "sansou-murata-yufuin": {
+      "card": "유후인 산소 무라타: 가격·객실 12곳",
+      "blurb": "별채 12실 63~165㎡ 객실 온천, 1인 74,800엔부터, 객실별 식사 장소·송영",
       "kind": "hotels"
     }
   },

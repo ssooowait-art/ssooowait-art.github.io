@@ -596,6 +596,9 @@ PAGES = {
     "yufuin-musoen": ([(lambda: [("y-musoen", "무소엔"), ("y-yasuha", "유후인 야스하")],
         dict(region="yufuin", frame=("yufuin",), lead="JR 유후인역과 무소엔 위치입니다. 무소엔은 역 남쪽 언덕 위에 있습니다. 07번에서 소개한 야스하도 함께 표시했습니다. 거리는 직선거리입니다."))],
         "위치와 가는 법 <small>송영 없음, 택시 약 5분</small></h2>\n"),
+    "sansou-murata-yufuin": ([(lambda: [("y-murata", "산소 무라타"), ("y-shuhokan", "유후인 호텔 슈호칸")],
+        dict(region="yufuin", frame=("yufuin",), lead="JR 유후인역과 산소 무라타 위치입니다. 06번에서 소개한 슈호칸도 함께 표시했습니다. 거리는 직선거리입니다."))],
+        "위치와 송영 <small>가와카미, 유후인 안 무료 송영</small></h2>\n"),
 }
 
 
