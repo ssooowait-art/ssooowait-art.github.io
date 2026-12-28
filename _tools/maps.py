@@ -584,6 +584,9 @@ PAGES = {
     "band-hotel-hakata": ([(lambda: [("band", "밴드호텔 하카타"), ("mitsui-garden-hotel-fukuoka-nakasu", "미쓰이 가든 나카스")],
         dict(frame=("nakasu", "kushida", "tenjin"), lead="밴드호텔 하카타와 주변 역 위치입니다. 06번에서 소개한 미쓰이 가든 호텔 나카스도 함께 표시했습니다. 거리는 직선거리입니다."))],
         "위치 <small>하루요시, 나카스 남쪽 강 건너편</small></h2>\n"),
+    "fukuoka-bus-fare-2027": ([(lambda: [("solaria-nishitetsu-hotel-fukuoka", "솔라리아 니시테츠 (텐진 버스센터 위)"), ("nishitetsu-hotel-croom-hakata", "크룸 하카타")],
+        dict(frame=("airport", "hakata", "tenjin"), show=["airport", "higashihie", "hakata", "gion", "nakasu", "tenjin"], lead="텐진~하카타역(150엔 구간)과 공항 국제선 버스가 오가는 시내 중심부입니다. 06번에서 소개한 버스터미널 근처 호텔 두 곳도 표시했습니다. 거리는 직선거리입니다."))],
+        "공항버스·다자이후 버스 <small>현금 +30엔, 캐시리스 +20엔</small></h2>\n"),
 }
 
 
