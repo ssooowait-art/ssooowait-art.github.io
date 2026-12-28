@@ -309,6 +309,7 @@
             "namba-oriental-hotel",
             "apa-hotel-namba-ekimae-tower",
             "dormy-inn-osaka",
+            "onyado-nono-namba",
             "hotel-keihan-namba-grande",
             "monterey-grasmere-osaka",
             "fraser-residence-nankai-osaka",
@@ -1621,6 +1622,11 @@
     "bouncee-by-rihga-hakata": {
       "card": "바운시 바이 리가 하카타: 대욕장·조식",
       "blurb": "2026년 9월 개업, 쿠시다진자마에역 1분, 사우나 대욕장, 조식 투숙객 3,000엔",
+      "kind": "hotels"
+    },
+    "onyado-nono-namba": {
+      "card": "온야도 노노 난바: 조식·온천·4인실",
+      "blurb": "닛폰바시역 1분, 천연온천 15:00~10:00, 조식 2,500엔, 야식 라멘 무료",
       "kind": "hotels"
     }
   },

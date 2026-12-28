@@ -590,6 +590,9 @@ PAGES = {
     "bouncee-by-rihga-hakata": ([(lambda: [("bouncee", "BOUNCEE by RIHGA"), ("torifito", "토리피토 하카타 기온")],
         dict(frame=("gion", "kushida", "hakata", "nakasu"), lead="BOUNCEE by RIHGA와 쿠시다진자마에역·기온역·하카타역 위치입니다. 06번에서 소개한 토리피토 하카타 기온도 함께 표시했습니다. 거리는 직선거리입니다."))],
         "위치와 가는 법 <small>쿠시다진자마에역 5번 출구 1분</small></h2>\n"),
+    "onyado-nono-namba": ([(lambda: [("o-nono-namba", "온야도 노노 난바"), ("o-dormy-premium-namba", "도미인 프리미엄 난바")],
+        dict(region="namba", frame=("nipponbashi", "metro", "shinsaibashi"), lead="온야도 노노 난바와 닛폰바시역·난바역 위치입니다. 07번에서 소개한 도미인 프리미엄 난바도 함께 표시했습니다. 거리는 직선거리입니다."))],
+        "위치와 가는 법 <small>닛폰바시역 6번 출구 1분</small></h2>\n"),
 }
 
 
