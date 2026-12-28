@@ -46,7 +46,8 @@
             "fukuoka-kumamoto-route",
             "dazaifu-yanagawa-day-route",
             "fukuoka-yufuin-kids-route",
-            "yufuin-couple-1-night-route"
+            "yufuin-couple-1-night-route",
+            "kyushu-onsen-4-days-route"
           ]
         },
         {
@@ -1079,6 +1080,13 @@
       "ogcard": true,
       "badge": "야경 2박3일"
     },
+    "kyushu-onsen-4-days-route": {
+      "card": "온천 3박4일 구로카와·유후인·벳푸",
+      "blurb": "구로카와 료칸 1박, 횡단버스로 유후인 들러 벳푸 2박, 지옥 순례와 300엔 공동탕",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "온천 3박4일"
+    },
     "yufuin-couple-1-night-route": {
       "card": "커플 유후인 1박2일 료칸 루트",
       "blurb": "유후인노모리로 가서 객실 온천 료칸 1박, 아침 안개와 마차, 공항 직행 버스 3,250엔",
@@ -1685,6 +1693,7 @@
     "yufuin-to-beppu",
     "beppu-jigoku-meguri",
     "yufuin-couple-1-night-route",
-    "fukuoka-bus-fare-2027"
+    "fukuoka-bus-fare-2027",
+    "kyushu-onsen-4-days-route"
   ]
 }
