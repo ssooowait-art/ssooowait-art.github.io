@@ -367,7 +367,8 @@
             "seollal-fukuoka-trip-2027",
             "kyoto-new-year-opening-hours",
             "kyoto-station-hotels",
-            "miyako-hotel-kyoto-hachijo"
+            "miyako-hotel-kyoto-hachijo",
+            "dormy-inn-premium-kyoto-ekimae"
           ]
         },
         {
@@ -1671,6 +1672,11 @@
     "huis-ten-bosch-hotels": {
       "card": "하우스텐보스 호텔 비교: 유럽·암스테르담·오쿠라",
       "blurb": "파크 안 암스테르담, 크루저 체크인 유럽, 조식 포함 로테르담, 역 앞 오쿠라 비교",
+      "kind": "hotels"
+    },
+    "dormy-inn-premium-kyoto-ekimae": {
+      "card": "도미인 교토 온천·대욕장 시간과 조식",
+      "blurb": "교토역 중앙 출구 3분, 9층 천연온천 15~10시, 조식 2,500엔, 야식 라멘 무료",
       "kind": "hotels"
     }
   },
