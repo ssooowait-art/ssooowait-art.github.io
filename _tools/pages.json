@@ -212,6 +212,7 @@
             "yufuin-new-year-opening-hours",
             "yufuin-day-onsen",
             "yufuin-yasuha",
+            "yufuin-tsukanoma",
             "yufuin-musoen",
             "sansou-murata-yufuin",
             "yufuin-shuhokan"
@@ -1647,6 +1648,11 @@
     "sansou-murata-yufuin": {
       "card": "유후인 산소 무라타: 가격·객실 12곳",
       "blurb": "별채 12실 63~165㎡ 객실 온천, 1인 74,800엔부터, 객실별 식사 장소·송영",
+      "kind": "hotels"
+    },
+    "yufuin-tsukanoma": {
+      "card": "유후인 츠카노마: 방 번호별 객실·당일 온천",
+      "blurb": "욕실 딸린 별채 9곳 번호별 비교, 당일 대노천탕 800엔, 식사 없는 자취형 숙소",
       "kind": "hotels"
     }
   },

@@ -599,6 +599,9 @@ PAGES = {
     "sansou-murata-yufuin": ([(lambda: [("y-murata", "산소 무라타"), ("y-shuhokan", "유후인 호텔 슈호칸")],
         dict(region="yufuin", frame=("yufuin",), lead="JR 유후인역과 산소 무라타 위치입니다. 06번에서 소개한 슈호칸도 함께 표시했습니다. 거리는 직선거리입니다."))],
         "위치와 송영 <small>가와카미, 유후인 안 무료 송영</small></h2>\n"),
+    "yufuin-tsukanoma": ([(lambda: [("y-tsukanoma", "유후인 츠카노마"), ("y-yasuha", "유후인 야스하")],
+        dict(region="yufuin", frame=("yufuin",), lead="JR 유후인역과 츠카노마 위치입니다. 츠카노마는 역 북쪽 가와카미 언덕에 있습니다. 07번에서 소개한 야스하도 함께 표시했습니다. 거리는 직선거리입니다."))],
+        "가는 법과 체크인 <small>중심부에서 차로 5분, 걸으면 오르막</small></h2>\n"),
 }
 
 
