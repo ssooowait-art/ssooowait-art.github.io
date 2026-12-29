@@ -240,6 +240,7 @@
             "kumamoto-new-year-opening-hours",
             "hakata-to-nagasaki",
             "nagasaki-winter-lantern-2027",
+            "huis-ten-bosch-hotels",
             "hakata-to-hiroshima",
             "hakata-to-kagoshima",
             "hakata-to-miyazaki",
@@ -1665,6 +1666,11 @@
     "miyako-hotel-kyoto-hachijo": {
       "card": "미야코 호텔 교토 하치조 조식·트리플",
       "blurb": "하치조 출구 2분, 조식 투숙객 3,300엔, 트리플 31㎡, 대욕장·코인세탁 없음",
+      "kind": "hotels"
+    },
+    "huis-ten-bosch-hotels": {
+      "card": "하우스텐보스 호텔 비교: 유럽·암스테르담·오쿠라",
+      "blurb": "파크 안 암스테르담, 크루저 체크인 유럽, 조식 포함 로테르담, 역 앞 오쿠라 비교",
       "kind": "hotels"
     }
   },
