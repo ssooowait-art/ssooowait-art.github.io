@@ -363,6 +363,7 @@
           "name": "날짜·연휴",
           "pages": [
             "japan-holidays-2027",
+            "seollal-fukuoka-trip-2027",
             "kyoto-new-year-opening-hours",
             "kyoto-station-hotels"
           ]
@@ -1654,6 +1655,11 @@
       "card": "유후인 츠카노마: 방 번호별 객실·당일 온천",
       "blurb": "욕실 딸린 별채 9곳 번호별 비교, 당일 대노천탕 800엔, 식사 없는 자취형 숙소",
       "kind": "hotels"
+    },
+    "seollal-fukuoka-trip-2027": {
+      "card": "설연휴 후쿠오카 여행 2027 (2/6~9)",
+      "blurb": "일본은 평소 영업, 랜턴 축제·하우스텐보스 조명 겹침. 2/8 박물관 휴관, 2월 날씨",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
