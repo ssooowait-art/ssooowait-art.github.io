@@ -501,6 +501,30 @@
    "name": "Four Points by Sheraton Seoul, Guro",
    "url": "https://www.marriott.com/en-us/hotels/selfu-four-points-seoul-guro/overview/",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=988639&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-guro"
+  },
+  "banyansel": {
+   "name": "Banyan Tree Club & Spa Seoul",
+   "url": "https://www.banyantreeclub.com/web/en/main/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988402&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-namsan"
+  },
+  "ghseoul": {
+   "name": "Grand Hyatt Seoul",
+   "url": "https://www.hyatt.com/grand-hyatt/en-US/selrs-grand-hyatt-seoul",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988623&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-namsan"
+  },
+  "shillasel": {
+   "name": "The Shilla Seoul",
+   "url": "https://www.shillahotels.com/en/theshilla/seoul/index.do",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988584&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-namsan"
+  },
+  "mondrianit": {
+   "name": "Mondrian Seoul Itaewon",
+   "url": "https://www.mondrianhotels.com/seoul-itaewon/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=59478652&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-itaewon"
+  },
+  "gmyongsan": {
+   "name": "Grand Mercure Ambassador Hotel and Residences Seoul Yongsan",
+   "url": "https://all.accor.com/hotel/9470/index.en.shtml"
   }
  },
  "pages": {
@@ -867,6 +891,19 @@
    "image": "en-yg-card.jpg",
    "published": "2026-12-28",
    "modified": "2026-12-28"
+  },
+  "yongsan-namsan-luxury-hotels": {
+   "hub": "seoul",
+   "place": "Yongsan and Namsan, Seoul",
+   "tag": "Seoul",
+   "card": "Luxury hotels in Yongsan and around Namsan",
+   "blurb": "Banyan Tree, Grand Hyatt, The Shilla, Grand Mercure Yongsan and Mondrian Itaewon: official rates from KRW 275,000, winter pools, shuttles and an ice rink.",
+   "title": "5 Luxury Hotels in Yongsan and Namsan, Seoul (2026)",
+   "h1": "Luxury hotels in Yongsan and around Namsan, Seoul",
+   "desc": "Banyan Tree, Grand Hyatt, The Shilla, Grand Mercure Yongsan and Mondrian Itaewon compared on official January rates, rooms, winter pools and stations, checked December 29, 2026.",
+   "image": "en-yn-card.jpg",
+   "published": "2026-12-29",
+   "modified": "2026-12-29"
   }
  }
 }

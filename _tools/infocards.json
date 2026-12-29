@@ -1012,5 +1012,84 @@
    ]
   ],
   "foot": "Walking times are the hotels' own; metre distances are straight lines on our map."
+ },
+ "en-yn-card.jpg": {
+  "title": "Yongsan and Namsan luxury hotels: rates seen",
+  "sub": "Official booking pages, checked December 29, 2026. KRW per room, two adults, Wed Jan 13, 2027.",
+  "rows": [
+   [
+    "Banyan Tree Club & Spa Seoul",
+    "Deluxe Pool, breakfast, before taxes",
+    "792,000",
+    792000
+   ],
+   [
+    "Grand Hyatt Seoul",
+    "Standard, daily rate",
+    "568,700",
+    568700
+   ],
+   [
+    "The Shilla Seoul",
+    "Deluxe, room only",
+    "528,000",
+    528000
+   ],
+   [
+    "Grand Mercure Yongsan",
+    "Junior Suite with kitchen",
+    "316,800",
+    316800
+   ],
+   [
+    "Mondrian Seoul Itaewon",
+    "Signature King",
+    "275,000",
+    275000
+   ]
+  ],
+  "foot": "Banyan Tree's rate is before taxes and includes breakfast; Grand Hyatt, Grand Mercure and Mondrian include taxes."
+ },
+ "en-yn-card-pool.jpg": {
+  "title": "Winter pools and check-in times",
+  "sub": "From the hotels' official pages, checked December 29, 2026.",
+  "head": [
+   "Hotel",
+   "Winter swimming",
+   "Check-in / out"
+  ],
+  "rows": [
+   [
+    "Banyan Tree Club & Spa Seoul",
+    "Pool in every room",
+    "Indoor pool 06:00-21:00",
+    "15:00 / 11:00"
+   ],
+   [
+    "Grand Hyatt Seoul",
+    "Indoor pool, Club Olympus",
+    "!Ice rink to Feb 28",
+    "15:00 / 11:00"
+   ],
+   [
+    "The Shilla Seoul",
+    "Indoor pool 06:00-22:00",
+    "!Outdoor shut to May",
+    "15:00 / 11:00"
+   ],
+   [
+    "Grand Mercure Yongsan",
+    "Pool listed on Accor",
+    "Hours to be confirmed",
+    "15:00 / 11:00"
+   ],
+   [
+    "Mondrian Seoul Itaewon",
+    "25 m indoor pool",
+    "Weekends: once a night",
+    "15:00 / 11:00"
+   ]
+  ],
+  "foot": "Banyan Tree's Club building facilities close February 15 - March 7, 2027."
  }
 }

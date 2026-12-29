@@ -1605,5 +1605,73 @@
   },
   "caption": "The numbers match the list. Yeongdeungpo is on Line 1, Singil on Lines 1 and 5, Guro Digital Complex and Sindaebang on Line 2. The Four Points and Anook pins are approximate, from their street addresses.",
   "minspan": 4200
+ },
+ "ynluxury": {
+  "region": {
+   "base": "yongsan",
+   "stations": {
+    "ys": {
+     "ko": "Yongsan Station",
+     "lat": 37.529953,
+     "lon": 126.964827
+    },
+    "it": {
+     "ko": "Itaewon Station",
+     "lat": 37.534503,
+     "lon": 126.994371
+    },
+    "hj": {
+     "ko": "Hangangjin Station",
+     "lat": 37.539796,
+     "lon": 127.001751
+    },
+    "dg": {
+     "ko": "Dongguk Univ. Station",
+     "lat": 37.559061,
+     "lon": 127.005727
+    }
+   },
+   "refs": [],
+   "core": [
+    "ys",
+    "it",
+    "hj",
+    "dg"
+   ]
+  },
+  "hotels": {
+   "by": {
+    "label": "Banyan Tree Club & Spa Seoul",
+    "ko": "Banyan Tree Club & Spa Seoul",
+    "lat": 37.5527,
+    "lon": 127.0015
+   },
+   "gh": {
+    "label": "Grand Hyatt Seoul",
+    "ko": "Grand Hyatt Seoul",
+    "lat": 37.539586,
+    "lon": 126.9975
+   },
+   "sh": {
+    "label": "The Shilla Seoul",
+    "ko": "The Shilla Seoul",
+    "lat": 37.55586,
+    "lon": 127.00515
+   },
+   "gm": {
+    "label": "Grand Mercure Ambassador Seoul Yongsan",
+    "ko": "Grand Mercure Ambassador Seoul Yongsan",
+    "lat": 37.5321,
+    "lon": 126.96107
+   },
+   "mo": {
+    "label": "Mondrian Seoul Itaewon",
+    "ko": "Mondrian Seoul Itaewon",
+    "lat": 37.52856,
+    "lon": 126.99313
+   }
+  },
+  "caption": "The numbers match the list. Yongsan is on Line 1 and KTX, Itaewon and Hangangjin on Line 6, Dongguk Univ. on Line 3. The Banyan Tree pin is approximate, from its street address.",
+  "minspan": 4000
  }
 }
