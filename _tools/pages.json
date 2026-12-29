@@ -365,7 +365,8 @@
             "japan-holidays-2027",
             "seollal-fukuoka-trip-2027",
             "kyoto-new-year-opening-hours",
-            "kyoto-station-hotels"
+            "kyoto-station-hotels",
+            "miyako-hotel-kyoto-hachijo"
           ]
         },
         {
@@ -1660,6 +1661,11 @@
       "card": "설연휴 후쿠오카 여행 2027 (2/6~9)",
       "blurb": "일본은 평소 영업, 랜턴 축제·하우스텐보스 조명 겹침. 2/8 박물관 휴관, 2월 날씨",
       "kind": "guide"
+    },
+    "miyako-hotel-kyoto-hachijo": {
+      "card": "미야코 호텔 교토 하치조 조식·트리플",
+      "blurb": "하치조 출구 2분, 조식 투숙객 3,300엔, 트리플 31㎡, 대욕장·코인세탁 없음",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
