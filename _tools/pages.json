@@ -47,7 +47,8 @@
             "dazaifu-yanagawa-day-route",
             "fukuoka-yufuin-kids-route",
             "yufuin-couple-1-night-route",
-            "kyushu-onsen-4-days-route"
+            "kyushu-onsen-4-days-route",
+            "yufuin-beppu-parents-route"
           ]
         },
         {
@@ -1678,6 +1679,13 @@
       "card": "도미인 교토 온천·대욕장 시간과 조식",
       "blurb": "교토역 중앙 출구 3분, 9층 천연온천 15~10시, 조식 2,500엔, 야식 라멘 무료",
       "kind": "hotels"
+    },
+    "yufuin-beppu-parents-route": {
+      "card": "부모님과 1박2일 유후인·벳푸",
+      "blurb": "짐은 하카타역에서 벳푸 숙소로 2,500엔, 유후인 산책 뒤 36번 버스로 역 앞 온천 호텔 1박·지옥 순례",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "부모님 1박2일"
     }
   },
   "usimsa_pages": [
@@ -1724,6 +1732,7 @@
     "beppu-jigoku-meguri",
     "yufuin-couple-1-night-route",
     "fukuoka-bus-fare-2027",
-    "kyushu-onsen-4-days-route"
+    "kyushu-onsen-4-days-route",
+    "yufuin-beppu-parents-route"
   ]
 }
