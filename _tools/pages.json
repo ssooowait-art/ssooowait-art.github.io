@@ -113,7 +113,8 @@
           "pages": [
             "fukuoka-ryokan",
             "daimaru-besso-futsukaichi",
-            "fukuoka-capsule-hotels"
+            "fukuoka-capsule-hotels",
+            "ninehours-hakata-station"
           ]
         },
         {
@@ -1691,6 +1692,11 @@
     "daimaru-besso-futsukaichi": {
       "card": "다이마루 벳소: 당일 온천 2,000엔·가이세키",
       "blurb": "후츠카이치 온천 100평 바위탕, 가이세키 8,690엔~, 객실 4동, 1/4~7 휴관",
+      "kind": "hotels"
+    },
+    "ninehours-hakata-station": {
+      "card": "나인아워즈 하카타역: 짐 보관·잠옷·조식",
+      "blurb": "니시21 출구 3분 캡슐호텔, 체크인 새벽 5시까지, 체크아웃 뒤 짐 보관 불가, 현금 불가",
       "kind": "hotels"
     }
   },
