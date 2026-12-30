@@ -338,6 +338,7 @@
           "pages": [
             "osaka-umeda-hotels",
             "osaka-usj-hotels",
+            "usj-january-hours-2027",
             "hotel-hankyu-respire-osaka",
             "hotel-granvia-osaka",
             "osaka-station-hotel",
@@ -1710,6 +1711,11 @@
       "card": "하라즈루노마이: 전 객실 원천 욕조",
       "blurb": "하라즈루 온천 객실 6타입 48~108㎡, 무료 송영(3일 전), 체크아웃 10:00",
       "kind": "hotels"
+    },
+    "usj-january-hours-2027": {
+      "card": "USJ 1월 영업시간 2027 날짜별",
+      "blurb": "1/2~31 9:00~20:00(1/24만 21시), 1/1 21시까지, 12/31 17시+카운트다운",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
