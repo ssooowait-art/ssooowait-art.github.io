@@ -113,6 +113,7 @@
           "pages": [
             "fukuoka-ryokan",
             "daimaru-besso-futsukaichi",
+            "harazuru-no-mai",
             "fukuoka-capsule-hotels",
             "ninehours-hakata-station"
           ]
@@ -1704,6 +1705,11 @@
       "card": "2027년 일본 여행 달라지는 것 8가지",
       "blurb": "출국세 3,000엔, 숙박세 5곳(2·4·6월), 후쿠오카 버스 현금 +30엔, 노조미 7월 인상",
       "kind": "guide"
+    },
+    "harazuru-no-mai": {
+      "card": "하라즈루노마이: 전 객실 원천 욕조",
+      "blurb": "하라즈루 온천 객실 6타입 48~108㎡, 무료 송영(3일 전), 체크아웃 10:00",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
