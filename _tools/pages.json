@@ -48,7 +48,8 @@
             "fukuoka-yufuin-kids-route",
             "yufuin-couple-1-night-route",
             "kyushu-onsen-4-days-route",
-            "yufuin-beppu-parents-route"
+            "yufuin-beppu-parents-route",
+            "fukuoka-kokura-mojiko-route"
           ]
         },
         {
@@ -1716,6 +1717,13 @@
       "card": "USJ 1월 영업시간 2027 날짜별",
       "blurb": "1/2~31 9:00~20:00(1/24만 21시), 1/1 21시까지, 12/31 17시+카운트다운",
       "kind": "guide"
+    },
+    "fukuoka-kokura-mojiko-route": {
+      "card": "혼자 2박3일 후쿠오카·고쿠라·모지코",
+      "blurb": "하카타 1박 뒤 소닉 1,550엔으로 고쿠라, 모지코 야경 보고 역 직결 호텔 1박, 아침 배로 가라토 시장",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "혼자 2박3일"
     }
   },
   "usimsa_pages": [
@@ -1763,6 +1771,7 @@
     "yufuin-couple-1-night-route",
     "fukuoka-bus-fare-2027",
     "kyushu-onsen-4-days-route",
-    "yufuin-beppu-parents-route"
+    "yufuin-beppu-parents-route",
+    "fukuoka-kokura-mojiko-route"
   ]
 }
