@@ -112,6 +112,7 @@
           "name": "료칸·캡슐호텔",
           "pages": [
             "fukuoka-ryokan",
+            "daimaru-besso-futsukaichi",
             "fukuoka-capsule-hotels"
           ]
         },
@@ -1686,6 +1687,11 @@
       "kind": "guide",
       "ogcard": true,
       "badge": "부모님 1박2일"
+    },
+    "daimaru-besso-futsukaichi": {
+      "card": "다이마루 벳소: 당일 온천 2,000엔·가이세키",
+      "blurb": "후츠카이치 온천 100평 바위탕, 가이세키 8,690엔~, 객실 4동, 1/4~7 휴관",
+      "kind": "hotels"
     }
   },
   "usimsa_pages": [
