@@ -55,6 +55,7 @@
         {
           "name": "겨울·연말 정보",
           "pages": [
+            "fukuoka-new-year-eve-events",
             "fukuoka-christmas-market",
             "fukuoka-new-year-opening-hours",
             "fukuoka-winter-weather",
@@ -1724,6 +1725,11 @@
       "kind": "guide",
       "ogcard": true,
       "badge": "혼자 2박3일"
+    },
+    "fukuoka-new-year-eve-events": {
+      "card": "후쿠오카 12월 31일 밤 행사 (2026~27)",
+      "blurb": "1월까지 켜지는 일루미네이션, 카운트다운, 1월 1일 0시 타워 점등과 숙소 동네",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
