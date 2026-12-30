@@ -377,7 +377,8 @@
         {
           "name": "세금·요금",
           "pages": [
-            "japan-accommodation-tax"
+            "japan-accommodation-tax",
+            "japan-travel-changes-2027"
           ]
         },
         {
@@ -1698,6 +1699,11 @@
       "card": "나인아워즈 하카타역: 짐 보관·잠옷·조식",
       "blurb": "니시21 출구 3분 캡슐호텔, 체크인 새벽 5시까지, 체크아웃 뒤 짐 보관 불가, 현금 불가",
       "kind": "hotels"
+    },
+    "japan-travel-changes-2027": {
+      "card": "2027년 일본 여행 달라지는 것 8가지",
+      "blurb": "출국세 3,000엔, 숙박세 5곳(2·4·6월), 후쿠오카 버스 현금 +30엔, 노조미 7월 인상",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
