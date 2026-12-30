@@ -525,6 +525,39 @@
   "gmyongsan": {
    "name": "Grand Mercure Ambassador Hotel and Residences Seoul Yongsan",
    "url": "https://all.accor.com/hotel/9470/index.en.shtml"
+  },
+  "ramadadd": {
+   "name": "Ramada by Wyndham Seoul Dongdaemun",
+   "url": "https://www.wyndhamhotels.com/ramada/seoul-south-korea/ramada-seoul-dongdaemun/overview",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988553&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-euljiro"
+  },
+  "toyokodd2": {
+   "name": "Toyoko Inn Seoul Dongdaemun No.2",
+   "url": "https://www.toyoko-inn.com/search/detail/00291?lcl_id=en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=23712359&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-euljiro"
+  },
+  "pjmd": {
+   "name": "Hotel PJ",
+   "url": "https://www.hotelpj.co.kr/?lang=en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988659&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-euljiro"
+  },
+  "vistawh": {
+   "name": "Vista Walkerhill Seoul",
+   "url": "https://www.walkerhill.com/vistawalkerhillseoul/en/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988384&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-walkerhill"
+  },
+  "grandwh": {
+   "name": "Grand Walkerhill Seoul",
+   "url": "https://www.walkerhill.com/grandwalkerhillseoul/en/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988379&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-walkerhill"
+  },
+  "mercuredd": {
+   "name": "Mercure Ambassador Seoul Dongdaemun",
+   "url": "https://www.ambatel.com/mercure/dongdaemun/en/main.do"
+  },
+  "douglaswh": {
+   "name": "Douglas House (Walkerhill)",
+   "url": "https://www.walkerhill.com/grandwalkerhillseoul/en/douglas/Intro"
   }
  },
  "pages": {
@@ -904,6 +937,32 @@
    "image": "en-yn-card.jpg",
    "published": "2026-12-29",
    "modified": "2026-12-29"
+  },
+  "dongdaemun-euljiro-budget-hotels": {
+   "hub": "seoul",
+   "place": "Dongdaemun and Euljiro, Seoul",
+   "tag": "Seoul",
+   "card": "Budget hotels in Dongdaemun and Euljiro",
+   "blurb": "Ramada, Toyoko Inn No.2, Hotel PJ and Mercure: official January rates from KRW 91,960, breakfast, shuttles and check-out times.",
+   "title": "4 Budget Hotels in Dongdaemun and Euljiro, Seoul (2026)",
+   "h1": "Budget hotels in Dongdaemun and Euljiro, Seoul",
+   "desc": "Ramada Dongdaemun, Toyoko Inn Dongdaemun No.2, Hotel PJ and Mercure Ambassador Dongdaemun compared on official January rates, breakfast, stations and shuttles, checked December 30, 2026.",
+   "image": "en-dde-card.jpg",
+   "published": "2026-12-30",
+   "modified": "2026-12-30"
+  },
+  "seongsu-walkerhill-luxury-hotels": {
+   "hub": "seoul",
+   "place": "Seongsu, Guui and Walkerhill, Seoul",
+   "tag": "Seoul",
+   "card": "Luxury hotels near Seongsu: Walkerhill and Eastpole",
+   "blurb": "Seongsu has no five-star hotel; Pullman Eastpole, Vista and Grand Walkerhill and Douglas House are a few stops east. Rates from KRW 336,600.",
+   "title": "Luxury Hotels near Seongsu: Walkerhill and Eastpole (2026)",
+   "h1": "Luxury hotels near Seongsu and Seoul Forest: Walkerhill and Eastpole",
+   "desc": "Pullman Ambassador Seoul Eastpole, Vista Walkerhill, Grand Walkerhill and Douglas House compared on official January rates, pools, shuttles and rules, checked December 30, 2026.",
+   "image": "en-erl-card.jpg",
+   "published": "2026-12-30",
+   "modified": "2026-12-30"
   }
  }
 }

@@ -1091,5 +1091,139 @@
    ]
   ],
   "foot": "Banyan Tree's Club building facilities close February 15 - March 7, 2027."
+ },
+ "en-dde-card.jpg": {
+  "title": "Dongdaemun and Euljiro value hotels: rates seen",
+  "sub": "Official booking pages, checked December 30, 2026. KRW per room, two adults, Wed Jan 13, 2027.",
+  "rows": [
+   [
+    "Ramada by Wyndham Seoul Dongdaemun",
+    "1 King, taxes included",
+    "91,960",
+    91960
+   ],
+   [
+    "Toyoko Inn Seoul Dongdaemun No.2",
+    "Twin, free breakfast",
+    "112,000",
+    112000
+   ],
+   [
+    "Hotel PJ",
+    "Standard Double, VAT included",
+    "130,900",
+    130900
+   ],
+   [
+    "Mercure Ambassador Seoul Dongdaemun",
+    "Classic room, taxes included",
+    "164,560",
+    164560
+   ]
+  ],
+  "foot": "Only Toyoko Inn includes breakfast. Hotel PJ's breakfast is KRW 24,000 per adult."
+ },
+ "en-dde-card-table.jpg": {
+  "title": "Breakfast, extras and check-out",
+  "sub": "From the hotels' official pages, checked December 30, 2026.",
+  "head": [
+   "Hotel",
+   "Breakfast and extras",
+   "Check-in / out"
+  ],
+  "rows": [
+   [
+    "Ramada Seoul Dongdaemun",
+    "Buffet breakfast, extra",
+    "!Renovating to Apr 28",
+    "15:00 / 12:00"
+   ],
+   [
+    "Toyoko Inn Dongdaemun No.2",
+    "Free breakfast 7:00-9:30",
+    "1 min to subway Exit 4",
+    "15:00 / 10:00"
+   ],
+   [
+    "Hotel PJ",
+    "Breakfast KRW 24,000",
+    "Free shuttle bus",
+    "15:00 / 12:00"
+   ],
+   [
+    "Mercure Dongdaemun",
+    "La Mer buffet",
+    "New, 336 rooms",
+    "15:00 / 11:00"
+   ]
+  ],
+  "foot": "Rates and times can change; check the hotel's own page before you book."
+ },
+ "en-erl-card.jpg": {
+  "title": "Upscale hotels east of Seongsu: rates seen",
+  "sub": "Official booking pages, checked December 30, 2026. KRW per room, two adults, Wed Jan 13, 2027.",
+  "rows": [
+   [
+    "Pullman Ambassador Seoul Eastpole",
+    "Deluxe, 35 m2",
+    "336,600",
+    336600
+   ],
+   [
+    "Douglas House (Walkerhill)",
+    "Douglas Deluxe, light breakfast",
+    "337,400",
+    337400
+   ],
+   [
+    "Vista Walkerhill Seoul",
+    "Vista Deluxe, 42 m2",
+    "348,480",
+    348480
+   ],
+   [
+    "Grand Walkerhill Seoul",
+    "Club Suite (no Deluxe that night)",
+    "759,705",
+    759705
+   ]
+  ],
+  "foot": "All rates include tax and service charge."
+ },
+ "en-erl-card-table.jpg": {
+  "title": "Pools and house rules",
+  "sub": "From the hotels' official pages, checked December 30, 2026.",
+  "head": [
+   "Hotel",
+   "Pool",
+   "Check-in / out"
+  ],
+  "rows": [
+   [
+    "Pullman Eastpole",
+    "22nd-floor indoor pool",
+    "!Shut 2nd Wednesdays",
+    "15:00 / 11:00"
+   ],
+   [
+    "Vista Walkerhill",
+    "Indoor pool, kids' pool",
+    "!Shut 2nd Wednesdays",
+    "15:00 / 11:00"
+   ],
+   [
+    "Grand Walkerhill",
+    "Indoor pool, main building",
+    "Free for hotel guests",
+    "15:00 / 11:00"
+   ],
+   [
+    "Douglas House",
+    "Uses Grand's pool",
+    "!Adults only (13+)",
+    "15:00 / 11:00"
+   ]
+  ],
+  "foot": "Vista's pool is for its own room guests, up to two hours a visit."
  }
 }

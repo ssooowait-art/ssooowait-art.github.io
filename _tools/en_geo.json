@@ -1673,5 +1673,129 @@
   },
   "caption": "The numbers match the list. Yongsan is on Line 1 and KTX, Itaewon and Hangangjin on Line 6, Dongguk Univ. on Line 3. The Banyan Tree pin is approximate, from its street address.",
   "minspan": 4000
+ },
+ "ddebudget": {
+  "region": {
+   "base": "ddej",
+   "stations": {
+    "ej": {
+     "ko": "Euljiro 4-ga Station",
+     "lat": 37.566643,
+     "lon": 126.998169
+    },
+    "dh": {
+     "ko": "Dongdaemun History & Culture Park Station",
+     "lat": 37.5652,
+     "lon": 127.008
+    },
+    "cm": {
+     "ko": "Chungmuro Station",
+     "lat": 37.561,
+     "lon": 126.9945
+    }
+   },
+   "refs": [
+    "ej",
+    "dh"
+   ],
+   "core": [
+    "ej",
+    "dh"
+   ]
+  },
+  "hotels": {
+   "rm": {
+    "label": "Ramada Seoul Dongdaemun",
+    "ko": "Ramada Seoul Dongdaemun",
+    "lat": 37.56672,
+    "lon": 127.00236
+   },
+   "ty": {
+    "label": "Toyoko Inn Dongdaemun No.2",
+    "ko": "Toyoko Inn Dongdaemun No.2",
+    "lat": 37.56473,
+    "lon": 127.00898
+   },
+   "pj": {
+    "label": "Hotel PJ",
+    "ko": "Hotel PJ",
+    "lat": 37.564836,
+    "lon": 126.995716
+   },
+   "me": {
+    "label": "Mercure Dongdaemun",
+    "ko": "Mercure Dongdaemun",
+    "lat": 37.56741,
+    "lon": 127.0019
+   }
+  },
+  "caption": "The numbers match the list. Euljiro 4-ga is on Lines 2 and 5; Dongdaemun History & Culture Park on Lines 2, 4 and 5. The Ramada pin is approximate, from its street address.",
+  "minspan": 1500
+ },
+ "erluxury": {
+  "region": {
+   "base": "eastriv",
+   "stations": {
+    "sf": {
+     "ko": "Seoul Forest Station",
+     "lat": 37.54359,
+     "lon": 127.04474
+    },
+    "ss": {
+     "ko": "Seongsu Station",
+     "lat": 37.5446,
+     "lon": 127.0559
+    },
+    "gu": {
+     "ko": "Guui Station",
+     "lat": 37.537,
+     "lon": 127.0857
+    },
+    "gb": {
+     "ko": "Gangbyeon Station",
+     "lat": 37.5351,
+     "lon": 127.0947
+    },
+    "gn": {
+     "ko": "Gwangnaru Station",
+     "lat": 37.545237,
+     "lon": 127.103715
+    }
+   },
+   "refs": [],
+   "core": [
+    "ss",
+    "gu",
+    "gn"
+   ]
+  },
+  "hotels": {
+   "pu": {
+    "label": "Pullman Eastpole",
+    "ko": "Pullman Eastpole",
+    "lat": 37.5373,
+    "lon": 127.087
+   },
+   "vi": {
+    "label": "Vista Walkerhill",
+    "ko": "Vista Walkerhill",
+    "lat": 37.554362,
+    "lon": 127.111221
+   },
+   "gw": {
+    "label": "Grand Walkerhill",
+    "ko": "Grand Walkerhill",
+    "lat": 37.555327,
+    "lon": 127.110153
+   },
+   "dh": {
+    "label": "Douglas House",
+    "ko": "Douglas House",
+    "lat": 37.5562,
+    "lon": 127.1082
+   }
+  },
+  "caption": "The numbers match the list. Line 2 runs from Seoul Forest's neighbour Seongsu east to Guui and Gangbyeon; the free Walkerhill shuttle leaves from Gangbyeon and Gwangnaru (Line 5). The Douglas House pin is approximate.",
+  "minspan": 5000
  }
 }
