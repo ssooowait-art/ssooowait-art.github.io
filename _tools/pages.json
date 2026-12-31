@@ -333,7 +333,8 @@
             "kansai-airport-to-namba",
             "kansai-airport-to-umeda",
             "osaka-transport-pass",
-            "osaka-to-kyoto"
+            "osaka-to-kyoto",
+            "osaka-to-nara"
           ]
         },
         {
@@ -1736,6 +1737,11 @@
       "card": "오사카에서 교토 가는 법",
       "blurb": "JR 신쾌속 약 30분 580엔, 한큐 특급 43분, 게이한 특급 48분 490엔 비교",
       "kind": "transit"
+    },
+    "osaka-to-nara": {
+      "card": "오사카에서 나라 가는 법",
+      "blurb": "긴테쓰 쾌속급행 약 37분 680엔, JR 난바 580엔·덴노지 510엔 비교",
+      "kind": "transit"
     }
   },
   "usimsa_pages": [
@@ -1785,6 +1791,7 @@
     "kyushu-onsen-4-days-route",
     "yufuin-beppu-parents-route",
     "fukuoka-kokura-mojiko-route",
-    "osaka-to-kyoto"
+    "osaka-to-kyoto",
+    "osaka-to-nara"
   ]
 }
