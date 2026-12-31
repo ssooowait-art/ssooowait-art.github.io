@@ -355,7 +355,8 @@
             "the-park-front-hotel-usj",
             "hotel-keihan-universal-tower",
             "singulari-hotel-usj",
-            "universal-port-vs-vita"
+            "universal-port-vs-vita",
+            "dormy-inn-premium-osaka-kitahama"
           ]
         }
       ],
@@ -1748,6 +1749,11 @@
       "card": "설연휴 오사카 여행 (2027)",
       "blurb": "2월 6~9일 오사카는 평소 영업, USJ 9:00~20:00, 2월 최고 10.5℃·최저 3.2℃",
       "kind": "guide"
+    },
+    "dormy-inn-premium-osaka-kitahama": {
+      "card": "도미인 프리미엄 오사카 기타하마",
+      "blurb": "기타하마역 1분, 13층 천연온천 15:00~10:00, 조식 2,500엔, 객실 15.8~27.5㎡",
+      "kind": "hotel"
     }
   },
   "usimsa_pages": [
