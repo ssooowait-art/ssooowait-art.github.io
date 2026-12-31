@@ -332,7 +332,8 @@
           "pages": [
             "kansai-airport-to-namba",
             "kansai-airport-to-umeda",
-            "osaka-transport-pass"
+            "osaka-transport-pass",
+            "osaka-to-kyoto"
           ]
         },
         {
@@ -1730,6 +1731,11 @@
       "card": "후쿠오카 12월 31일 밤 행사 (2026~27)",
       "blurb": "1월까지 켜지는 일루미네이션, 카운트다운, 1월 1일 0시 타워 점등과 숙소 동네",
       "kind": "guide"
+    },
+    "osaka-to-kyoto": {
+      "card": "오사카에서 교토 가는 법",
+      "blurb": "JR 신쾌속 약 30분 580엔, 한큐 특급 43분, 게이한 특급 48분 490엔 비교",
+      "kind": "transit"
     }
   },
   "usimsa_pages": [
@@ -1778,6 +1784,7 @@
     "fukuoka-bus-fare-2027",
     "kyushu-onsen-4-days-route",
     "yufuin-beppu-parents-route",
-    "fukuoka-kokura-mojiko-route"
+    "fukuoka-kokura-mojiko-route",
+    "osaka-to-kyoto"
   ]
 }
