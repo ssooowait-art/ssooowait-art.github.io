@@ -356,7 +356,8 @@
             "hotel-keihan-universal-tower",
             "singulari-hotel-usj",
             "universal-port-vs-vita",
-            "dormy-inn-premium-osaka-kitahama"
+            "dormy-inn-premium-osaka-kitahama",
+            "onyado-nono-osaka-yodoyabashi"
           ]
         }
       ],
@@ -1753,6 +1754,11 @@
     "dormy-inn-premium-osaka-kitahama": {
       "card": "도미인 프리미엄 오사카 기타하마",
       "blurb": "기타하마역 1분, 13층 천연온천 15:00~10:00, 조식 2,500엔, 객실 15.8~27.5㎡",
+      "kind": "hotel"
+    },
+    "onyado-nono-osaka-yodoyabashi": {
+      "card": "온야도 노노 오사카 요도야바시",
+      "blurb": "요도야바시 20번 출구 1분, 13층 천연온천 15:00~10:00, 조식 2,500엔, 4월까지 공사",
       "kind": "hotel"
     }
   },
