@@ -377,7 +377,8 @@
             "kyoto-new-year-opening-hours",
             "kyoto-station-hotels",
             "miyako-hotel-kyoto-hachijo",
-            "dormy-inn-premium-kyoto-ekimae"
+            "dormy-inn-premium-kyoto-ekimae",
+            "seollal-osaka-trip-2027"
           ]
         },
         {
@@ -1742,6 +1743,11 @@
       "card": "오사카에서 나라 가는 법",
       "blurb": "긴테쓰 쾌속급행 약 37분 680엔, JR 난바 580엔·덴노지 510엔 비교",
       "kind": "transit"
+    },
+    "seollal-osaka-trip-2027": {
+      "card": "설연휴 오사카 여행 (2027)",
+      "blurb": "2월 6~9일 오사카는 평소 영업, USJ 9:00~20:00, 2월 최고 10.5℃·최저 3.2℃",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
