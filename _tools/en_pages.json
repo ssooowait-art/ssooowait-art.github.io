@@ -558,6 +558,16 @@
   "douglaswh": {
    "name": "Douglas House (Walkerhill)",
    "url": "https://www.walkerhill.com/grandwalkerhillseoul/en/douglas/Intro"
+  },
+  "wyndhamgbi": {
+   "name": "Wyndham Grand Busan Ijin",
+   "url": "https://www.wyndhamhotels.com/wyndham-grand/busan-south-korea/wyndham-grand-busan-ijin/overview",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=113514136&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-songdo"
+  },
+  "lavalse": {
+   "name": "Lavalse Hotel",
+   "url": "https://www.lavalsehotel.com/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=31099521&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-yeongdo"
   }
  },
  "pages": {
@@ -572,7 +582,7 @@
    "desc": "Bus 6001 and 6015 from Incheon stop on different sides of Myeongdong Station. Six hotels nearby, compared by walk, bed size, luggage storage and laundry.",
    "image": "en-md-market.jpg",
    "published": "2026-12-11",
-   "modified": "2026-12-11"
+   "modified": "2026-12-31"
   },
   "haeundae-hotels-subway-beach": {
    "hub": "busan",
@@ -702,7 +712,7 @@
    "desc": "Four value hotels near Myeongdong and Euljiro 3-ga stations: official rates from about KRW 124,000, room sizes, check-in times, laundry and luggage storage.",
    "image": "en-mdb-card.jpg",
    "published": "2026-12-20",
-   "modified": "2026-12-20"
+   "modified": "2026-12-31"
   },
   "myeongdong-city-hall-luxury-hotels": {
    "hub": "seoul",
@@ -963,6 +973,32 @@
    "image": "en-erl-card.jpg",
    "published": "2026-12-30",
    "modified": "2026-12-30"
+  },
+  "busan-station-family-budget-hotels": {
+   "hub": "busan",
+   "place": "Busan Station and Jungang, Busan",
+   "tag": "Busan",
+   "card": "Family-friendly budget hotels near Busan Station",
+   "blurb": "Hound, Ramada Encore, Commodore and two Toyoko Inns: rooms for three or four from KRW 94,000, pools, breakfast and kids' rules.",
+   "title": "5 Family-Friendly Budget Hotels near Busan Station (2026)",
+   "h1": "Family-friendly budget hotels near Busan Station",
+   "desc": "Hound Hotel, Ramada Encore, Commodore and Toyoko Inn Busan Station and Jungang compared on official January family-room rates, pools, breakfast and check-out, checked December 31, 2026.",
+   "image": "en-bsf-card.jpg",
+   "published": "2026-12-31",
+   "modified": "2026-12-31"
+  },
+  "songdo-yeongdo-luxury-hotels": {
+   "hub": "busan",
+   "place": "Songdo Beach, Yeongdo and Busan Station, Busan",
+   "tag": "Busan",
+   "card": "Luxury hotels near Songdo Beach and Yeongdo",
+   "blurb": "Wyndham Grand Busan Ijin, Lavalse and Asti: sea-view rooms from KRW 143,000 and suites from KRW 253,000 in Busan's old harbour side.",
+   "title": "Luxury Hotels near Songdo Beach and Yeongdo, Busan (2026)",
+   "h1": "Luxury hotels near Songdo Beach, Yeongdo and Busan Station",
+   "desc": "Wyndham Grand Busan Ijin, Lavalse Hotel and Asti Hotel Busan compared on official January rates, suites, pools and views, checked December 31, 2026.",
+   "image": "en-syl-card.jpg",
+   "published": "2026-12-31",
+   "modified": "2026-12-31"
   }
  }
 }

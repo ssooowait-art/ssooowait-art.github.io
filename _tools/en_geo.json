@@ -1797,5 +1797,119 @@
   },
   "caption": "The numbers match the list. Line 2 runs from Seoul Forest's neighbour Seongsu east to Guui and Gangbyeon; the free Walkerhill shuttle leaves from Gangbyeon and Gwangnaru (Line 5). The Douglas House pin is approximate.",
   "minspan": 5000
+ },
+ "bsfbudget": {
+  "region": {
+   "base": "sydo",
+   "stations": {
+    "bs": {
+     "ko": "Busan Station",
+     "lat": 35.115553,
+     "lon": 129.0399
+    },
+    "ja": {
+     "ko": "Jungang Station",
+     "lat": 35.103843,
+     "lon": 129.036327
+    },
+    "cr": {
+     "ko": "Choryang Station",
+     "lat": 35.121,
+     "lon": 129.0425
+    }
+   },
+   "refs": [
+    "bs",
+    "ja"
+   ],
+   "core": [
+    "bs",
+    "ja"
+   ]
+  },
+  "hotels": {
+   "hd": {
+    "label": "Hound Hotel",
+    "ko": "Hound Hotel",
+    "lat": 35.11773,
+    "lon": 129.04273
+   },
+   "rm": {
+    "label": "Ramada Encore",
+    "ko": "Ramada Encore",
+    "lat": 35.11423,
+    "lon": 129.0403
+   },
+   "cm": {
+    "label": "Commodore Hotel",
+    "ko": "Commodore Hotel",
+    "lat": 35.110181,
+    "lon": 129.034919
+   },
+   "tj": {
+    "label": "Toyoko Inn Jungang",
+    "ko": "Toyoko Inn Jungang",
+    "lat": 35.109,
+    "lon": 129.036697
+   },
+   "t1": {
+    "label": "Toyoko Inn No.1",
+    "ko": "Toyoko Inn No.1",
+    "lat": 35.11416,
+    "lon": 129.0408
+   }
+  },
+  "caption": "The numbers match the list. Busan Station and Jungang are next to each other on Subway Line 1; KTX trains stop at Busan Station. Points are approximate, from the hotels' addresses.",
+  "minspan": 1500
+ },
+ "sylluxury": {
+  "region": {
+   "base": "sydo",
+   "stations": {
+    "bs": {
+     "ko": "Busan Station",
+     "lat": 35.115553,
+     "lon": 129.0399
+    },
+    "np": {
+     "ko": "Nampo Station",
+     "lat": 35.097924,
+     "lon": 129.034947
+    },
+    "jg": {
+     "ko": "Jagalchi Station",
+     "lat": 35.097345,
+     "lon": 129.026767
+    }
+   },
+   "refs": [],
+   "core": [
+    "bs",
+    "np",
+    "jg"
+   ]
+  },
+  "hotels": {
+   "wg": {
+    "label": "Wyndham Grand Ijin",
+    "ko": "Wyndham Grand Ijin",
+    "lat": 35.0775,
+    "lon": 129.0225
+   },
+   "lv": {
+    "label": "Lavalse Hotel",
+    "ko": "Lavalse Hotel",
+    "lat": 35.0928,
+    "lon": 129.0405
+   },
+   "as": {
+    "label": "Asti Hotel",
+    "ko": "Asti Hotel",
+    "lat": 35.11615,
+    "lon": 129.04179
+   }
+  },
+  "caption": "The numbers match the list. Nampo, Jagalchi and Busan Station are on Subway Line 1; Songdo Beach has no subway. The Wyndham Grand and Lavalse pins are approximate.",
+  "minspan": 4000
  }
 }

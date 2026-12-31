@@ -1225,5 +1225,157 @@
    ]
   ],
   "foot": "Vista's pool is for its own room guests, up to two hours a visit."
+ },
+ "en-bsf-card.jpg": {
+  "title": "Family rooms near Busan Station: rates seen",
+  "sub": "Official booking pages, checked December 31, 2026. KRW per room, Wed Jan 13, 2027.",
+  "rows": [
+   [
+    "Toyoko Inn Busan Jungang Station",
+    "Hollywood Twin for 3, breakfast",
+    "94,000",
+    94000
+   ],
+   [
+    "Toyoko Inn Busan Station No.1",
+    "Twin for 2 + small child, breakfast",
+    "95,000",
+    95000
+   ],
+   [
+    "Commodore Hotel Busan",
+    "Premier Double Double, up to 4",
+    "135,000",
+    135000
+   ],
+   [
+    "Hound Hotel Busan Station",
+    "Family Baby room for 3",
+    "149,000",
+    149000
+   ],
+   [
+    "Ramada Encore Busan Station",
+    "Premium Family Room for 3",
+    "154,000",
+    154000
+   ]
+  ],
+  "foot": "Rates include VAT or taxes. Ramada members paid KRW 146,300."
+ },
+ "en-bsf-card-table.jpg": {
+  "title": "Pools, breakfast and check-out",
+  "sub": "From the hotels' official pages, checked December 31, 2026.",
+  "head": [
+   "Hotel",
+   "Pool and breakfast",
+   "Check-in / out"
+  ],
+  "rows": [
+   [
+    "Hound Hotel",
+    "Free rooftop pool",
+    "!Closed Jan 10-28, 2027",
+    "15:00 / 11:00"
+   ],
+   [
+    "Ramada Encore",
+    "Seasonal rooftop pool",
+    "Breakfast extra",
+    "15:00 / 11:00"
+   ],
+   [
+    "Commodore",
+    "Indoor pool with slide",
+    "!Fee: adult KRW 22,000",
+    "15:00 / 11:00"
+   ],
+   [
+    "Toyoko Inn Jungang",
+    "No pool",
+    "Free breakfast",
+    "15:00 / 10:00"
+   ],
+   [
+    "Toyoko Inn No.1",
+    "No pool",
+    "!Light meal Jan 12-25",
+    "15:00 / 10:00"
+   ]
+  ],
+  "foot": "Children under 14 cannot use Hound's pool after 19:00."
+ },
+ "en-syl-card.jpg": {
+  "title": "Upscale stays near Songdo, Yeongdo and Busan Station",
+  "sub": "Official booking pages, checked December 31, 2026. KRW per room, two adults, Wed Jan 13, 2027.",
+  "rows": [
+   [
+    "Asti Hotel Busan",
+    "Standard Double Ocean View",
+    "143,000",
+    143000
+   ],
+   [
+    "Lavalse Hotel",
+    "Standard Double Ocean, breakfast for 2",
+    "165,000",
+    165000
+   ],
+   [
+    "Wyndham Grand Busan Ijin",
+    "Premium room",
+    "198,000",
+    198000
+   ],
+   [
+    "Asti Hotel Busan",
+    "Maru Suite, 45 m2",
+    "253,000",
+    253000
+   ],
+   [
+    "Lavalse Hotel",
+    "Premium Suite Ocean, breakfast for 2",
+    "361,000",
+    361000
+   ],
+   [
+    "Wyndham Grand Busan Ijin",
+    "Corner Suite",
+    "473,000",
+    473000
+   ]
+  ],
+  "foot": "All rates include tax. Only Lavalse's include breakfast."
+ },
+ "en-syl-card-table.jpg": {
+  "title": "Pools, extras and house rules",
+  "sub": "From the hotels' official pages, checked December 31, 2026.",
+  "head": [
+   "Hotel",
+   "Pool and extras",
+   "Check-in / out"
+  ],
+  "rows": [
+   [
+    "Wyndham Grand Ijin",
+    "Heated indoor pool 6:00-22:00",
+    "!Spa shut 1st Wed.",
+    "15:00 / 11:00"
+   ],
+   [
+    "Lavalse Hotel",
+    "Rooftop Sky 29, sauna",
+    "!Jacuzzi off to Feb 20",
+    "To be confirmed"
+   ],
+   [
+    "Asti Hotel Busan",
+    "Fitness 06:00-23:00",
+    "On VAT refund list",
+    "15:00 / 11:00"
+   ]
+  ],
+  "foot": "Rates and rules can change; check the hotel's own page before you book."
  }
 }
