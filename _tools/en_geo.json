@@ -1911,5 +1911,134 @@
   },
   "caption": "The numbers match the list. Nampo, Jagalchi and Busan Station are on Subway Line 1; Songdo Beach has no subway. The Wyndham Grand and Lavalse pins are approximate.",
   "minspan": 4000
+ },
+ "mpbudget": {
+  "region": {
+   "base": "mpsl",
+   "stations": {
+    "gd": {
+     "ko": "Gongdeok Station",
+     "lat": 37.5436,
+     "lon": 126.9513
+    },
+    "mp": {
+     "ko": "Mapo Station",
+     "lat": 37.54,
+     "lon": 126.9465
+    },
+    "sdm": {
+     "ko": "Seodaemun Station",
+     "lat": 37.5657,
+     "lon": 126.9666
+    }
+   },
+   "refs": [
+    "gd",
+    "mp",
+    "sdm"
+   ],
+   "core": [
+    "gd",
+    "mp"
+   ]
+  },
+  "hotels": {
+   "sg": {
+    "label": "Seoul Garden Hotel",
+    "ko": "Seoul Garden Hotel",
+    "lat": 37.54071,
+    "lon": 126.94847
+   },
+   "sm": {
+    "label": "Shilla Stay Mapo",
+    "ko": "Shilla Stay Mapo",
+    "lat": 37.54387,
+    "lon": 126.95114
+   },
+   "lc": {
+    "label": "Lotte City Hotel Mapo",
+    "ko": "Lotte City Hotel Mapo",
+    "lat": 37.54476,
+    "lon": 126.95067
+   },
+   "sd": {
+    "label": "Shilla Stay Seodaemun",
+    "ko": "Shilla Stay Seodaemun",
+    "lat": 37.56517,
+    "lon": 126.96678
+   }
+  },
+  "caption": "The numbers match the list. Gongdeok has the AREX airport railroad and Lines 5 and 6; Mapo and Seodaemun are on Line 5. Points are approximate, from the hotels' addresses.",
+  "minspan": 1500
+ },
+ "sdluxury": {
+  "region": {
+   "base": "mpsl",
+   "stations": {
+    "ss": {
+     "ko": "Seoul Station",
+     "lat": 37.5547,
+     "lon": 126.9707
+    },
+    "ch": {
+     "ko": "City Hall Station",
+     "lat": 37.5658,
+     "lon": 126.9772
+    },
+    "mp": {
+     "ko": "Mapo Station",
+     "lat": 37.54,
+     "lon": 126.9465
+    },
+    "gd": {
+     "ko": "Gongdeok Station",
+     "lat": 37.5436,
+     "lon": 126.9513
+    }
+   },
+   "refs": [
+    "ss",
+    "ch",
+    "mp"
+   ],
+   "core": [
+    "ss",
+    "ch"
+   ]
+  },
+  "hotels": {
+   "nr": {
+    "label": "Hotel Naru MGallery",
+    "ko": "Hotel Naru MGallery",
+    "lat": 37.53721,
+    "lon": 126.94433
+   },
+   "lm": {
+    "label": "Le Meridien Myeongdong",
+    "ko": "Le Meridien Myeongdong",
+    "lat": 37.56156,
+    "lon": 126.98273
+   },
+   "fp": {
+    "label": "Fraser Place Namdaemun",
+    "ko": "Fraser Place Namdaemun",
+    "lat": 37.56138,
+    "lon": 126.97652
+   },
+   "fs": {
+    "label": "Four Points Seoul Station",
+    "ko": "Four Points Seoul Station",
+    "lat": 37.55068,
+    "lon": 126.97267
+   },
+   "wj": {
+    "label": "Westin Josun Seoul",
+    "ko": "Westin Josun Seoul",
+    "lat": 37.5648,
+    "lon": 126.98
+   }
+  },
+  "caption": "The numbers match the list. Seoul Station has the AREX, KTX and Lines 1 and 4; Gongdeok is one AREX stop west, with Mapo one Line 5 stop beyond. Points are approximate.",
+  "minspan": 3000
  }
 }

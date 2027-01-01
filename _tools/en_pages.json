@@ -568,6 +568,40 @@
    "name": "Lavalse Hotel",
    "url": "https://www.lavalsehotel.com/",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=31099521&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-yeongdo"
+  },
+  "seoulgarden": {
+   "name": "Seoul Garden Hotel",
+   "url": "https://www.seoulgarden.co.kr/?lang=en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1386501&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-mapo"
+  },
+  "lottecitymapo": {
+   "name": "Lotte City Hotel Mapo",
+   "url": "https://www.lottehotel.com/mapo-city/en",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988400&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-mapo"
+  },
+  "shillasdm": {
+   "name": "Shilla Stay Seodaemun",
+   "url": "https://www.shillahotels.com/en/shillastay/seodaemun/index.do"
+  },
+  "naru": {
+   "name": "Hotel Naru Seoul MGallery",
+   "url": "https://mgallery.accor.com/en/hotels/B5E0.html",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=100964631&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seoulstn"
+  },
+  "lemeridienmd": {
+   "name": "Le Meridien Seoul Myeongdong",
+   "url": "https://www.marriott.com/en-us/hotels/selmm-le-meridien-seoul-myeongdong/overview/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=100560549&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seoulstn"
+  },
+  "frasernd": {
+   "name": "Fraser Place Namdaemun Seoul",
+   "url": "https://www.frasershospitality.com/en/south-korea/seoul/fraser-place-namdaemun-seoul/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=988613&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seoulstn"
+  },
+  "fpseoulstn": {
+   "name": "Four Points by Sheraton Josun, Seoul Station",
+   "url": "https://www.marriott.com/en-us/hotels/selfp-four-points-josun-seoul-station/overview/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=1919822&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seoulstn"
   }
  },
  "pages": {
@@ -999,6 +1033,32 @@
    "image": "en-syl-card.jpg",
    "published": "2026-12-31",
    "modified": "2026-12-31"
+  },
+  "mapo-gongdeok-budget-hotels": {
+   "hub": "seoul",
+   "place": "Mapo and Gongdeok, Seoul",
+   "tag": "Seoul",
+   "card": "Budget hotels in Mapo and Gongdeok",
+   "blurb": "Seoul Garden, Shilla Stay Mapo, Lotte City Mapo and Shilla Stay Seodaemun: doubles from KRW 111,000, one AREX stop from Seoul Station.",
+   "title": "4 Budget Hotels in Mapo and Gongdeok, Seoul (2027)",
+   "h1": "Budget hotels in Mapo and Gongdeok, one stop from Seoul Station",
+   "desc": "Seoul Garden Hotel, Shilla Stay Mapo, Lotte City Hotel Mapo and Shilla Stay Seodaemun compared on official January rates, pools, stations and check-out, checked January 1, 2027.",
+   "image": "en-mpb-card.jpg",
+   "published": "2027-01-01",
+   "modified": "2027-01-01"
+  },
+  "seoul-station-namdaemun-luxury-hotels": {
+   "hub": "seoul",
+   "place": "Seoul Station, Namdaemun and Mapo, Seoul",
+   "tag": "Seoul",
+   "card": "Luxury hotels near Seoul Station and Namdaemun",
+   "blurb": "Hotel Naru MGallery, Le Meridien, Fraser Place, Four Points and the Westin: river views, pools and suites within two stops of Seoul Station.",
+   "title": "5 Luxury Hotels near Seoul Station and Namdaemun (2027)",
+   "h1": "Luxury hotels near Seoul Station and Namdaemun",
+   "desc": "Hotel Naru Seoul MGallery, Le Meridien Seoul Myeongdong, Fraser Place Namdaemun, Four Points Josun Seoul Station and the Westin Josun compared on official January rates, pools and rules, checked January 1, 2027.",
+   "image": "en-sdl-card.jpg",
+   "published": "2027-01-01",
+   "modified": "2027-01-01"
   }
  }
 }

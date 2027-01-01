@@ -1377,5 +1377,157 @@
    ]
   ],
   "foot": "Rates and rules can change; check the hotel's own page before you book."
+ },
+ "en-mpb-card.jpg": {
+  "title": "Budget hotels around Gongdeok and Mapo: rates seen",
+  "sub": "Official booking pages, checked January 1, 2027. KRW per room, two adults, Wed Jan 13, 2027.",
+  "rows": [
+   [
+    "Seoul Garden Hotel",
+    "Semi Double, 19.87 m2",
+    "111,000",
+    111000
+   ],
+   [
+    "Seoul Garden Hotel",
+    "Standard Double or Twin",
+    "130,000",
+    130000
+   ],
+   [
+    "Shilla Stay Seodaemun",
+    "Room only, non-member",
+    "134,420",
+    134420
+   ],
+   [
+    "Shilla Stay Mapo",
+    "Hollywood Double, room only",
+    "139,590",
+    139590
+   ],
+   [
+    "Lotte City Hotel Mapo",
+    "Festa sale, lowest 'from' price",
+    "from 155,210",
+    155210
+   ]
+  ],
+  "foot": "Members paid less at both Shilla Stays. Lotte's price is not for a set night."
+ },
+ "en-mpb-card-table.jpg": {
+  "title": "Pools, breakfast and check-out",
+  "sub": "From the hotels' official pages, checked January 1, 2027.",
+  "head": [
+   "Hotel",
+   "Pool and extras",
+   "Check-in / out"
+  ],
+  "rows": [
+   [
+    "Seoul Garden",
+    "No pool listed",
+    "Airport bus nearby",
+    "15:00 / 12:00"
+   ],
+   [
+    "Shilla Stay Mapo",
+    "No pool; gym on 26F",
+    "Breakfast packages",
+    "!To be confirmed"
+   ],
+   [
+    "Lotte City Mapo",
+    "Indoor pool 07:00-22:00",
+    "Free, book direct",
+    "15:00 / 11:00"
+   ],
+   [
+    "Shilla Stay Seodaemun",
+    "Weekday bargain",
+    "!Sat Jan 16: 232,650",
+    "!To be confirmed"
+   ]
+  ],
+  "foot": "Lotte's pool closes 17:00-18:00 and on the last Monday of each month."
+ },
+ "en-sdl-card.jpg": {
+  "title": "Upscale stays near Seoul Station and Namdaemun",
+  "sub": "Official booking pages, checked January 1, 2027. KRW per room, two adults, Wed Jan 13, 2027.",
+  "rows": [
+   [
+    "Fraser Place Namdaemun",
+    "Superior Twin 22 m2, before taxes",
+    "169,100",
+    169100
+   ],
+   [
+    "Four Points Josun Seoul Station",
+    "Guest room, taxes included",
+    "172,425",
+    172425
+   ],
+   [
+    "Le Meridien Seoul Myeongdong",
+    "Deluxe city view, taxes included",
+    "365,750",
+    365750
+   ],
+   [
+    "Hotel Naru Seoul MGallery",
+    "Deluxe River twin, taxes included",
+    "366,300",
+    366300
+   ],
+   [
+    "The Westin Josun Seoul",
+    "Deluxe city view, taxes included",
+    "482,790",
+    482790
+   ]
+  ],
+  "foot": "Fraser Place adds taxes at booking. Members' rates were lower at Naru and Fraser."
+ },
+ "en-sdl-card-table.jpg": {
+  "title": "Pools, extras and house rules",
+  "sub": "From the hotels' official pages, checked January 1, 2027.",
+  "head": [
+   "Hotel",
+   "Pool and extras",
+   "Check-in / out"
+  ],
+  "rows": [
+   [
+    "Hotel Naru MGallery",
+    "Infinity and indoor pools",
+    "French dining, 22F",
+    "15:00 / 11:00"
+   ],
+   [
+    "Le Meridien Myeongdong",
+    "Indoor pool on 15F",
+    "Lounge KRW 150,000",
+    "16:00 / 12:00"
+   ],
+   [
+    "Fraser Place Namdaemun",
+    "Gym and sauna",
+    "!Pool to be confirmed",
+    "15:00 / 11:00"
+   ],
+   [
+    "Four Points Seoul Station",
+    "No pool listed",
+    "Check-in from age 19",
+    "15:00 / 12:00"
+   ],
+   [
+    "Westin Josun Seoul",
+    "See Myeongdong guide",
+    "Priciest of the five",
+    "!To be confirmed"
+   ]
+  ],
+  "foot": "Rates and rules can change; check the hotel's own page before you book."
  }
 }
