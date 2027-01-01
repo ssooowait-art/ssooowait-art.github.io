@@ -344,6 +344,7 @@
             "osaka-umeda-hotels",
             "osaka-usj-hotels",
             "usj-january-hours-2027",
+            "usj-february-hours-2027",
             "hotel-hankyu-respire-osaka",
             "hotel-granvia-osaka",
             "osaka-station-hotel",
@@ -1768,6 +1769,11 @@
       "card": "온야도 노노 오사카 요도야바시",
       "blurb": "요도야바시 20번 출구 1분, 13층 천연온천 15:00~10:00, 조식 2,500엔, 4월까지 공사",
       "kind": "hotel"
+    },
+    "usj-february-hours-2027": {
+      "card": "USJ 2월 영업시간 2027 날짜별",
+      "blurb": "설 연휴 2/6~8 20시·2/9 21시, 2/22 8:00~21:30, 2/16·18 19시 폐장",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
