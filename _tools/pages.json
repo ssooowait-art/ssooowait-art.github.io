@@ -222,7 +222,8 @@
             "yufuin-tsukanoma",
             "yufuin-musoen",
             "sansou-murata-yufuin",
-            "yufuin-shuhokan"
+            "yufuin-shuhokan",
+            "kamenoi-besso-yufuin"
           ]
         }
       ],
@@ -1774,6 +1775,11 @@
       "card": "USJ 2월 영업시간 2027 날짜별",
       "blurb": "설 연휴 2/6~8 20시·2/9 21시, 2/22 8:00~21:30, 2/16·18 19시 폐장",
       "kind": "guide"
+    },
+    "kamenoi-besso-yufuin": {
+      "card": "카메노이 벳소 료칸 정리",
+      "blurb": "긴린코 옆 별채 11동·양실 6실, 전 객실 원천 온천, 체크인 15시·아웃 11시",
+      "kind": "hotel"
     }
   },
   "usimsa_pages": [
