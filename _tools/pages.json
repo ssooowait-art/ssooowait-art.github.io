@@ -101,7 +101,8 @@
             "royal-park-canvas-fukuoka-nakasu",
             "vessel-inn-hakata-nakasu",
             "hakata-nakasu-washington-plaza",
-            "the-knot-fukuoka-tenjin"
+            "the-knot-fukuoka-tenjin",
+            "base-layer-hotel-fukuoka"
           ]
         },
         {
@@ -1785,6 +1786,11 @@
     "the-knot-fukuoka-tenjin": {
       "card": "더 노트 후쿠오카 텐진 정리",
       "blurb": "다이묘 1초메, 객실 12·15·17㎡(침대 120~180cm), 조식 2,420엔, 아카사카역 4분",
+      "kind": "hotel"
+    },
+    "base-layer-hotel-fukuoka": {
+      "card": "베이스 레이어 호텔 후쿠오카 정리",
+      "blurb": "기요카와 2026년 4월 개업, 객실 7종 12~50㎡, 사우나 트윈, 체크아웃 10시",
       "kind": "hotel"
     }
   },
