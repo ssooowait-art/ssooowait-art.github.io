@@ -402,6 +402,12 @@
           ]
         },
         {
+          "name": "할인코드",
+          "pages": [
+            "japan-travel-discount-codes"
+          ]
+        },
+        {
           "name": "교통패스·투어 (클룩)",
           "pages": [
             "klook"
@@ -1802,6 +1808,11 @@
     "japan-hotel-booking-scam-2027": {
       "card": "일본 호텔 예약 사칭 메시지 주의",
       "blurb": "예약 관리 시스템 해킹, 최대 약 100만 명 정보 유출 가능성. 카드 재입력 메시지는 사칭",
+      "kind": "guide"
+    },
+    "japan-travel-discount-codes": {
+      "card": "일본 여행 할인코드 모음 (2027년 1월)",
+      "blurb": "아고다 유니온페이 UPI25·18·6, 트립닷컴 삼성 Visa 호텔 15%·항공 10%. 한국 번호 우버 코드는 없음",
       "kind": "guide"
     }
   },
