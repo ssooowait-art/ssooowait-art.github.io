@@ -50,7 +50,8 @@
             "kyushu-onsen-4-days-route",
             "yufuin-beppu-parents-route",
             "fukuoka-kokura-mojiko-route",
-            "fukuoka-kids-1-night-route"
+            "fukuoka-kids-1-night-route",
+            "fukuoka-3-generation-route"
           ]
         },
         {
@@ -1741,6 +1742,13 @@
       "blurb": "1/2~31 9:00~20:00(1/24만 21시), 1/1 21시까지, 12/31 17시+카운트다운",
       "kind": "guide"
     },
+    "fukuoka-3-generation-route": {
+      "card": "3대 가족 2박3일 후쿠오카 시내 루트",
+      "blurb": "모모치 한 숙소 2박, 타워·오호리 공원·하카타 하루 한 지역, 가족 지하철 700엔",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "3대 가족 2박3일"
+    },
     "fukuoka-kids-1-night-route": {
       "card": "아이와 1박2일 후쿠오카 루트",
       "blurb": "하카타역 1박, 동물원·과학관을 갈아타기 없는 지하철로, 가족 지하철 하루 700엔",
@@ -1864,6 +1872,7 @@
     "yufuin-beppu-parents-route",
     "fukuoka-kokura-mojiko-route",
     "fukuoka-kids-1-night-route",
+    "fukuoka-3-generation-route",
     "osaka-to-kyoto",
     "osaka-to-nara"
   ]
