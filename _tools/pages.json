@@ -226,7 +226,8 @@
             "yufuin-musoen",
             "sansou-murata-yufuin",
             "yufuin-shuhokan",
-            "kamenoi-besso-yufuin"
+            "kamenoi-besso-yufuin",
+            "yufuin-makibanoie"
           ]
         }
       ],
@@ -1822,6 +1823,11 @@
       "card": "일본 여행 할인코드 모음 (2027년 1월)",
       "blurb": "아고다 유니온페이 UPI25·18·6, 트립닷컴 삼성 Visa 호텔 15%·항공 10%. 한국 번호 우버 코드는 없음",
       "kind": "guide"
+    },
+    "yufuin-makibanoie": {
+      "card": "유후인 마키바노이에: 가족탕·당일온천",
+      "blurb": "별채 10동, 객실마다 전용 온천, 당일온천 1,000엔, 석식 18시·조식 8시",
+      "kind": "hotel"
     }
   },
   "usimsa_pages": [
