@@ -301,7 +301,8 @@
         {
           "name": "먼저 지역 고르기",
           "pages": [
-            "osaka-where-to-stay"
+            "osaka-where-to-stay",
+            "osaka-sakura-2027"
           ]
         },
         {
@@ -1845,6 +1846,11 @@
     "itoshima-oyster-huts-2027": {
       "card": "이토시마 굴구이 2027: 차 없이 가는 법",
       "blurb": "후쿠요시역 도보 12분, 굴 1kg 1,300엔부터, 항구 5곳·24곳 비교, 저녁은 하카타항",
+      "kind": "guide"
+    },
+    "osaka-sakura-2027": {
+      "card": "오사카 벚꽃 2027: 개화 시기·명소 4곳",
+      "blurb": "1차 예상 3/24 개화·3/31 만개, 오사카성·강가 무료, 조폐국은 4월 사전 신청",
       "kind": "guide"
     }
   },

@@ -1072,6 +1072,21 @@
    "lon": 130.4014,
    "src": "OpenStreetMap エルガーラ"
   },
+  "ox-osakajo": {
+   "lat": 34.68718,
+   "lon": 135.5254,
+   "src": "OpenStreetMap 大阪城"
+  },
+  "ox-mint": {
+   "lat": 34.69589,
+   "lon": 135.52168,
+   "src": "OpenStreetMap 造幣博物館"
+  },
+  "ox-sakuranomiya": {
+   "lat": 34.70484,
+   "lon": 135.52029,
+   "src": "OpenStreetMap 桜ノ宮駅"
+  },
   "ox-skybldg": {
    "lat": 34.7053,
    "lon": 135.4905,
