@@ -65,7 +65,8 @@
             "fukuoka-january-festivals-2027",
             "fukuoka-winter-illumination",
             "fukuoka-new-year-sale",
-            "huis-ten-bosch-illumination-2027"
+            "huis-ten-bosch-illumination-2027",
+            "itoshima-oyster-huts-2027"
           ]
         },
         {
@@ -1840,6 +1841,11 @@
       "card": "퍼스트 캐빈 하카타: 대욕장·요금",
       "blurb": "공항 지하철 9분, 평일 4,275엔·토요일 14,060엔, 침대 120cm vs 100cm",
       "kind": "hotel"
+    },
+    "itoshima-oyster-huts-2027": {
+      "card": "이토시마 굴구이 2027: 차 없이 가는 법",
+      "blurb": "후쿠요시역 도보 12분, 굴 1kg 1,300엔부터, 항구 5곳·24곳 비교, 저녁은 하카타항",
+      "kind": "guide"
     }
   },
   "usimsa_pages": [
@@ -1892,6 +1898,7 @@
     "fukuoka-kids-1-night-route",
     "fukuoka-3-generation-route",
     "osaka-to-kyoto",
-    "osaka-to-nara"
+    "osaka-to-nara",
+    "itoshima-oyster-huts-2027"
   ]
 }
