@@ -51,7 +51,8 @@
             "yufuin-beppu-parents-route",
             "fukuoka-kokura-mojiko-route",
             "fukuoka-kids-1-night-route",
-            "fukuoka-3-generation-route"
+            "fukuoka-3-generation-route",
+            "kyushu-parents-5-days-route"
           ]
         },
         {
@@ -1747,6 +1748,13 @@
       "blurb": "1/2~31 9:00~20:00(1/24만 21시), 1/1 21시까지, 12/31 17시+카운트다운",
       "kind": "guide"
     },
+    "kyushu-parents-5-days-route": {
+      "card": "부모님과 4박5일 큐슈 일주",
+      "blurb": "하카타·유후인·벳푸·구마모토 한 밤씩, 갈아타지 않는 특급과 공항 직행버스 2,500엔으로 한 바퀴",
+      "kind": "guide",
+      "ogcard": true,
+      "badge": "부모님 4박5일"
+    },
     "fukuoka-3-generation-route": {
       "card": "3대 가족 2박3일 후쿠오카 시내 루트",
       "blurb": "모모치 한 숙소 2박, 타워·오호리 공원·하카타 하루 한 지역, 가족 지하철 700엔",
@@ -1902,6 +1910,7 @@
     "yufuin-beppu-parents-route",
     "fukuoka-kokura-mojiko-route",
     "fukuoka-kids-1-night-route",
+    "kyushu-parents-5-days-route",
     "fukuoka-3-generation-route",
     "osaka-to-kyoto",
     "osaka-to-nara",

@@ -648,6 +648,12 @@ PAGES = {
     "yufuin-tsukanoma": ([(lambda: [("y-tsukanoma", "유후인 츠카노마"), ("y-yasuha", "유후인 야스하")],
         dict(region="yufuin", frame=("yufuin",), lead="JR 유후인역과 츠카노마 위치입니다. 츠카노마는 역 북쪽 가와카미 언덕에 있습니다. 07번에서 소개한 야스하도 함께 표시했습니다. 거리는 직선거리입니다."))],
         "가는 법과 체크인 <small>중심부에서 차로 5분, 걸으면 오르막</small></h2>\n"),
+    "kyushu-parents-5-days-route": ([(lambda: [("y-sansuikan", "유후인 산스이칸")],
+        dict(region="yufuin", frame=("yufuin",), lead="2박째 유후인 산스이칸과 JR 유후인역 위치입니다. 거리는 직선거리입니다.")),
+        (lambda: [("b-kamenoi", "가메노이 호텔 벳푸", 1), ("b-shiragiku", "호텔 시라기쿠", 2)],
+        dict(region="beppu", frame=("beppu",), lead="3박째 벳푸 숙소 두 곳과 JR 벳푸역 위치입니다. 1번은 표의 3박째 A, 2번은 B입니다.",
+             note="간나와의 지옥과 지옥찜 공방은 이 지도 북쪽 밖에 있습니다."))],
+        "숙소 고르기 <small>네 밤 모두 역이나 정류장 가까이</small></h2>\n"),
 }
 
 
