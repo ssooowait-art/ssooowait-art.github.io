@@ -227,7 +227,8 @@
             "sansou-murata-yufuin",
             "yufuin-shuhokan",
             "kamenoi-besso-yufuin",
-            "yufuin-makibanoie"
+            "yufuin-makibanoie",
+            "yufuin-tamanoyu"
           ]
         }
       ],
@@ -1827,6 +1828,11 @@
     "yufuin-makibanoie": {
       "card": "유후인 마키바노이에: 가족탕·당일온천",
       "blurb": "별채 10동, 객실마다 전용 온천, 당일온천 1,000엔, 석식 18시·조식 8시",
+      "kind": "hotel"
+    },
+    "yufuin-tamanoyu": {
+      "card": "유후인 타마노유: 가격·예약·객실 16실",
+      "blurb": "1인 34,750엔(조식)·45,350엔(석식 포함)부터, 전 객실 온천, 6개월 전 예약 시작",
       "kind": "hotel"
     }
   },
