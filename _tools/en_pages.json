@@ -602,6 +602,15 @@
    "name": "Four Points by Sheraton Josun, Seoul Station",
    "url": "https://www.marriott.com/en-us/hotels/selfp-four-points-josun-seoul-station/overview/",
    "aff": "https://www.trip.com/hotels/detail/?hotelId=1919822&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-seoulstn"
+  },
+  "nokcheon": {
+   "name": "Nokcheon Hotel",
+   "url": "https://nokcheonhotel.com/"
+  },
+  "nongshim": {
+   "name": "Hotel Nongshim",
+   "url": "https://www.hotelnongshim.com/eng/",
+   "aff": "https://www.trip.com/hotels/detail/?hotelId=689009&locale=en-XX&curr=USD&Allianceid=5288466&SID=111060503&trip_sub1=en-dongnae"
   }
  },
  "pages": {
@@ -1059,6 +1068,32 @@
    "image": "en-sdl-card.jpg",
    "published": "2027-01-01",
    "modified": "2027-01-01"
+  },
+  "dongnae-hot-spring-budget-hotels": {
+   "hub": "busan",
+   "place": "Oncheonjang and Dongnae, Busan",
+   "tag": "Busan",
+   "card": "Budget hotels for Busan's Dongnae hot springs",
+   "blurb": "Nokcheon, Nongshim and two Seomyeon hotels on Line 1: a private hot spring bath from KRW 80,000, spa prices and the tattoo rule.",
+   "title": "Busan Hot Spring Hotels on a Budget: Dongnae (2027)",
+   "h1": "Budget hotels for Dongnae hot springs, Busan",
+   "desc": "Nokcheon Hotel, Hotel Nongshim and two Seomyeon hotels compared for Dongnae hot springs: January rates, in-room baths, Hurshimchung prices and the tattoo rule, checked January 2, 2027.",
+   "image": "en-ob-card.jpg",
+   "published": "2027-01-02",
+   "modified": "2027-01-02"
+  },
+  "haeundae-hotels-for-kids": {
+   "hub": "busan",
+   "place": "Haeundae, Busan",
+   "tag": "Busan",
+   "card": "Haeundae luxury hotels with kids' clubs",
+   "blurb": "Paradise, Signiel, Grand Josun, the Westin and Park Hyatt: play areas, age limits, family rooms and January rates from KRW 272,250.",
+   "title": "5 Haeundae Hotels for Kids: Kids' Clubs & Family Rooms",
+   "h1": "Haeundae luxury hotels for kids: play areas and family rooms",
+   "desc": "Paradise Hotel Busan, Signiel, Grand Josun, the Westin Josun and Park Hyatt compared for families: kids' clubs, age limits, family rooms and January rates, checked January 2, 2027.",
+   "image": "en-hk-card.jpg",
+   "published": "2027-01-02",
+   "modified": "2027-01-02"
   }
  }
 }

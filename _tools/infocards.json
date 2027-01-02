@@ -1529,5 +1529,151 @@
    ]
   ],
   "foot": "Rates and rules can change; check the hotel's own page before you book."
+ },
+ "en-ob-card.jpg": {
+  "title": "Dongnae hot springs on a budget: rates seen",
+  "sub": "Official booking pages, checked January 2, 2027. KRW per room, two adults, Wed Jan 13, 2027.",
+  "rows": [
+   [
+    "Nokcheon Hotel",
+    "Double or ondol, in-room hot spring bath",
+    "80,000",
+    80000
+   ],
+   [
+    "Toyoko Inn Busan Seomyeon",
+    "Mini Double with breakfast",
+    "81,000",
+    81000
+   ],
+   [
+    "Busan Business Hotel",
+    "Business Double, room only",
+    "118,000",
+    118000
+   ],
+   [
+    "Hotel Nongshim",
+    "Deluxe Twin or Ondol, room only",
+    "170,000",
+    170000
+   ],
+   [
+    "Hotel Nongshim",
+    "High Deluxe, spa for two included",
+    "185,000",
+    185000
+   ]
+  ],
+  "foot": "Nokcheon: posted price, Monday to Thursday. Seomyeon is 8 stops from Oncheonjang on Line 1."
+ },
+ "en-ob-card-table.jpg": {
+  "title": "Baths, breakfast and check-in",
+  "sub": "From the hotels' official pages, checked January 2, 2027.",
+  "head": [
+   "Hotel",
+   "Breakfast",
+   "Check-in / out"
+  ],
+  "rows": [
+   [
+    "Nokcheon Hotel",
+    "Spring water in every room",
+    "No breakfast",
+    "17:00 in winter / 11:00"
+   ],
+   [
+    "Hotel Nongshim",
+    "Hurshimchung spa next door",
+    "Breakfast KRW 30,600",
+    "15:00 / 11:00"
+   ],
+   [
+    "Toyoko Inn Seomyeon",
+    "No hot spring",
+    "Free breakfast",
+    "15:00 / 10:00"
+   ],
+   [
+    "Busan Business Hotel",
+    "No hot spring",
+    "!Price to be confirmed",
+    "15:00 / 11:00"
+   ]
+  ],
+  "foot": "Hurshimchung does not admit people with tattoos to its baths."
+ },
+ "en-hk-card.jpg": {
+  "title": "Haeundae hotels with kids: family room rates",
+  "sub": "Official booking pages, checked January 2, 2027. KRW per room, taxes included, Wed Jan 13, 2027.",
+  "rows": [
+   [
+    "Paradise Hotel Busan",
+    "Deluxe City, Playmobil package",
+    "272,250",
+    272250
+   ],
+   [
+    "The Westin Josun Busan",
+    "Superior Family Twin",
+    "310,365",
+    310365
+   ],
+   [
+    "Grand Josun Busan",
+    "Kids Superior, free membership",
+    "347,820",
+    347820
+   ],
+   [
+    "Park Hyatt Busan",
+    "Family Deluxe, standard rate",
+    "422,400",
+    422400
+   ]
+  ],
+  "foot": "Signiel Busan: breakfast for three from KRW 468,028, lowest price on its offer page."
+ },
+ "en-hk-card-table.jpg": {
+  "title": "Play areas, ages and closing days",
+  "sub": "From the hotels' official pages, checked January 2, 2027.",
+  "head": [
+   "Hotel",
+   "For children",
+   "Regular closing"
+  ],
+  "rows": [
+   [
+    "Paradise Hotel Busan",
+    "Four play zones",
+    "Cars: born 2020-2022",
+    "Daily 13:00-14:00"
+   ],
+   [
+    "SIGNIEL BUSAN",
+    "Kids Lounge 09:00-18:00",
+    "Ages 9 and under",
+    "Last Wednesday"
+   ],
+   [
+    "Grand Josun Busan",
+    "Kids' rooms, kids' pool",
+    "Pool included",
+    "Pool: third Tuesday"
+   ],
+   [
+    "The Westin Josun Busan",
+    "Children's pool",
+    "No playroom found",
+    "!To be confirmed"
+   ],
+   [
+    "Park Hyatt Busan",
+    "Family room for three",
+    "No playroom found",
+    "Pool: Apr 21, Oct 20"
+   ]
+  ],
+  "foot": "Parents stay with their children at every play area."
  }
 }

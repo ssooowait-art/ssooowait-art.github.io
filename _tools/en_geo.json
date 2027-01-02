@@ -2040,5 +2040,97 @@
   },
   "caption": "The numbers match the list. Seoul Station has the AREX, KTX and Lines 1 and 4; Gongdeok is one AREX stop west, with Mapo one Line 5 stop beyond. Points are approximate.",
   "minspan": 3000
+ },
+ "obbudget": {
+  "region": {
+   "base": "dongnae",
+   "stations": {
+    "oj": {
+     "ko": "Oncheonjang Station",
+     "lat": 35.2203,
+     "lon": 129.0863
+    }
+   },
+   "refs": [
+    "oj"
+   ],
+   "core": [
+    "oj"
+   ]
+  },
+  "hotels": {
+   "nk": {
+    "label": "Nokcheon Hotel",
+    "ko": "Nokcheon Hotel",
+    "lat": 35.2204763,
+    "lon": 129.0808948
+   },
+   "ns": {
+    "label": "Hotel Nongshim",
+    "ko": "Hotel Nongshim",
+    "lat": 35.2202527,
+    "lon": 129.0822135
+   }
+  },
+  "caption": "1 Nokcheon Hotel, 2 Hotel Nongshim. The Hurshimchung spa is beside Hotel Nongshim. Toyoko Inn and Busan Business Hotel are off this map, 8 stops south on Line 1 at Seomyeon.",
+  "minspan": 900
+ },
+ "hkfamily": {
+  "region": {
+   "base": "haeundae",
+   "stations": {
+    "hs": {
+     "ko": "Haeundae Station",
+     "lat": 35.1636,
+     "lon": 129.1588
+    },
+    "jd": {
+     "ko": "Jung Station",
+     "lat": 35.1665,
+     "lon": 129.1676
+    },
+    "db": {
+     "ko": "Dongbaek Station",
+     "lat": 35.16125,
+     "lon": 129.14809
+    }
+   },
+   "refs": [
+    "hs"
+   ],
+   "core": [
+    "hs",
+    "jd",
+    "db"
+   ]
+  },
+  "hotels": {
+   "pd": {
+    "label": "Paradise Hotel Busan",
+    "ko": "Paradise Hotel Busan",
+    "lat": 35.1602041,
+    "lon": 129.1652071
+   },
+   "sg": {
+    "label": "SIGNIEL BUSAN",
+    "ko": "SIGNIEL BUSAN",
+    "lat": 35.1598007,
+    "lon": 129.169609
+   },
+   "gj": {
+    "label": "Grand Josun Busan",
+    "ko": "Grand Josun Busan",
+    "lat": 35.1601506,
+    "lon": 129.1632158
+   },
+   "wj": {
+    "label": "The Westin Josun Busan",
+    "ko": "The Westin Josun Busan",
+    "lat": 35.15597,
+    "lon": 129.154197
+   }
+  },
+  "caption": "1 Paradise, 2 SIGNIEL, 3 Grand Josun, 4 Westin Josun. Park Hyatt Busan is off this map, about 1 km west of the Westin. The stations are on Line 2.",
+  "minspan": 1300
  }
 }
